@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { corsJson, corsPreflight } from "@/lib/api-cors";
-import { limitSuggestions, tooManyRequests } from "@/lib/rate-limit";
+import { clientIp, limitSuggestions, tooManyRequests } from "@/lib/rate-limit";
 import { getStore } from "@/lib/suggestions-store";
 import { verifyTurnstile } from "@/lib/turnstile";
 
@@ -53,8 +53,7 @@ export async function POST(req: Request): Promise<Response> {
     return corsJson({ ok: true });
   }
 
-  const ip =
-    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+  const ip = clientIp(req);
   const ipHash = await hashIp(ip);
 
   // Rate-limit on the IP hash before spending a Turnstile verification, so a
