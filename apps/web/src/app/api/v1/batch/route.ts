@@ -8,7 +8,6 @@ import {
   type ApiLang,
 } from "@/lib/api-recommendations";
 
-export const runtime = "edge";
 
 // Generous limit to avoid abuse while leaving room for legitimate
 // dashboards that need to score the full catalog in one request.

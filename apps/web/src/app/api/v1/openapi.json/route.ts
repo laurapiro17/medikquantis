@@ -2,7 +2,6 @@ import { listCalcs, type AnyCalc } from "@medcalc/calculators";
 import { corsJson, corsPreflight } from "@/lib/api-cors";
 import { zodObjectToJsonSchema } from "@/lib/zod-to-jsonschema";
 
-export const runtime = "edge";
 
 export function OPTIONS(): Response {
   return corsPreflight();

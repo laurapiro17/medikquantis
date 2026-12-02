@@ -4,7 +4,6 @@ import { limitSuggestions, tooManyRequests } from "@/lib/rate-limit";
 import { getStore } from "@/lib/suggestions-store";
 import { verifyTurnstile } from "@/lib/turnstile";
 
-export const runtime = "edge";
 
 const SuggestionBody = z.object({
   calcName: z.string().trim().min(2).max(120),
