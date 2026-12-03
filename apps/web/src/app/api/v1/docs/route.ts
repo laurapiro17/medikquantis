@@ -1,4 +1,3 @@
-export const runtime = "edge";
 
 const HTML = `<!doctype html>
 <html lang="en">

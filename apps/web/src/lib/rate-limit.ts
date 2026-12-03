@@ -52,9 +52,19 @@ function toResult(r: {
 
 // SHA-256 of the source IP so limits are keyed per source without handling
 // raw IPs. Truncated like the suggestions store: collisions are harmless here.
+// Behind Cloudflare, cf-connecting-ip is set by the edge and cannot be forged
+// by the client, whereas the first x-forwarded-for entry is client-supplied.
+// The x-forwarded-for fallback keeps local dev and tests working.
+export function clientIp(req: Request): string {
+  return (
+    req.headers.get("cf-connecting-ip")?.trim() ||
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    "unknown"
+  );
+}
+
 export async function clientId(req: Request): Promise<string> {
-  const ip =
-    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+  const ip = clientIp(req);
   const buf = await crypto.subtle.digest(
     "SHA-256",
     new TextEncoder().encode(ip + ":medikquantis"),

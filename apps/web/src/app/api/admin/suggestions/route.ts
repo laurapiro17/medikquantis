@@ -1,7 +1,6 @@
 import { corsJson, corsPreflight } from "@/lib/api-cors";
 import { getStore } from "@/lib/suggestions-store";
 
-export const runtime = "edge";
 
 // Tiny shared-secret check. ADMIN_KEY is set in Vercel project env vars.
 // Without it set, the admin endpoints reject every request — fail-safe

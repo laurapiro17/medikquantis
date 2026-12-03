@@ -9,7 +9,6 @@ import {
   translateRecommendation,
 } from "@/lib/api-recommendations";
 
-export const runtime = "edge";
 
 interface RouteContext {
   params: Promise<{ calc: string }>;

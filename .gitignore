@@ -12,3 +12,5 @@ coverage
 .aider*
 docs/superpowers/
 .superpowers/
+.open-next
+.wrangler

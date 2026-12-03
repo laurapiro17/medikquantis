@@ -1,7 +1,6 @@
 import { listCalcs } from "@medcalc/calculators";
 import { corsJson, corsPreflight } from "@/lib/api-cors";
 
-export const runtime = "edge";
 
 export function OPTIONS(): Response {
   return corsPreflight();
