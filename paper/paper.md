@@ -10,7 +10,8 @@ tags:
   - TypeScript
   - multilingual
 authors:
-  - name: Laura Piñero Roig
+  - given-names: Laura
+    surname: Piñero Roig
     orcid: 0009-0008-3390-4029
     affiliation: 1
 affiliations:
