@@ -20,8 +20,8 @@ authors:
 repository-code: "https://github.com/laurapiro17/medikquantis"
 url: "https://github.com/laurapiro17/medikquantis"
 license: MIT
-version: 1.0.0
-date-released: "2026-06-05"
+version: 3.0.0
+date-released: "2026-12-07"
 keywords:
   - clinical calculators
   - medical informatics
