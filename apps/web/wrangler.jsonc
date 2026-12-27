@@ -7,5 +7,10 @@
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
+  },
+  // Declared here because `wrangler deploy` drops plain-text variables that
+  // exist only in the dashboard. The matching KV_REST_API_TOKEN is a secret.
+  "vars": {
+    "KV_REST_API_URL": "https://relieved-bobcat-234686.upstash.io"
   }
 }
