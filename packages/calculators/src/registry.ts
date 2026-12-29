@@ -74,6 +74,16 @@ import { calculator as binet } from "./binet";
 import { calculator as stopBang } from "./stop-bang";
 import { calculator as epworth } from "./epworth";
 import { calculator as snot22 } from "./snot-22";
+import { calculator as euroscoreIi } from "./euroscore-ii";
+import { calculator as ipssM } from "./ipss-m";
+import { calculator as goldAbe } from "./gold-abe";
+import { calculator as psi } from "./psi";
+import { calculator as pesi } from "./pesi";
+import { calculator as spesi } from "./spesi";
+import { calculator as mmrcDyspnea } from "./mmrc-dyspnea";
+import { calculator as ipssRMds } from "./ipss-r-mds";
+import { calculator as killip } from "./killip";
+import { calculator as auditC } from "./audit-c";
 
 // `any` here is intentional: CalcDefinition is contravariant in its Schema
 // generic (the formula/interpret functions accept inputs typed by Schema),
@@ -157,6 +167,16 @@ const registry: Record<string, AnyCalc> = {
   "stop-bang": stopBang,
   epworth,
   "snot-22": snot22,
+  "euroscore-ii": euroscoreIi,
+  "ipss-m": ipssM,
+  "gold-abe": goldAbe,
+  psi,
+  pesi,
+  spesi,
+  "mmrc-dyspnea": mmrcDyspnea,
+  "ipss-r-mds": ipssRMds,
+  killip,
+  "audit-c": auditC,
 };
 
 export function getCalc(id: string): AnyCalc | undefined {

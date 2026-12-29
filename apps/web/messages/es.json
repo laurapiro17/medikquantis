@@ -4102,5 +4102,334 @@
         }
       ]
     }
+  },
+  "euroscoreIi": {
+    "title": "EuroSCORE II",
+    "subtitle": "Mortalidad hospitalaria prevista (%) tras una cirugía cardíaca.",
+    "fields": {
+      "age": "Edad (años cumplidos)",
+      "sex": "Sexo",
+      "sex_male": "Hombre",
+      "sex_female": "Mujer",
+      "renalFunction": "Aclaramiento de creatinina (Cockcroft-Gault)",
+      "renalFunction_normal": "> 85 ml/min",
+      "renalFunction_moderate": "50–85 ml/min",
+      "renalFunction_severe": "< 50 ml/min",
+      "renalFunction_dialysis": "En diálisis",
+      "extracardiacArteriopathy": "Arteriopatía extracardíaca",
+      "poorMobility": "Movilidad muy reducida (musculoesquelética o neurológica)",
+      "previousCardiacSurgery": "Cirugía cardíaca previa",
+      "chronicLungDisease": "Enfermedad pulmonar crónica (broncodilatadores o corticoides de forma prolongada)",
+      "activeEndocarditis": "Endocarditis activa (todavía con antibiótico)",
+      "criticalPreoperativeState": "Estado preoperatorio crítico (arritmia ventricular, masaje cardíaco, ventilación, inotrópicos, balón de contrapulsación o fracaso renal agudo)",
+      "insulinDiabetes": "Diabetes tratada con insulina",
+      "nyha": "Clase NYHA",
+      "nyha_1": "I",
+      "nyha_2": "II",
+      "nyha_3": "III",
+      "nyha_4": "IV",
+      "ccs4Angina": "Angina de clase 4 de la CCS (en reposo)",
+      "lvFunction": "Fracción de eyección del ventrículo izquierdo",
+      "lvFunction_good": "> 50 %",
+      "lvFunction_moderate": "31–50 %",
+      "lvFunction_poor": "21–30 %",
+      "lvFunction_veryPoor": "≤ 20 %",
+      "recentMi": "Infarto de miocardio en los últimos 90 días",
+      "pulmonaryPressure": "Presión sistólica de la arteria pulmonar",
+      "pulmonaryPressure_normal": "< 31 mmHg",
+      "pulmonaryPressure_moderate": "31–55 mmHg",
+      "pulmonaryPressure_severe": "> 55 mmHg",
+      "urgency": "Urgencia",
+      "urgency_elective": "Programada",
+      "urgency_urgent": "Urgente: debe operarse en este ingreso",
+      "urgency_emergency": "Emergencia: antes del siguiente día laborable",
+      "urgency_salvage": "Rescate: masaje cardíaco antes de la anestesia",
+      "procedureWeight": "Magnitud de la intervención",
+      "procedureWeight_isolatedCabg": "Bypass coronario aislado",
+      "procedureWeight_singleNonCabg": "Un procedimiento distinto del bypass",
+      "procedureWeight_two": "Dos procedimientos",
+      "procedureWeight_three": "Tres procedimientos o más",
+      "thoracicAorta": "Cirugía de la aorta torácica"
+    },
+    "patient": {
+      "intro": "Esta herramienta estima el riesgo de una operación de corazón según tu salud y el tipo de intervención.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué riesgos y beneficios tiene la cirugía para mí?",
+        "¿Hay opciones menos invasivas?",
+        "¿Se puede reducir mi riesgo antes de la operación?"
+      ]
+    }
+  },
+  "ipssM": {
+    "title": "IPSS-M (índice molecular de los síndromes mielodisplásicos)",
+    "subtitle": "Riesgo en los síndromes mielodisplásicos según hemograma, citogenética y mutaciones.",
+    "fields": {
+      "hemoglobin": "Hemoglobina (g/dl)",
+      "platelets": "Plaquetas (×10⁹/l)",
+      "marrowBlasts": "Blastos en médula ósea (%)",
+      "cytogenetics": "Categoría citogenética (IPSS-R)",
+      "cytogenetics_veryGood": "Muy bueno: −Y o del(11q)",
+      "cytogenetics_good": "Bueno: normal, del(5q), del(12p), del(20q) o doble con del(5q)",
+      "cytogenetics_intermediate": "Intermedio: del(7q), +8, +19, i(17q) o cualquier otro",
+      "cytogenetics_poor": "Malo: −7, inv(3)/t(3q)/del(3q), doble con −7/del(7q) o complejo con 3 anomalías",
+      "cytogenetics_veryPoor": "Muy malo: complejo con más de 3 anomalías",
+      "tp53": "TP53",
+      "tp53_none": "No mutado",
+      "tp53_single": "Una mutación, sin pérdida del otro alelo",
+      "tp53_multi": "Multihit: 2 o más mutaciones, o 1 con del(17p), pérdida de heterocigosidad o VAF > 55 %",
+      "flt3": "FLT3 (ITD o TKD)",
+      "mllPtd": "MLL (KMT2A) PTD",
+      "npm1": "NPM1",
+      "runx1": "RUNX1",
+      "nras": "NRAS",
+      "etv6": "ETV6",
+      "idh2": "IDH2",
+      "cbl": "CBL",
+      "ezh2": "EZH2",
+      "u2af1": "U2AF1",
+      "srsf2": "SRSF2",
+      "dnmt3a": "DNMT3A",
+      "asxl1": "ASXL1",
+      "kras": "KRAS",
+      "sf3b1": "SF3B1",
+      "del5qWithoutComplex": "del(5q) sin −7/del(7q) ni cariotipo complejo",
+      "stag2": "STAG2",
+      "bcor": "BCOR",
+      "bcorl1": "BCORL1",
+      "otherGenes": "¿Cuántos de estos están mutados? CEBPA, ETNK1, GATA2, GNB1, IDH1, NF1, PHF6, PPM1D, PRPF8, PTPN11, SETBP1, WT1",
+      "otherGenes_0": "Ninguno",
+      "otherGenes_1": "Uno",
+      "otherGenes_2": "Dos o más"
+    },
+    "patient": {
+      "intro": "Este índice estima cómo puede evolucionar un síndrome mielodisplásico a partir de análisis, cromosomas y mutaciones.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué tipo de síndrome mielodisplásico tengo?",
+        "¿Necesito tratamiento o solo controles periódicos?",
+        "¿Podría ser una opción el trasplante?"
+      ]
+    }
+  },
+  "goldAbe": {
+    "title": "Grupos GOLD ABE (EPOC)",
+    "subtitle": "Síntomas y exacerbaciones para elegir el tratamiento inicial, según GOLD 2026.",
+    "fields": {
+      "symptoms": "Síntomas",
+      "symptoms_few": "mMRC 0–1 y CAT < 10",
+      "symptoms_many": "mMRC ≥ 2 o CAT ≥ 10",
+      "exacerbations": "Exacerbaciones en el último año",
+      "exacerbations_none": "Ninguna moderada ni grave",
+      "exacerbations_oneModerate": "Una moderada, sin ingreso",
+      "exacerbations_twoOrAdmission": "Dos o más moderadas, o al menos un ingreso"
+    },
+    "patient": {
+      "intro": "Esta clasificación usa tu falta de aire y tus crisis recientes para elegir el primer tratamiento de la EPOC.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué inhalador me conviene y lo uso bien?",
+        "¿Cómo puedo prevenir las crisis?",
+        "¿Me ayudaría la rehabilitación respiratoria?"
+      ]
+    }
+  },
+  "psi": {
+    "title": "Índice de gravedad de la neumonía (PSI)",
+    "subtitle": "Riesgo de mortalidad a 30 días en la neumonía adquirida en la comunidad.",
+    "fields": {
+      "age": "Edad (años)",
+      "sex": "Sexo",
+      "sex_male": "Hombre",
+      "sex_female": "Mujer",
+      "nursingHome": "Vive en una residencia",
+      "neoplasticDisease": "Enfermedad neoplásica",
+      "liverDisease": "Hepatopatía",
+      "heartFailure": "Insuficiencia cardíaca congestiva",
+      "cerebrovascularDisease": "Enfermedad cerebrovascular",
+      "renalDisease": "Enfermedad renal",
+      "alteredMentalStatus": "Alteración del estado mental",
+      "respiratoryRate30": "Frecuencia respiratoria ≥ 30/min",
+      "systolicBelow90": "Presión arterial sistólica < 90 mmHg",
+      "temperatureAbnormal": "Temperatura < 35 °C o ≥ 40 °C",
+      "pulse125": "Frecuencia cardíaca ≥ 125/min",
+      "phBelow735": "pH arterial < 7,35",
+      "bun30": "Nitrógeno ureico en sangre ≥ 30 mg/dl (11 mmol/l)",
+      "sodiumBelow130": "Sodio < 130 mmol/l",
+      "glucose250": "Glucosa ≥ 250 mg/dl",
+      "hematocritBelow30": "Hematocrito < 30 %",
+      "hypoxaemia": "PaO₂ < 60 mmHg o SpO₂ < 90 %",
+      "pleuralEffusion": "Derrame pleural"
+    },
+    "patient": {
+      "intro": "Este índice estima la gravedad de una neumonía y ayuda a decidir si se puede tratar en casa.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Puedo tratarme en casa?",
+        "¿Qué señales de alarma deben hacerme volver?",
+        "¿Cuándo me volverán a valorar?"
+      ]
+    }
+  },
+  "pesi": {
+    "title": "Índice de gravedad de la embolia pulmonar (PESI)",
+    "subtitle": "Mortalidad a 30 días en la embolia pulmonar aguda confirmada.",
+    "fields": {
+      "age": "Edad (años)",
+      "male": "Sexo masculino",
+      "cancer": "Cáncer",
+      "heartFailure": "Insuficiencia cardíaca",
+      "chronicLungDisease": "Enfermedad pulmonar crónica",
+      "pulse110": "Frecuencia cardíaca ≥ 110/min",
+      "systolicBelow100": "Presión arterial sistólica < 100 mmHg",
+      "respiratoryRate30": "Frecuencia respiratoria ≥ 30/min",
+      "temperatureBelow36": "Temperatura < 36 °C",
+      "alteredMentalStatus": "Alteración del estado mental",
+      "saturationBelow90": "Saturación de oxígeno < 90 %"
+    },
+    "patient": {
+      "intro": "Este índice estima el riesgo tras un coágulo en los pulmones y ayuda a decidir dónde tratarte.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Puedo tratarme en casa?",
+        "¿Cuánto tiempo necesitaré anticoagulación?",
+        "¿Qué síntomas son una urgencia?"
+      ]
+    }
+  },
+  "spesi": {
+    "title": "PESI simplificada (sPESI)",
+    "subtitle": "Riesgo rápido de mortalidad a 30 días en la embolia pulmonar aguda.",
+    "fields": {
+      "ageOver80": "Edad > 80 años",
+      "cancer": "Cáncer",
+      "cardiopulmonaryDisease": "Insuficiencia cardíaca o enfermedad pulmonar crónica",
+      "pulse110": "Frecuencia cardíaca ≥ 110/min",
+      "systolicBelow100": "Presión arterial sistólica < 100 mmHg",
+      "saturationBelow90": "Saturación de oxígeno < 90 %"
+    },
+    "patient": {
+      "intro": "Seis preguntas de sí o no separan las embolias pulmonares de bajo riesgo del resto.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Puedo tratarme en casa?",
+        "¿Necesito más pruebas del corazón?",
+        "¿Qué síntomas son una urgencia?"
+      ]
+    }
+  },
+  "mmrcDyspnea": {
+    "title": "Escala de disnea mMRC",
+    "subtitle": "Cuánto limita la disnea la actividad diaria, de 0 a 4.",
+    "fields": {
+      "grade": "Disnea",
+      "grade_0": "0: solo con ejercicio intenso",
+      "grade_1": "1: al andar deprisa en llano o subir una pendiente ligera",
+      "grade_2": "2: anda más despacio que las personas de su edad en llano, o tiene que parar a su propio paso",
+      "grade_3": "3: se para a unos 100 metros o a los pocos minutos en llano",
+      "grade_4": "4: no puede salir de casa por la disnea, o le falta el aire al vestirse"
+    },
+    "patient": {
+      "intro": "Esta escala describe cuánto te falta el aire en la vida diaria.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Por qué me falta el aire?",
+        "¿Se puede mejorar mi tratamiento?",
+        "¿Me ayudaría la rehabilitación respiratoria?"
+      ]
+    }
+  },
+  "ipssRMds": {
+    "title": "IPSS-R (síndromes mielodisplásicos)",
+    "subtitle": "Pronóstico de los síndromes mielodisplásicos según citogenética, blastos y hemograma.",
+    "fields": {
+      "cytogenetics": "Categoría citogenética (IPSS-R)",
+      "cytogenetics_veryGood": "Muy bueno: −Y o del(11q)",
+      "cytogenetics_good": "Bueno: normal, del(5q), del(12p), del(20q) o doble con del(5q)",
+      "cytogenetics_intermediate": "Intermedio: del(7q), +8, +19, i(17q) o cualquier otro",
+      "cytogenetics_poor": "Malo: −7, inv(3)/t(3q)/del(3q), doble con −7/del(7q) o complejo con 3 anomalías",
+      "cytogenetics_veryPoor": "Muy malo: complejo con más de 3 anomalías",
+      "marrowBlasts": "Blastos en médula ósea",
+      "marrowBlasts_upTo2": "≤ 2 %",
+      "marrowBlasts_from2To5": "> 2 % a < 5 %",
+      "marrowBlasts_from5To10": "5–10 %",
+      "marrowBlasts_over10": "> 10 %",
+      "hemoglobin": "Hemoglobina",
+      "hemoglobin_atLeast10": "≥ 10 g/dl",
+      "hemoglobin_from8To10": "8 a < 10 g/dl",
+      "hemoglobin_below8": "< 8 g/dl",
+      "platelets": "Plaquetas",
+      "platelets_atLeast100": "≥ 100 ×10⁹/l",
+      "platelets_from50To100": "50 a < 100 ×10⁹/l",
+      "platelets_below50": "< 50 ×10⁹/l",
+      "neutrophils": "Neutrófilos absolutos",
+      "neutrophils_atLeast08": "≥ 0,8 ×10⁹/l",
+      "neutrophils_below08": "< 0,8 ×10⁹/l"
+    },
+    "patient": {
+      "intro": "Este índice estima cómo puede evolucionar un síndrome mielodisplásico a partir de pruebas de médula y de sangre.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué tipo de síndrome mielodisplásico tengo?",
+        "¿Necesito tratamiento o solo controles periódicos?",
+        "¿Podría ser una opción el trasplante?"
+      ]
+    }
+  },
+  "killip": {
+    "title": "Clasificación de Killip",
+    "subtitle": "Gravedad clínica de la insuficiencia cardíaca en el infarto agudo de miocardio.",
+    "fields": {
+      "killipClass": "Hallazgos clínicos",
+      "killipClass_1": "I: sin estertores ni galope por S3",
+      "killipClass_2": "II: estertores en ≤ 50 % de los campos pulmonares, o S3",
+      "killipClass_3": "III: edema agudo de pulmón, estertores en > 50 % de los campos pulmonares",
+      "killipClass_4": "IV: shock cardiogénico"
+    },
+    "patient": {
+      "intro": "Esta clasificación describe cómo bombea tu corazón después de un infarto.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿El infarto ha afectado a la fuerza de mi corazón?",
+        "¿Necesito cuidados intensivos?",
+        "¿Qué síntomas debo avisar enseguida?"
+      ]
+    }
+  },
+  "auditC": {
+    "title": "AUDIT-C: cribado del consumo de alcohol",
+    "subtitle": "Tres preguntas para detectar un consumo de riesgo.",
+    "fields": {
+      "sex": "Sexo",
+      "sex_male": "Hombre",
+      "sex_female": "Mujer",
+      "frequency": "¿Con qué frecuencia tomas alguna bebida alcohólica?",
+      "frequency_0": "Nunca",
+      "frequency_1": "Una vez al mes o menos",
+      "frequency_2": "2–4 veces al mes",
+      "frequency_3": "2–3 veces por semana",
+      "frequency_4": "4 o más veces por semana",
+      "typicalDrinks": "¿Cuántas bebidas tomas en un día normal de consumo?",
+      "typicalDrinks_0": "1–2",
+      "typicalDrinks_1": "3–4",
+      "typicalDrinks_2": "5–6",
+      "typicalDrinks_3": "7–9",
+      "typicalDrinks_4": "10 o más",
+      "sixOrMore": "¿Con qué frecuencia tomas seis o más bebidas en una sola ocasión?",
+      "sixOrMore_0": "Nunca",
+      "sixOrMore_1": "Menos de una vez al mes",
+      "sixOrMore_2": "Cada mes",
+      "sixOrMore_3": "Cada semana",
+      "sixOrMore_4": "A diario o casi a diario"
+    },
+    "patient": {
+      "intro": "Estas tres preguntas ayudan a detectar si tu consumo de alcohol puede poner en riesgo tu salud. No son un diagnóstico.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Mi consumo de alcohol está afectando a mi salud?",
+        "¿Es seguro que deje de beber de golpe?",
+        "¿Qué ayuda hay para beber menos?"
+      ]
+    }
   }
 }
