@@ -3056,7 +3056,7 @@
     },
     "result_label": "Aclariment de Creatinina (CrCl)",
     "patient": {
-      "intro": "Aquesta calculadora estima l'eficiència dels rius per filtrar la creatinina de la sang. Els farmacèutics i metges la utilitzen per ajustar les dosis dels medicaments.",
+      "intro": "Aquesta calculadora estima l'eficiència dels ronyons per filtrar la creatinina de la sang. Els farmacèutics i metges la utilitzen per ajustar les dosis dels medicaments.",
       "result_low": "La teva funció renal estimada és normal o està lleugerament reduïda (60 mL/min o més). La majoria dels medicaments es poden fer servir a la dosi habitual, tot i que el teu metge pot revisar els teus ronyons de tant en tant.",
       "result_moderate": "La teva funció renal estimada està moderadament reduïda (de 30 a 59 mL/min). Alguns medicaments poden necessitar una dosi més baixa o més temps entre dosis. No els canviïs pel teu compte: consulta-ho amb el teu metge o farmacèutic.",
       "result_high": "La teva funció renal estimada està molt reduïda (per sota de 30 mL/min). Molts medicaments necessiten un ajust de dosi i alguns s'han d'evitar perquè poden danyar els ronyons. Consulta amb el teu metge o farmacèutic abans de prendre qualsevol medicament nou, també els que es venen sense recepta.",
