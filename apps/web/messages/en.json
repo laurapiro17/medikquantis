@@ -2976,6 +2976,9 @@
     "result_label": "APGAR Score",
     "patient": {
       "intro": "The APGAR score is a quick assessment performed by doctors and midwives at 1 and 5 minutes after birth to check a newborn baby's heart rate, breathing, muscle tone, reflexes, and skin color.",
+      "result_low": "Your baby's score is in the normal range (7 to 10). Usual newborn care and check-ups continue.",
+      "result_moderate": "Your baby's score is between 4 and 6, which means some help may be needed to adapt after birth. The team may clear the airway, stimulate your baby and give oxygen if necessary.",
+      "result_high": "Your baby's score is between 0 and 3, which means immediate help is needed with breathing and circulation. The score describes how your baby is at that moment and does not predict their future health.",
       "ask_doctor": "Questions to ask your pediatrician or midwife:",
       "questions": [
         "What were my baby's 1-minute and 5-minute APGAR scores?",
@@ -3009,6 +3012,8 @@
     "result_label": "Body Surface Area",
     "patient": {
       "intro": "Body Surface Area (BSA) measures the total outer surface area of the human body in square meters (m²). It is often used by doctors to calculate precise medication dosages.",
+      "result_low": "Your body surface area is within or below the usual adult range (up to 2.2 m²). Lower values are common in children and small adults. It is neither good nor bad: your team uses it to calculate doses.",
+      "result_moderate": "Your body surface area is above the usual adult range (more than 2.2 m²). This is not a disease in itself; your team will take it into account when calculating the dose of some medicines.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "Why is my body surface area used to calculate my medication dose?",
@@ -3052,6 +3057,9 @@
     "result_label": "Creatinine Clearance (CrCl)",
     "patient": {
       "intro": "This calculator estimates how efficiently your kidneys clear creatinine from your bloodstream. Pharmacists and doctors use it to adjust medication doses.",
+      "result_low": "Your estimated kidney function is normal or slightly reduced (60 mL/min or more). Most medicines can be used at their usual dose, although your doctor may check your kidneys from time to time.",
+      "result_moderate": "Your estimated kidney function is moderately reduced (30 to 59 mL/min). Some medicines may need a lower dose or more time between doses. Do not change them on your own: check with your doctor or pharmacist.",
+      "result_high": "Your estimated kidney function is severely reduced (below 30 mL/min). Many medicines need a dose adjustment and some should be avoided because they can harm the kidneys. Check with your doctor or pharmacist before taking any new medicine, including those sold without a prescription.",
       "ask_doctor": "Questions to ask your doctor or pharmacist:",
       "questions": [
         "Does any of my current medication require dose adjustment based on my kidney function?",
@@ -3093,6 +3101,9 @@
     "result_label": "Body Mass Index (BMI)",
     "patient": {
       "intro": "Body Mass Index (BMI) evaluates your weight relative to your height to help classify health and cardiometabolic risk categories.",
+      "result_low": "Your BMI is in the normal range. Keep up a balanced diet and regular physical activity.",
+      "result_moderate": "Your BMI is outside the normal range: below 18.5 is underweight and from 25 is overweight. Your doctor can look into the cause and advise you on diet and physical activity.",
+      "result_high": "Your BMI is in the obesity range, which can affect your health. Your doctor can check for related conditions and discuss the treatment options with you.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "What is my ideal target weight range?",
@@ -3147,6 +3158,7 @@
       "result_low": "Your answers fall in the minimal or mild symptom range. Discuss persistent symptoms or difficulties in daily life with a healthcare professional.",
       "result_moderate": "Your answers indicate moderate depressive symptoms. A clinical assessment can help decide the next steps.",
       "result_high": "Your answers indicate moderately severe or severe depressive symptoms. Arrange a prompt clinical assessment.",
+      "suicide_alert": "You have marked that you have had thoughts of being better off dead or of hurting yourself. Whatever your total score, please talk to a health professional about it today. If you are thinking of hurting yourself now, or do not feel safe, call or text 988 (in the US) or call your local emergency number (112 in the EU), and try not to be alone. There is help, and you do not have to go through this alone.",
       "ask_doctor": "Questions to ask your healthcare provider:",
       "questions": [
         "What does my PHQ-9 score mean for my mental health treatment plan?",
@@ -3240,6 +3252,9 @@
     "result_label": "GAD-7 Total Score",
     "patient": {
       "intro": "The GAD-7 is a self-assessment tool used to evaluate feelings of anxiety and worry over the past 2 weeks.",
+      "result_low": "Your answers are in the range of minimal or mild anxiety symptoms. Specific treatment is not usually needed. See your doctor if the symptoms persist or make daily life difficult.",
+      "result_moderate": "Your answers suggest moderate anxiety symptoms. A clinical assessment will help find out what is happening and whether psychological therapy or another treatment would help you.",
+      "result_high": "Your answers suggest severe anxiety symptoms. Ask for a clinical assessment soon: there are effective treatments, such as psychological therapy, medication or both.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "What steps can I take to reduce anxiety symptoms?",
@@ -3374,6 +3389,9 @@
     "result_label": "CIWA-Ar Total Score",
     "patient": {
       "intro": "The CIWA-Ar protocol measures physical and sensory symptoms associated with alcohol withdrawal to guide clinical management.",
+      "result_low": "Your alcohol withdrawal symptoms are absent or mild. Medication is not usually needed, but tell your team if you have ever had seizures or severe confusion (delirium tremens) when stopping alcohol. Symptoms can change over the first few days: ask for help if they get worse.",
+      "result_moderate": "Your alcohol withdrawal symptoms are moderate. Your team will usually give you medication to relieve them and check on you often. Do not go through this without medical care; get emergency help if you have a seizure, confusion or hallucinations.",
+      "result_high": "Your alcohol withdrawal symptoms are severe, with a high risk of seizures and severe confusion (delirium tremens). This is a medical emergency that can be treated: you need medication and close monitoring in hospital. If you are not in a medical centre, call the emergency services now.",
       "ask_doctor": "Questions to ask your medical team:",
       "questions": [
         "What medical monitoring will be needed during my withdrawal period?",
@@ -3479,6 +3497,9 @@
     "result_label": "COWS Total Score",
     "patient": {
       "intro": "The COWS scale quantifies opioid withdrawal signs to time medication induction (such as buprenorphine) safely.",
+      "result_low": "Your opioid withdrawal symptoms are absent or mild. It is usually too soon to start buprenorphine, because starting early can suddenly make withdrawal worse. Your team will check your symptoms again.",
+      "result_moderate": "Your opioid withdrawal symptoms are moderate. This is usually a suitable time to start buprenorphine, which relieves them. Your team will decide with you; do not start it on your own.",
+      "result_high": "Your opioid withdrawal symptoms are severe or close to severe. You need medical care now to relieve them, and your team can assess starting buprenorphine. If you are not with a medical team, go to an emergency department. There is effective treatment.",
       "ask_doctor": "Questions to ask your medical provider:",
       "questions": [
         "Is my COWS score high enough to safely start buprenorphine without precipitating withdrawal?",
@@ -3521,6 +3542,9 @@
     "risk_alert": "Urgent Safety Alert: High suicide risk score. Immediate psychiatric consultation and 1:1 constant observation safety precautions required.",
     "patient": {
       "intro": "The SAD PERSONS scale helps healthcare professionals evaluate suicide risk factors during emergency triage.",
+      "result_low": "This scale finds few risk factors, but a low result does not rule out risk. Follow-up with a mental health professional is still recommended. If you are having thoughts of suicide, ask for help now, whatever this result says.",
+      "result_moderate": "This scale finds several risk factors. You should be seen by a mental health professional soon and have close follow-up, especially if you have little support around you. If you are having thoughts of suicide, do not wait for the appointment: ask for help now.",
+      "result_high": "This scale finds many risk factors, and you need to be seen urgently by a mental health professional, today. Go to an emergency department or call the emergency services, and try not to be alone in the meantime. They may suggest a hospital stay to keep you safe. You can get help, and you do not have to go through this alone.",
       "ask_doctor": "Immediate help resources:",
       "questions": [
         "If you or someone you know is in crisis, call or text 988 (in the US) or contact your local emergency services (112 in EU) immediately.",

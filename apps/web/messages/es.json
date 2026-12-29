@@ -2976,6 +2976,9 @@
     "result_label": "Puntuación APGAR",
     "patient": {
       "intro": "El test de APGAR es una evaluación rápida realizada por pediatras y matronas al minuto y a los 5 minutos del nacimiento para comprobar el estado físico general del recién nacido.",
+      "result_low": "La puntuación de tu bebé está en el rango normal (de 7 a 10). Se continúa con los cuidados y controles habituales del recién nacido.",
+      "result_moderate": "La puntuación de tu bebé está entre 4 y 6, lo que indica que puede necesitar algo de ayuda para adaptarse tras el nacimiento. El equipo puede despejarle la vía respiratoria, estimularlo y darle oxígeno si hace falta.",
+      "result_high": "La puntuación de tu bebé está entre 0 y 3, lo que indica que necesita ayuda inmediata con la respiración y la circulación. La puntuación describe cómo está en ese momento y no predice su salud futura.",
       "ask_doctor": "Preguntas para tu pediatra o matrona:",
       "questions": [
         "¿Cuáles fueron los resultados de APGAR al minuto y a los 5 minutos?",
@@ -3009,6 +3012,8 @@
     "result_label": "Área de Superficie Corporal",
     "patient": {
       "intro": "El Área de Superficie Corporal (ASC) mide la superficie externa del cuerpo en metros cuadrados (m²). El equipo médico la utiliza para calcular dosis farmacológicas precisas.",
+      "result_low": "Tu superficie corporal está dentro del rango habitual en adultos (hasta 2,2 m²) o por debajo. Los valores más bajos son frecuentes en niños y en adultos de talla pequeña. No es algo bueno ni malo: tu equipo médico la usa para calcular dosis.",
+      "result_moderate": "Tu superficie corporal está por encima del rango habitual en adultos (más de 2,2 m²). No es una enfermedad en sí misma; tu equipo médico lo tendrá en cuenta al calcular la dosis de algunos medicamentos.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Por qué se utiliza la superficie corporal para calcular la dosis de mi tratamiento?",
@@ -3052,6 +3057,9 @@
     "result_label": "Aclaramiento de Creatinina (CrCl)",
     "patient": {
       "intro": "Esta calculadora estima la eficiencia de tus riñones para filtrar la creatinina de la sangre. Los farmacéuticos y médicos la utilizan para ajustar las dosis de medicamentos.",
+      "result_low": "Tu función renal estimada es normal o está ligeramente reducida (60 mL/min o más). La mayoría de los medicamentos pueden usarse a la dosis habitual, aunque tu médico puede revisar tus riñones de vez en cuando.",
+      "result_moderate": "Tu función renal estimada está moderadamente reducida (de 30 a 59 mL/min). Algunos medicamentos pueden necesitar una dosis menor o más tiempo entre dosis. No los cambies por tu cuenta: consúltalo con tu médico o farmacéutico.",
+      "result_high": "Tu función renal estimada está muy reducida (por debajo de 30 mL/min). Muchos medicamentos necesitan un ajuste de dosis y algunos deben evitarse porque pueden dañar los riñones. Consulta con tu médico o farmacéutico antes de tomar cualquier medicamento nuevo, también los que se venden sin receta.",
       "ask_doctor": "Preguntas para tu médico o farmacéutico:",
       "questions": [
         "¿Requiere alguno de mis medicamentos ajuste de dosis según mi función renal?",
@@ -3093,6 +3101,9 @@
     "result_label": "Índice de Masa Corporal (IMC)",
     "patient": {
       "intro": "El Índice de Masa Corporal (IMC) evalúa la relación entre tu peso y tu altura para ayudarte a conocer tu categoría de peso y riesgo cardiometabólico.",
+      "result_low": "Tu IMC está en el rango normal. Mantén una alimentación equilibrada y actividad física regular.",
+      "result_moderate": "Tu IMC está fuera del rango normal: por debajo de 18,5 indica bajo peso y a partir de 25, sobrepeso. Tu médico puede valorar la causa y aconsejarte sobre alimentación y actividad física.",
+      "result_high": "Tu IMC está en el rango de obesidad, que puede afectar a tu salud. Tu médico puede comprobar si hay enfermedades relacionadas y comentar contigo las opciones de tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Cuál es mi rango de peso saludable recomendado?",
@@ -3147,6 +3158,7 @@
       "result_low": "Tus respuestas se sitúan en el rango de síntomas mínimos o leves. Consulta si los síntomas persisten o dificultan tu vida diaria.",
       "result_moderate": "Tus respuestas indican síntomas depresivos moderados. Una valoración clínica ayudará a decidir los siguientes pasos.",
       "result_high": "Tus respuestas indican síntomas depresivos moderadamente graves o graves. Solicita una valoración clínica pronta.",
+      "suicide_alert": "Has marcado que has tenido pensamientos de que sería mejor estar muerto/a o de hacerte daño. Sea cual sea tu puntuación total, habla hoy mismo de ello con un profesional sanitario. Si ahora piensas en hacerte daño o no te sientes a salvo, llama al 024 o al 112 (España) e intenta no quedarte a solas. Hay ayuda y no tienes que pasar por esto en soledad.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué significa mi puntuación PHQ-9 para mi plan de tratamiento?",
@@ -3240,6 +3252,9 @@
     "result_label": "Puntuación Total GAD-7",
     "patient": {
       "intro": "El GAD-7 es un cuestionario de autoevaluación utilizado para evaluar sentimientos de ansiedad y preocupación durante las últimas 2 semanas.",
+      "result_low": "Tus respuestas se sitúan en el rango de síntomas de ansiedad mínimos o leves. No suele hacer falta un tratamiento específico. Consulta si los síntomas persisten o dificultan tu vida diaria.",
+      "result_moderate": "Tus respuestas indican síntomas de ansiedad moderados. Una valoración clínica ayudará a saber qué ocurre y si te conviene terapia psicológica u otro tratamiento.",
+      "result_high": "Tus respuestas indican síntomas de ansiedad graves. Solicita una valoración clínica pronta: hay tratamientos eficaces, como la terapia psicológica, la medicación o ambas.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué pasos puedo dar para reducir mis síntomas de ansiedad?",
@@ -3374,6 +3389,9 @@
     "result_label": "Puntuación Total CIWA-Ar",
     "patient": {
       "intro": "El protocolo CIWA-Ar mide los síntomas físicos y sensoriales asociados a la abstinencia de alcohol para guiar el tratamiento médico.",
+      "result_low": "No tienes síntomas de abstinencia de alcohol o son leves. No suele hacer falta medicación, pero avisa a tu equipo si alguna vez has tenido convulsiones o confusión grave (delirium tremens) al dejar el alcohol. Los síntomas pueden cambiar en los primeros días: pide ayuda si empeoran.",
+      "result_moderate": "Tus síntomas de abstinencia de alcohol son moderados. Lo habitual es que tu equipo te dé medicación para aliviarlos y te revise con frecuencia. No pases por esto sin atención médica; pide ayuda urgente si tienes una convulsión, confusión o alucinaciones.",
+      "result_high": "Tus síntomas de abstinencia de alcohol son graves, con un riesgo alto de convulsiones y confusión grave (delirium tremens). Es una urgencia médica que se puede tratar: necesitas medicación y vigilancia estrecha en un hospital. Si no estás en un centro sanitario, llama ahora al 112.",
       "ask_doctor": "Preguntas para el equipo médico:",
       "questions": [
         "¿Qué monitorización médica necesitaré durante mi periodo de abstinencia?",
@@ -3479,6 +3497,9 @@
     "result_label": "Puntuación Total COWS",
     "patient": {
       "intro": "La escala COWS cuantifica la intensidad de la abstinencia a opiáceos para iniciar de forma segura tratamientos como la buprenorfina.",
+      "result_low": "No tienes síntomas de abstinencia de opioides o son leves. Suele ser demasiado pronto para empezar la buprenorfina, porque hacerlo antes de tiempo puede empeorar la abstinencia de golpe. Tu equipo volverá a valorar tus síntomas.",
+      "result_moderate": "Tus síntomas de abstinencia de opioides son moderados. Suele ser un momento adecuado para empezar la buprenorfina, que los alivia. Tu equipo lo decidirá contigo; no la empieces por tu cuenta.",
+      "result_high": "Tus síntomas de abstinencia de opioides son graves o casi graves. Necesitas atención médica ahora para aliviarlos, y tu equipo puede valorar empezar la buprenorfina. Si no estás con un equipo médico, acude a urgencias. Hay tratamiento eficaz.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Es mi puntuación COWS suficiente para iniciar buprenorfina de forma segura sin desencadenar abstinencia precipitada?",
@@ -3521,6 +3542,9 @@
     "risk_alert": "Alerta Urgente de Seguridad: Puntuación de alto riesgo de suicidio. Se requiere evaluación psiquiátrica inmediata y medidas de supervisión 1 a 1.",
     "patient": {
       "intro": "La escala SAD PERSONS ayuda a los profesionales sanitarios a valorar los factores de riesgo de suicidio en triaje de urgencias.",
+      "result_low": "Esta escala encuentra pocos factores de riesgo, pero un resultado bajo no descarta que haya riesgo. Aun así se recomienda seguimiento con un profesional de salud mental. Si tienes pensamientos de suicidio, pide ayuda ahora, diga lo que diga este resultado.",
+      "result_moderate": "Esta escala encuentra varios factores de riesgo. Conviene que te vea pronto un profesional de salud mental y que tengas un seguimiento estrecho, sobre todo si cuentas con poco apoyo a tu alrededor. Si tienes pensamientos de suicidio, no esperes a la cita: pide ayuda ahora.",
+      "result_high": "Esta escala encuentra muchos factores de riesgo y necesitas que te valore de forma urgente, hoy mismo, un profesional de salud mental. Ve a urgencias o llama al 112, e intenta no quedarte a solas mientras tanto. Es posible que te propongan un ingreso para protegerte. Hay ayuda y no tienes que pasar por esto en soledad.",
       "ask_doctor": "Recursos de ayuda inmediata:",
       "questions": [
         "Si tú o alguien que conoces está en crisis, llama al 024 o al 112 (España/EU) inmediatamente.",
