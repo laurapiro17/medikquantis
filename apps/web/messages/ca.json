@@ -4153,6 +4153,9 @@
     },
     "patient": {
       "intro": "Aquesta eina estima el risc d'una operació de cor segons la teva salut i el tipus d'intervenció.",
+      "result_low": "El risc estimat de morir per l'operació és en el rang que se sol anomenar baix. El teu cirurgià et pot explicar què significa en el teu cas.",
+      "result_moderate": "El risc estimat de l'operació és en el rang que se sol anomenar intermedi. L'equip de cardiologia i cirurgia valorarà amb tu les opcions.",
+      "result_high": "El risc estimat de l'operació és en el rang que se sol anomenar alt. Pregunta si hi ha alternatives a la cirurgia.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quins riscos i beneficis té la cirurgia per a mi?",
@@ -4204,6 +4207,9 @@
     },
     "patient": {
       "intro": "Aquest índex estima com pot evolucionar una síndrome mielodisplàstica a partir d'anàlisis, cromosomes i mutacions.",
+      "result_low": "La teva malaltia és en un grup de risc més baix. El resultat depèn de quines proves genètiques s'hagin fet.",
+      "result_moderate": "La teva malaltia és en un grup de risc moderat. Els passos següents depenen també de la teva edat, la teva salut i altres proves.",
+      "result_high": "La teva malaltia és en un grup de risc més alt. Parla aviat amb el teu hematòleg sobre les opcions de tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quin tipus de síndrome mielodisplàstica tinc?",
@@ -4226,6 +4232,9 @@
     },
     "patient": {
       "intro": "Aquesta classificació fa servir la teva manca d'aire i les crisis recents per triar el primer tractament de la MPOC.",
+      "result_low": "Ets al grup A: pocs símptomes i sense aguditzacions. El tractament sol començar amb un sol medicament inhalat.",
+      "result_moderate": "Ets al grup B: més símptomes i sense aguditzacions. El tractament sol començar amb dos medicaments inhalats.",
+      "result_high": "Ets al grup E perquè has tingut aguditzacions. El tractament busca prevenir-ne de noves.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quin inhalador em convé i el faig servir bé?",
@@ -4263,6 +4272,9 @@
     },
     "patient": {
       "intro": "Aquest índex estima la gravetat d'una pneumònia i ajuda a decidir si es pot tractar a casa.",
+      "result_low": "La teva pneumònia és en el grup de risc baix. Pot ser possible tractar-la a casa si el teu metge hi està d'acord.",
+      "result_moderate": "La teva pneumònia és en un grup intermedi. El teu metge et pot proposar tractament a casa o una estada curta a l'hospital.",
+      "result_high": "La teva pneumònia és en un grup de risc alt. Es recomana tractar-la a l'hospital.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Em puc tractar a casa?",
@@ -4289,6 +4301,9 @@
     },
     "patient": {
       "intro": "Aquest índex estima el risc després d'un coàgul als pulmons i ajuda a decidir on tractar-te.",
+      "result_low": "La teva embòlia pulmonar és en un grup de risc baix. El teu metge pot valorar una alta precoç o el tractament a casa.",
+      "result_moderate": "La teva embòlia pulmonar és en un grup intermedi. Sol caldre ingrés i algunes proves del cor.",
+      "result_high": "La teva embòlia pulmonar és en un grup de risc alt. Necessites ingrés amb vigilància estreta.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Em puc tractar a casa?",
@@ -4310,6 +4325,8 @@
     },
     "patient": {
       "intro": "Sis preguntes de sí o no separen les embòlies pulmonars de baix risc de la resta.",
+      "result_low": "La teva embòlia pulmonar és en el grup de risc baix. El teu metge pot valorar una alta precoç o el tractament a casa.",
+      "result_high": "La teva embòlia pulmonar no és en el grup de risc baix. Sol caldre ingrés i algunes proves del cor.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Em puc tractar a casa?",
@@ -4331,6 +4348,8 @@
     },
     "patient": {
       "intro": "Aquesta escala descriu quant et falta l'aire en la vida diària.",
+      "result_low": "La manca d'aire et limita poc en el dia a dia. Avisa el teu metge si això canvia.",
+      "result_moderate": "La manca d'aire et limita en el dia a dia. El teu metge pot buscar-ne la causa i revisar el tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Per què em falta l'aire?",
@@ -4368,6 +4387,9 @@
     },
     "patient": {
       "intro": "Aquest índex estima com pot evolucionar una síndrome mielodisplàstica a partir de proves de medul·la i de sang.",
+      "result_low": "La teva malaltia és en un grup de risc més baix. El teu hematòleg t'explicarà quin seguiment o tractament necessites.",
+      "result_moderate": "La teva malaltia és en el grup de risc intermedi. Els passos següents depenen també de la teva edat, la teva salut i altres proves.",
+      "result_high": "La teva malaltia és en un grup de risc més alt. Parla aviat amb el teu hematòleg sobre les opcions de tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quin tipus de síndrome mielodisplàstica tinc?",
@@ -4388,6 +4410,9 @@
     },
     "patient": {
       "intro": "Aquesta classificació descriu com bomba el teu cor després d'un infart.",
+      "result_low": "No hi ha signes que el cor bombi malament després de l'infart.",
+      "result_moderate": "Hi ha signes lleus o moderats d'insuficiència cardíaca després de l'infart. Necessites vigilància estreta i tractament.",
+      "result_high": "Hi ha signes d'insuficiència cardíaca greu després de l'infart. Cal tractament hospitalari urgent.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "L'infart ha afectat la força del meu cor?",
@@ -4424,6 +4449,8 @@
     },
     "patient": {
       "intro": "Aquestes tres preguntes ajuden a detectar si el teu consum d'alcohol pot posar en risc la teva salut. No són un diagnòstic.",
+      "result_low": "Les teves respostes són per sota del nivell que suggereix un consum de risc. Repeteix les preguntes si canvia el teu consum.",
+      "result_high": "Les teves respostes suggereixen que el teu consum pot ser de risc. No és un diagnòstic: parla'n amb el teu metge.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "El meu consum d'alcohol està afectant la meva salut?",

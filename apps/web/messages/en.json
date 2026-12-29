@@ -4153,6 +4153,9 @@
     },
     "patient": {
       "intro": "This tool estimates the risk of heart surgery from your health and the type of operation.",
+      "result_low": "The estimated risk of dying from the operation is in the range usually called low. Your surgeon can explain what it means for you.",
+      "result_moderate": "The estimated risk of the operation is in the range usually called intermediate. The heart team will weigh the options with you.",
+      "result_high": "The estimated risk of the operation is in the range usually called high. Ask whether there are alternatives to surgery.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "What are the risks and benefits of surgery for me?",
@@ -4204,6 +4207,9 @@
     },
     "patient": {
       "intro": "This score estimates how a myelodysplastic syndrome may evolve, using blood tests, chromosomes and gene mutations.",
+      "result_low": "Your disease is in a lower-risk group. The result depends on which genetic tests have been done.",
+      "result_moderate": "Your disease is in a moderate-risk group. The next steps also depend on your age, health and other tests.",
+      "result_high": "Your disease is in a higher-risk group. Talk with your haematologist soon about treatment options.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Which type of myelodysplastic syndrome do I have?",
@@ -4226,6 +4232,9 @@
     },
     "patient": {
       "intro": "This classification uses your breathlessness and recent flare-ups to choose the first treatment for COPD.",
+      "result_low": "You are in group A: few symptoms and no flare-ups. Treatment usually starts with one inhaled medicine.",
+      "result_moderate": "You are in group B: more symptoms and no flare-ups. Treatment usually starts with two inhaled medicines.",
+      "result_high": "You are in group E because you have had flare-ups. Treatment aims to prevent new ones.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Which inhaler is right for me, and am I using it well?",
@@ -4263,6 +4272,9 @@
     },
     "patient": {
       "intro": "This index estimates how serious a pneumonia is and helps decide whether it can be treated at home.",
+      "result_low": "Your pneumonia is in the low-risk group. Treatment at home may be possible if your doctor agrees.",
+      "result_moderate": "Your pneumonia is in an intermediate group. Your doctor may suggest home treatment or a short stay in hospital.",
+      "result_high": "Your pneumonia is in a high-risk group. Hospital treatment is recommended.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Can I be treated at home?",
@@ -4289,6 +4301,9 @@
     },
     "patient": {
       "intro": "This index estimates the risk after a blood clot in the lungs and helps decide where to treat you.",
+      "result_low": "Your pulmonary embolism is in a low-risk group. Your doctor may consider an early discharge or treatment at home.",
+      "result_moderate": "Your pulmonary embolism is in an intermediate group. Hospital care and some heart tests are usually needed.",
+      "result_high": "Your pulmonary embolism is in a high-risk group. You need hospital care with close monitoring.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Can I be treated at home?",
@@ -4310,6 +4325,8 @@
     },
     "patient": {
       "intro": "Six yes/no questions separate low-risk from higher-risk lung clots.",
+      "result_low": "Your pulmonary embolism is in the low-risk group. Your doctor may consider an early discharge or treatment at home.",
+      "result_high": "Your pulmonary embolism is not in the low-risk group. Hospital care and some heart tests are usually needed.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Can I be treated at home?",
@@ -4331,6 +4348,8 @@
     },
     "patient": {
       "intro": "This scale describes how breathless you get in daily life.",
+      "result_low": "Breathlessness limits you little in daily life. Tell your doctor if this changes.",
+      "result_moderate": "Breathlessness limits your daily life. Your doctor can look for the cause and review your treatment.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Why do I get breathless?",
@@ -4368,6 +4387,9 @@
     },
     "patient": {
       "intro": "This score estimates how a myelodysplastic syndrome may evolve, using bone marrow and blood tests.",
+      "result_low": "Your disease is in a lower-risk group. Your haematologist will explain what follow-up or treatment you need.",
+      "result_moderate": "Your disease is in the intermediate-risk group. The next steps also depend on your age, health and other tests.",
+      "result_high": "Your disease is in a higher-risk group. Talk with your haematologist soon about treatment options.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Which type of myelodysplastic syndrome do I have?",
@@ -4388,6 +4410,9 @@
     },
     "patient": {
       "intro": "This classification describes how well your heart is pumping after a heart attack.",
+      "result_low": "There are no signs that the heart is failing to pump well after the heart attack.",
+      "result_moderate": "There are mild or moderate signs of heart failure after the heart attack. You need close monitoring and treatment.",
+      "result_high": "There are signs of severe heart failure after the heart attack. Urgent hospital treatment is needed.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Has the heart attack affected how my heart pumps?",
@@ -4424,6 +4449,8 @@
     },
     "patient": {
       "intro": "These three questions help detect whether your drinking may be putting your health at risk. They are not a diagnosis.",
+      "result_low": "Your answers are below the level that suggests risky drinking. Repeat the questions if your drinking changes.",
+      "result_high": "Your answers suggest that your drinking may be risky. This is not a diagnosis: talk about it with your doctor.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Is my drinking affecting my health?",

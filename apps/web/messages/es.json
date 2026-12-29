@@ -4153,6 +4153,9 @@
     },
     "patient": {
       "intro": "Esta herramienta estima el riesgo de una operación de corazón según tu salud y el tipo de intervención.",
+      "result_low": "El riesgo estimado de morir por la operación está en el rango que suele llamarse bajo. Tu cirujano puede explicarte qué significa en tu caso.",
+      "result_moderate": "El riesgo estimado de la operación está en el rango que suele llamarse intermedio. El equipo de cardiología y cirugía valorará contigo las opciones.",
+      "result_high": "El riesgo estimado de la operación está en el rango que suele llamarse alto. Pregunta si hay alternativas a la cirugía.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué riesgos y beneficios tiene la cirugía para mí?",
@@ -4204,6 +4207,9 @@
     },
     "patient": {
       "intro": "Este índice estima cómo puede evolucionar un síndrome mielodisplásico a partir de análisis, cromosomas y mutaciones.",
+      "result_low": "Tu enfermedad está en un grupo de riesgo más bajo. El resultado depende de qué pruebas genéticas se hayan hecho.",
+      "result_moderate": "Tu enfermedad está en un grupo de riesgo moderado. Los siguientes pasos dependen también de tu edad, tu salud y otras pruebas.",
+      "result_high": "Tu enfermedad está en un grupo de riesgo más alto. Habla pronto con tu hematólogo sobre las opciones de tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué tipo de síndrome mielodisplásico tengo?",
@@ -4226,6 +4232,9 @@
     },
     "patient": {
       "intro": "Esta clasificación usa tu falta de aire y tus crisis recientes para elegir el primer tratamiento de la EPOC.",
+      "result_low": "Estás en el grupo A: pocos síntomas y sin agudizaciones. El tratamiento suele empezar con un solo medicamento inhalado.",
+      "result_moderate": "Estás en el grupo B: más síntomas y sin agudizaciones. El tratamiento suele empezar con dos medicamentos inhalados.",
+      "result_high": "Estás en el grupo E porque has tenido agudizaciones. El tratamiento busca prevenir otras nuevas.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué inhalador me conviene y lo uso bien?",
@@ -4263,6 +4272,9 @@
     },
     "patient": {
       "intro": "Este índice estima la gravedad de una neumonía y ayuda a decidir si se puede tratar en casa.",
+      "result_low": "Tu neumonía está en el grupo de riesgo bajo. Puede ser posible tratarla en casa si tu médico está de acuerdo.",
+      "result_moderate": "Tu neumonía está en un grupo intermedio. Tu médico puede proponerte tratamiento en casa o una estancia corta en el hospital.",
+      "result_high": "Tu neumonía está en un grupo de riesgo alto. Se recomienda tratarla en el hospital.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Puedo tratarme en casa?",
@@ -4289,6 +4301,9 @@
     },
     "patient": {
       "intro": "Este índice estima el riesgo tras un coágulo en los pulmones y ayuda a decidir dónde tratarte.",
+      "result_low": "Tu embolia pulmonar está en un grupo de riesgo bajo. Tu médico puede valorar un alta temprana o el tratamiento en casa.",
+      "result_moderate": "Tu embolia pulmonar está en un grupo intermedio. Suele hacer falta ingreso y algunas pruebas del corazón.",
+      "result_high": "Tu embolia pulmonar está en un grupo de riesgo alto. Necesitas ingreso con vigilancia estrecha.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Puedo tratarme en casa?",
@@ -4310,6 +4325,8 @@
     },
     "patient": {
       "intro": "Seis preguntas de sí o no separan las embolias pulmonares de bajo riesgo del resto.",
+      "result_low": "Tu embolia pulmonar está en el grupo de riesgo bajo. Tu médico puede valorar un alta temprana o el tratamiento en casa.",
+      "result_high": "Tu embolia pulmonar no está en el grupo de riesgo bajo. Suele hacer falta ingreso y algunas pruebas del corazón.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Puedo tratarme en casa?",
@@ -4331,6 +4348,8 @@
     },
     "patient": {
       "intro": "Esta escala describe cuánto te falta el aire en la vida diaria.",
+      "result_low": "La falta de aire te limita poco en el día a día. Avisa a tu médico si esto cambia.",
+      "result_moderate": "La falta de aire te limita en el día a día. Tu médico puede buscar la causa y revisar el tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Por qué me falta el aire?",
@@ -4368,6 +4387,9 @@
     },
     "patient": {
       "intro": "Este índice estima cómo puede evolucionar un síndrome mielodisplásico a partir de pruebas de médula y de sangre.",
+      "result_low": "Tu enfermedad está en un grupo de riesgo más bajo. Tu hematólogo te explicará qué seguimiento o tratamiento necesitas.",
+      "result_moderate": "Tu enfermedad está en el grupo de riesgo intermedio. Los siguientes pasos dependen también de tu edad, tu salud y otras pruebas.",
+      "result_high": "Tu enfermedad está en un grupo de riesgo más alto. Habla pronto con tu hematólogo sobre las opciones de tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué tipo de síndrome mielodisplásico tengo?",
@@ -4388,6 +4410,9 @@
     },
     "patient": {
       "intro": "Esta clasificación describe cómo bombea tu corazón después de un infarto.",
+      "result_low": "No hay signos de que el corazón bombee mal después del infarto.",
+      "result_moderate": "Hay signos leves o moderados de insuficiencia cardíaca después del infarto. Necesitas vigilancia estrecha y tratamiento.",
+      "result_high": "Hay signos de insuficiencia cardíaca grave después del infarto. Se necesita tratamiento hospitalario urgente.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿El infarto ha afectado a la fuerza de mi corazón?",
@@ -4424,6 +4449,8 @@
     },
     "patient": {
       "intro": "Estas tres preguntas ayudan a detectar si tu consumo de alcohol puede poner en riesgo tu salud. No son un diagnóstico.",
+      "result_low": "Tus respuestas están por debajo del nivel que sugiere un consumo de riesgo. Repite las preguntas si cambia tu consumo.",
+      "result_high": "Tus respuestas sugieren que tu consumo puede ser de riesgo. No es un diagnóstico: háblalo con tu médico.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Mi consumo de alcohol está afectando a mi salud?",
