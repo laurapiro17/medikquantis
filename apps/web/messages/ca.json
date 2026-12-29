@@ -4147,5 +4147,361 @@
         }
       ]
     }
+  },
+  "euroscoreIi": {
+    "title": "EuroSCORE II",
+    "subtitle": "Mortalitat hospitalària prevista (%) després d'una cirurgia cardíaca.",
+    "fields": {
+      "age": "Edat (anys complerts)",
+      "sex": "Sexe",
+      "sex_male": "Home",
+      "sex_female": "Dona",
+      "renalFunction": "Aclariment de creatinina (Cockcroft-Gault)",
+      "renalFunction_normal": "> 85 ml/min",
+      "renalFunction_moderate": "50–85 ml/min",
+      "renalFunction_severe": "< 50 ml/min",
+      "renalFunction_dialysis": "En diàlisi",
+      "extracardiacArteriopathy": "Arteriopatia extracardíaca",
+      "poorMobility": "Mobilitat molt reduïda (musculoesquelètica o neurològica)",
+      "previousCardiacSurgery": "Cirurgia cardíaca prèvia",
+      "chronicLungDisease": "Malaltia pulmonar crònica (broncodilatadors o corticoides de manera perllongada)",
+      "activeEndocarditis": "Endocarditis activa (encara amb antibiòtic)",
+      "criticalPreoperativeState": "Estat preoperatori crític (arítmia ventricular, massatge cardíac, ventilació, inotròpics, baló de contrapulsació o fracàs renal agut)",
+      "insulinDiabetes": "Diabetis tractada amb insulina",
+      "nyha": "Classe NYHA",
+      "nyha_1": "I",
+      "nyha_2": "II",
+      "nyha_3": "III",
+      "nyha_4": "IV",
+      "ccs4Angina": "Angina de classe 4 de la CCS (en repòs)",
+      "lvFunction": "Fracció d'ejecció del ventricle esquerre",
+      "lvFunction_good": "> 50 %",
+      "lvFunction_moderate": "31–50 %",
+      "lvFunction_poor": "21–30 %",
+      "lvFunction_veryPoor": "≤ 20 %",
+      "recentMi": "Infart de miocardi en els últims 90 dies",
+      "pulmonaryPressure": "Pressió sistòlica de l'artèria pulmonar",
+      "pulmonaryPressure_normal": "< 31 mmHg",
+      "pulmonaryPressure_moderate": "31–55 mmHg",
+      "pulmonaryPressure_severe": "> 55 mmHg",
+      "urgency": "Urgència",
+      "urgency_elective": "Programada",
+      "urgency_urgent": "Urgent: s'ha d'operar en aquest ingrés",
+      "urgency_emergency": "Emergència: abans del següent dia laborable",
+      "urgency_salvage": "Rescat: massatge cardíac abans de l'anestèsia",
+      "procedureWeight": "Magnitud de la intervenció",
+      "procedureWeight_isolatedCabg": "Bypass coronari aïllat",
+      "procedureWeight_singleNonCabg": "Un procediment diferent del bypass",
+      "procedureWeight_two": "Dos procediments",
+      "procedureWeight_three": "Tres procediments o més",
+      "thoracicAorta": "Cirurgia de l'aorta toràcica"
+    },
+    "patient": {
+      "intro": "Aquesta eina estima el risc d'una operació de cor segons la teva salut i el tipus d'intervenció.",
+      "result_low": "El risc estimat de morir per l'operació és en el rang que se sol anomenar baix. El teu cirurgià et pot explicar què significa en el teu cas.",
+      "result_moderate": "El risc estimat de l'operació és en el rang que se sol anomenar intermedi. L'equip de cardiologia i cirurgia valorarà amb tu les opcions.",
+      "result_high": "El risc estimat de l'operació és en el rang que se sol anomenar alt. Pregunta si hi ha alternatives a la cirurgia.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Quins riscos i beneficis té la cirurgia per a mi?",
+        "Hi ha opcions menys invasives?",
+        "Es pot reduir el meu risc abans de l'operació?"
+      ]
+    }
+  },
+  "ipssM": {
+    "title": "IPSS-M (índex molecular de les síndromes mielodisplàstiques)",
+    "subtitle": "Risc en les síndromes mielodisplàstiques segons l'hemograma, la citogenètica i les mutacions.",
+    "fields": {
+      "hemoglobin": "Hemoglobina (g/dl)",
+      "platelets": "Plaquetes (×10⁹/l)",
+      "marrowBlasts": "Blastos a la medul·la òssia (%)",
+      "cytogenetics": "Categoria citogenètica (IPSS-R)",
+      "cytogenetics_veryGood": "Molt bo: −Y o del(11q)",
+      "cytogenetics_good": "Bo: normal, del(5q), del(12p), del(20q) o doble amb del(5q)",
+      "cytogenetics_intermediate": "Intermedi: del(7q), +8, +19, i(17q) o qualsevol altre",
+      "cytogenetics_poor": "Dolent: −7, inv(3)/t(3q)/del(3q), doble amb −7/del(7q) o complex amb 3 anomalies",
+      "cytogenetics_veryPoor": "Molt dolent: complex amb més de 3 anomalies",
+      "tp53": "TP53",
+      "tp53_none": "No mutat",
+      "tp53_single": "Una mutació, sense pèrdua de l'altre al·lel",
+      "tp53_multi": "Multihit: 2 o més mutacions, o 1 amb del(17p), pèrdua d'heterozigositat o VAF > 55 %",
+      "flt3": "FLT3 (ITD o TKD)",
+      "mllPtd": "MLL (KMT2A) PTD",
+      "npm1": "NPM1",
+      "runx1": "RUNX1",
+      "nras": "NRAS",
+      "etv6": "ETV6",
+      "idh2": "IDH2",
+      "cbl": "CBL",
+      "ezh2": "EZH2",
+      "u2af1": "U2AF1",
+      "srsf2": "SRSF2",
+      "dnmt3a": "DNMT3A",
+      "asxl1": "ASXL1",
+      "kras": "KRAS",
+      "sf3b1": "SF3B1",
+      "del5qWithoutComplex": "del(5q) sense −7/del(7q) ni cariotip complex",
+      "stag2": "STAG2",
+      "bcor": "BCOR",
+      "bcorl1": "BCORL1",
+      "otherGenes": "Quants d'aquests estan mutats? CEBPA, ETNK1, GATA2, GNB1, IDH1, NF1, PHF6, PPM1D, PRPF8, PTPN11, SETBP1, WT1",
+      "otherGenes_0": "Cap",
+      "otherGenes_1": "Un",
+      "otherGenes_2": "Dos o més"
+    },
+    "patient": {
+      "intro": "Aquest índex estima com pot evolucionar una síndrome mielodisplàstica a partir d'anàlisis, cromosomes i mutacions.",
+      "result_low": "La teva malaltia és en un grup de risc més baix. El resultat depèn de quines proves genètiques s'hagin fet.",
+      "result_moderate": "La teva malaltia és en un grup de risc moderat. Els passos següents depenen també de la teva edat, la teva salut i altres proves.",
+      "result_high": "La teva malaltia és en un grup de risc més alt. Parla aviat amb el teu hematòleg sobre les opcions de tractament.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Quin tipus de síndrome mielodisplàstica tinc?",
+        "Necessito tractament o només controls periòdics?",
+        "Podria ser una opció el trasplantament?"
+      ]
+    }
+  },
+  "goldAbe": {
+    "title": "Grups GOLD ABE (MPOC)",
+    "subtitle": "Símptomes i exacerbacions per triar el tractament inicial, segons GOLD 2026.",
+    "fields": {
+      "symptoms": "Símptomes",
+      "symptoms_few": "mMRC 0–1 i CAT < 10",
+      "symptoms_many": "mMRC ≥ 2 o CAT ≥ 10",
+      "exacerbations": "Exacerbacions en l'últim any",
+      "exacerbations_none": "Cap de moderada ni greu",
+      "exacerbations_oneModerate": "Una de moderada, sense ingrés",
+      "exacerbations_twoOrAdmission": "Dues o més de moderades, o almenys un ingrés"
+    },
+    "patient": {
+      "intro": "Aquesta classificació fa servir la teva manca d'aire i les crisis recents per triar el primer tractament de la MPOC.",
+      "result_low": "Ets al grup A: pocs símptomes i sense aguditzacions. El tractament sol començar amb un sol medicament inhalat.",
+      "result_moderate": "Ets al grup B: més símptomes i sense aguditzacions. El tractament sol començar amb dos medicaments inhalats.",
+      "result_high": "Ets al grup E perquè has tingut aguditzacions. El tractament busca prevenir-ne de noves.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Quin inhalador em convé i el faig servir bé?",
+        "Com puc prevenir les crisis?",
+        "M'ajudaria la rehabilitació respiratòria?"
+      ]
+    }
+  },
+  "psi": {
+    "title": "Índex de gravetat de la pneumònia (PSI)",
+    "subtitle": "Risc de mortalitat als 30 dies en la pneumònia adquirida a la comunitat.",
+    "fields": {
+      "age": "Edat (anys)",
+      "sex": "Sexe",
+      "sex_male": "Home",
+      "sex_female": "Dona",
+      "nursingHome": "Viu en una residència",
+      "neoplasticDisease": "Malaltia neoplàstica",
+      "liverDisease": "Hepatopatia",
+      "heartFailure": "Insuficiència cardíaca congestiva",
+      "cerebrovascularDisease": "Malaltia cerebrovascular",
+      "renalDisease": "Malaltia renal",
+      "alteredMentalStatus": "Alteració de l'estat mental",
+      "respiratoryRate30": "Freqüència respiratòria ≥ 30/min",
+      "systolicBelow90": "Pressió arterial sistòlica < 90 mmHg",
+      "temperatureAbnormal": "Temperatura < 35 °C o ≥ 40 °C",
+      "pulse125": "Freqüència cardíaca ≥ 125/min",
+      "phBelow735": "pH arterial < 7,35",
+      "bun30": "Nitrogen ureic en sang ≥ 30 mg/dl (11 mmol/l)",
+      "sodiumBelow130": "Sodi < 130 mmol/l",
+      "glucose250": "Glucosa ≥ 250 mg/dl",
+      "hematocritBelow30": "Hematòcrit < 30 %",
+      "hypoxaemia": "PaO₂ < 60 mmHg o SpO₂ < 90 %",
+      "pleuralEffusion": "Vessament pleural"
+    },
+    "patient": {
+      "intro": "Aquest índex estima la gravetat d'una pneumònia i ajuda a decidir si es pot tractar a casa.",
+      "result_low": "La teva pneumònia és en el grup de risc baix. Pot ser possible tractar-la a casa si el teu metge hi està d'acord.",
+      "result_moderate": "La teva pneumònia és en un grup intermedi. El teu metge et pot proposar tractament a casa o una estada curta a l'hospital.",
+      "result_high": "La teva pneumònia és en un grup de risc alt. Es recomana tractar-la a l'hospital.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Em puc tractar a casa?",
+        "Quins senyals d'alarma m'han de fer tornar?",
+        "Quan em tornaran a valorar?"
+      ]
+    }
+  },
+  "pesi": {
+    "title": "Índex de gravetat de l'embòlia pulmonar (PESI)",
+    "subtitle": "Mortalitat als 30 dies en l'embòlia pulmonar aguda confirmada.",
+    "fields": {
+      "age": "Edat (anys)",
+      "male": "Sexe masculí",
+      "cancer": "Càncer",
+      "heartFailure": "Insuficiència cardíaca",
+      "chronicLungDisease": "Malaltia pulmonar crònica",
+      "pulse110": "Freqüència cardíaca ≥ 110/min",
+      "systolicBelow100": "Pressió arterial sistòlica < 100 mmHg",
+      "respiratoryRate30": "Freqüència respiratòria ≥ 30/min",
+      "temperatureBelow36": "Temperatura < 36 °C",
+      "alteredMentalStatus": "Alteració de l'estat mental",
+      "saturationBelow90": "Saturació d'oxigen < 90 %"
+    },
+    "patient": {
+      "intro": "Aquest índex estima el risc després d'un coàgul als pulmons i ajuda a decidir on tractar-te.",
+      "result_low": "La teva embòlia pulmonar és en un grup de risc baix. El teu metge pot valorar una alta precoç o el tractament a casa.",
+      "result_moderate": "La teva embòlia pulmonar és en un grup intermedi. Sol caldre ingrés i algunes proves del cor.",
+      "result_high": "La teva embòlia pulmonar és en un grup de risc alt. Necessites ingrés amb vigilància estreta.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Em puc tractar a casa?",
+        "Quant de temps necessitaré anticoagulació?",
+        "Quins símptomes són una urgència?"
+      ]
+    }
+  },
+  "spesi": {
+    "title": "PESI simplificada (sPESI)",
+    "subtitle": "Risc ràpid de mortalitat als 30 dies en l'embòlia pulmonar aguda.",
+    "fields": {
+      "ageOver80": "Edat > 80 anys",
+      "cancer": "Càncer",
+      "cardiopulmonaryDisease": "Insuficiència cardíaca o malaltia pulmonar crònica",
+      "pulse110": "Freqüència cardíaca ≥ 110/min",
+      "systolicBelow100": "Pressió arterial sistòlica < 100 mmHg",
+      "saturationBelow90": "Saturació d'oxigen < 90 %"
+    },
+    "patient": {
+      "intro": "Sis preguntes de sí o no separen les embòlies pulmonars de baix risc de la resta.",
+      "result_low": "La teva embòlia pulmonar és en el grup de risc baix. El teu metge pot valorar una alta precoç o el tractament a casa.",
+      "result_high": "La teva embòlia pulmonar no és en el grup de risc baix. Sol caldre ingrés i algunes proves del cor.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Em puc tractar a casa?",
+        "Necessito més proves del cor?",
+        "Quins símptomes són una urgència?"
+      ]
+    }
+  },
+  "mmrcDyspnea": {
+    "title": "Escala de dispnea mMRC",
+    "subtitle": "Quant limita la dispnea l'activitat diària, de 0 a 4.",
+    "fields": {
+      "grade": "Dispnea",
+      "grade_0": "0: només amb exercici intens",
+      "grade_1": "1: en caminar de pressa en pla o pujar un pendent lleuger",
+      "grade_2": "2: camina més a poc a poc que les persones de la seva edat en pla, o s'ha d'aturar al seu propi pas",
+      "grade_3": "3: s'atura al cap d'uns 100 metres o de pocs minuts en pla",
+      "grade_4": "4: no pot sortir de casa per la dispnea, o li falta l'aire en vestir-se"
+    },
+    "patient": {
+      "intro": "Aquesta escala descriu quant et falta l'aire en la vida diària.",
+      "result_low": "La manca d'aire et limita poc en el dia a dia. Avisa el teu metge si això canvia.",
+      "result_moderate": "La manca d'aire et limita en el dia a dia. El teu metge pot buscar-ne la causa i revisar el tractament.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Per què em falta l'aire?",
+        "Es pot millorar el meu tractament?",
+        "M'ajudaria la rehabilitació respiratòria?"
+      ]
+    }
+  },
+  "ipssRMds": {
+    "title": "IPSS-R (síndromes mielodisplàstiques)",
+    "subtitle": "Pronòstic de les síndromes mielodisplàstiques segons la citogenètica, els blastos i l'hemograma.",
+    "fields": {
+      "cytogenetics": "Categoria citogenètica (IPSS-R)",
+      "cytogenetics_veryGood": "Molt bo: −Y o del(11q)",
+      "cytogenetics_good": "Bo: normal, del(5q), del(12p), del(20q) o doble amb del(5q)",
+      "cytogenetics_intermediate": "Intermedi: del(7q), +8, +19, i(17q) o qualsevol altre",
+      "cytogenetics_poor": "Dolent: −7, inv(3)/t(3q)/del(3q), doble amb −7/del(7q) o complex amb 3 anomalies",
+      "cytogenetics_veryPoor": "Molt dolent: complex amb més de 3 anomalies",
+      "marrowBlasts": "Blastos a la medul·la òssia",
+      "marrowBlasts_upTo2": "≤ 2 %",
+      "marrowBlasts_from2To5": "> 2 % a < 5 %",
+      "marrowBlasts_from5To10": "5–10 %",
+      "marrowBlasts_over10": "> 10 %",
+      "hemoglobin": "Hemoglobina",
+      "hemoglobin_atLeast10": "≥ 10 g/dl",
+      "hemoglobin_from8To10": "8 a < 10 g/dl",
+      "hemoglobin_below8": "< 8 g/dl",
+      "platelets": "Plaquetes",
+      "platelets_atLeast100": "≥ 100 ×10⁹/l",
+      "platelets_from50To100": "50 a < 100 ×10⁹/l",
+      "platelets_below50": "< 50 ×10⁹/l",
+      "neutrophils": "Neutròfils absoluts",
+      "neutrophils_atLeast08": "≥ 0,8 ×10⁹/l",
+      "neutrophils_below08": "< 0,8 ×10⁹/l"
+    },
+    "patient": {
+      "intro": "Aquest índex estima com pot evolucionar una síndrome mielodisplàstica a partir de proves de medul·la i de sang.",
+      "result_low": "La teva malaltia és en un grup de risc més baix. El teu hematòleg t'explicarà quin seguiment o tractament necessites.",
+      "result_moderate": "La teva malaltia és en el grup de risc intermedi. Els passos següents depenen també de la teva edat, la teva salut i altres proves.",
+      "result_high": "La teva malaltia és en un grup de risc més alt. Parla aviat amb el teu hematòleg sobre les opcions de tractament.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Quin tipus de síndrome mielodisplàstica tinc?",
+        "Necessito tractament o només controls periòdics?",
+        "Podria ser una opció el trasplantament?"
+      ]
+    }
+  },
+  "killip": {
+    "title": "Classificació de Killip",
+    "subtitle": "Gravetat clínica de la insuficiència cardíaca en l'infart agut de miocardi.",
+    "fields": {
+      "killipClass": "Troballes clíniques",
+      "killipClass_1": "I: sense estertors ni galop per S3",
+      "killipClass_2": "II: estertors en ≤ 50 % dels camps pulmonars, o S3",
+      "killipClass_3": "III: edema agut de pulmó, estertors en > 50 % dels camps pulmonars",
+      "killipClass_4": "IV: xoc cardiogènic"
+    },
+    "patient": {
+      "intro": "Aquesta classificació descriu com bomba el teu cor després d'un infart.",
+      "result_low": "No hi ha signes que el cor bombi malament després de l'infart.",
+      "result_moderate": "Hi ha signes lleus o moderats d'insuficiència cardíaca després de l'infart. Necessites vigilància estreta i tractament.",
+      "result_high": "Hi ha signes d'insuficiència cardíaca greu després de l'infart. Cal tractament hospitalari urgent.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "L'infart ha afectat la força del meu cor?",
+        "Necessito cures intensives?",
+        "De quins símptomes he d'avisar de seguida?"
+      ]
+    }
+  },
+  "auditC": {
+    "title": "AUDIT-C: cribratge del consum d'alcohol",
+    "subtitle": "Tres preguntes per detectar un consum de risc.",
+    "fields": {
+      "sex": "Sexe",
+      "sex_male": "Home",
+      "sex_female": "Dona",
+      "frequency": "Amb quina freqüència prens alguna beguda alcohòlica?",
+      "frequency_0": "Mai",
+      "frequency_1": "Un cop al mes o menys",
+      "frequency_2": "2–4 cops al mes",
+      "frequency_3": "2–3 cops per setmana",
+      "frequency_4": "4 o més cops per setmana",
+      "typicalDrinks": "Quantes begudes prens en un dia normal de consum?",
+      "typicalDrinks_0": "1–2",
+      "typicalDrinks_1": "3–4",
+      "typicalDrinks_2": "5–6",
+      "typicalDrinks_3": "7–9",
+      "typicalDrinks_4": "10 o més",
+      "sixOrMore": "Amb quina freqüència prens sis o més begudes en una sola ocasió?",
+      "sixOrMore_0": "Mai",
+      "sixOrMore_1": "Menys d'un cop al mes",
+      "sixOrMore_2": "Cada mes",
+      "sixOrMore_3": "Cada setmana",
+      "sixOrMore_4": "Cada dia o gairebé cada dia"
+    },
+    "patient": {
+      "intro": "Aquestes tres preguntes ajuden a detectar si el teu consum d'alcohol pot posar en risc la teva salut. No són un diagnòstic.",
+      "result_low": "Les teves respostes són per sota del nivell que suggereix un consum de risc. Repeteix les preguntes si canvia el teu consum.",
+      "result_high": "Les teves respostes suggereixen que el teu consum pot ser de risc. No és un diagnòstic: parla'n amb el teu metge.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "El meu consum d'alcohol està afectant la meva salut?",
+        "És segur que deixi de beure de cop?",
+        "Quina ajuda hi ha per beure menys?"
+      ]
+    }
   }
 }

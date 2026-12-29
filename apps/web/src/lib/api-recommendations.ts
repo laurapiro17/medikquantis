@@ -1165,6 +1165,211 @@ const recommendations: Record<string, Translations> = {
     ca: "Estadi IV de Rai (risc alt): limfocitosi amb trombocitopènia (plaquetes < 100 ×10⁹/L). En general cal tractar un cop confirmat l'origen medul·lar.",
   },
 
+  // euroscore-ii
+  EUROSCORE2_LOW: {
+    en: "Predicted mortality below 4%, usually described as low surgical risk. These bands are common in the literature but are not part of the original model.",
+    es: "Mortalidad prevista inferior al 4 %, que suele describirse como riesgo quirúrgico bajo. Estos rangos son habituales en la literatura, pero no forman parte del modelo original.",
+    ca: "Mortalitat prevista inferior al 4 %, que se sol descriure com a risc quirúrgic baix. Aquests rangs són habituals a la literatura, però no formen part del model original.",
+  },
+  EUROSCORE2_INTERMEDIATE: {
+    en: "Predicted mortality of 4-8%, usually described as intermediate surgical risk. Discuss the options in the Heart Team. These bands are common in the literature but are not part of the original model.",
+    es: "Mortalidad prevista del 4-8 %, que suele describirse como riesgo quirúrgico intermedio. Valorar las opciones en el Heart Team. Estos rangos son habituales en la literatura, pero no forman parte del modelo original.",
+    ca: "Mortalitat prevista del 4-8 %, que se sol descriure com a risc quirúrgic intermedi. Cal valorar les opcions al Heart Team. Aquests rangs són habituals a la literatura, però no formen part del model original.",
+  },
+  EUROSCORE2_HIGH: {
+    en: "Predicted mortality above 8%, usually described as high surgical risk. Discuss alternatives to surgery in the Heart Team. These bands are common in the literature but are not part of the original model.",
+    es: "Mortalidad prevista superior al 8 %, que suele describirse como riesgo quirúrgico alto. Valorar alternativas a la cirugía en el Heart Team. Estos rangos son habituales en la literatura, pero no forman parte del modelo original.",
+    ca: "Mortalitat prevista superior al 8 %, que se sol descriure com a risc quirúrgic alt. Cal valorar alternatives a la cirurgia al Heart Team. Aquests rangs són habituals a la literatura, però no formen part del model original.",
+  },
+
+  // ipss-m
+  IPSSM_VERY_LOW: {
+    en: "Very low risk (IPSS-M -1.5 or lower). A gene left unticked counts as not mutated, so missing results can underestimate the risk.",
+    es: "Riesgo muy bajo (IPSS-M de -1,5 o menos). Un gen sin marcar cuenta como no mutado, así que si faltan resultados el riesgo puede estar infraestimado.",
+    ca: "Risc molt baix (IPSS-M de -1,5 o menys). Un gen sense marcar compta com a no mutat, de manera que si falten resultats el risc pot estar infraestimat.",
+  },
+  IPSSM_LOW: {
+    en: "Low risk (IPSS-M above -1.5 to -0.5). A gene left unticked counts as not mutated, so missing results can underestimate the risk.",
+    es: "Riesgo bajo (IPSS-M por encima de -1,5 y hasta -0,5). Un gen sin marcar cuenta como no mutado, así que si faltan resultados el riesgo puede estar infraestimado.",
+    ca: "Risc baix (IPSS-M per sobre de -1,5 i fins a -0,5). Un gen sense marcar compta com a no mutat, de manera que si falten resultats el risc pot estar infraestimat.",
+  },
+  IPSSM_MODERATE_LOW: {
+    en: "Moderate low risk (IPSS-M above -0.5 to 0). A gene left unticked counts as not mutated, so missing results can underestimate the risk.",
+    es: "Riesgo moderado-bajo (IPSS-M por encima de -0,5 y hasta 0). Un gen sin marcar cuenta como no mutado, así que si faltan resultados el riesgo puede estar infraestimado.",
+    ca: "Risc moderat-baix (IPSS-M per sobre de -0,5 i fins a 0). Un gen sense marcar compta com a no mutat, de manera que si falten resultats el risc pot estar infraestimat.",
+  },
+  IPSSM_MODERATE_HIGH: {
+    en: "Moderate high risk (IPSS-M above 0 to 0.5). A gene left unticked counts as not mutated, so missing results can underestimate the risk.",
+    es: "Riesgo moderado-alto (IPSS-M por encima de 0 y hasta 0,5). Un gen sin marcar cuenta como no mutado, así que si faltan resultados el riesgo puede estar infraestimado.",
+    ca: "Risc moderat-alt (IPSS-M per sobre de 0 i fins a 0,5). Un gen sense marcar compta com a no mutat, de manera que si falten resultats el risc pot estar infraestimat.",
+  },
+  IPSSM_HIGH: {
+    en: "High risk (IPSS-M above 0.5 to 1.5). A gene left unticked counts as not mutated, so missing results can underestimate the risk.",
+    es: "Riesgo alto (IPSS-M por encima de 0,5 y hasta 1,5). Un gen sin marcar cuenta como no mutado, así que si faltan resultados el riesgo puede estar infraestimado.",
+    ca: "Risc alt (IPSS-M per sobre de 0,5 i fins a 1,5). Un gen sense marcar compta com a no mutat, de manera que si falten resultats el risc pot estar infraestimat.",
+  },
+  IPSSM_VERY_HIGH: {
+    en: "Very high risk (IPSS-M above 1.5). A gene left unticked counts as not mutated, so missing results can underestimate the risk.",
+    es: "Riesgo muy alto (IPSS-M superior a 1,5). Un gen sin marcar cuenta como no mutado, así que si faltan resultados el riesgo puede estar infraestimado.",
+    ca: "Risc molt alt (IPSS-M superior a 1,5). Un gen sense marcar compta com a no mutat, de manera que si falten resultats el risc pot estar infraestimat.",
+  },
+
+  // gold-abe
+  GOLD_A: {
+    en: "Group A: few symptoms and no exacerbations. Initial treatment: a bronchodilator.",
+    es: "Grupo A: pocos síntomas y sin exacerbaciones. Tratamiento inicial: un broncodilatador.",
+    ca: "Grup A: pocs símptomes i sense exacerbacions. Tractament inicial: un broncodilatador.",
+  },
+  GOLD_B: {
+    en: "Group B: more symptoms and no exacerbations. Initial treatment: LABA + LAMA.",
+    es: "Grupo B: más síntomas y sin exacerbaciones. Tratamiento inicial: LABA + LAMA.",
+    ca: "Grup B: més símptomes i sense exacerbacions. Tractament inicial: LABA + LAMA.",
+  },
+  GOLD_E_ONE_MODERATE: {
+    en: "Group E by GOLD 2026, because of a single moderate exacerbation. In the 2023 report this patient was in group A or B. Initial treatment: LABA + LAMA; consider adding an inhaled corticosteroid if blood eosinophils are 300/µL or more.",
+    es: "Grupo E según GOLD 2026, por una única exacerbación moderada. En el informe de 2023, este paciente quedaba en el grupo A o B. Tratamiento inicial: LABA + LAMA; considerar añadir un corticoide inhalado si los eosinófilos en sangre son 300/µl o más.",
+    ca: "Grup E segons GOLD 2026, per una única exacerbació moderada. A l'informe de 2023, aquest pacient quedava al grup A o B. Tractament inicial: LABA + LAMA; cal considerar afegir-hi un corticoide inhalat si els eosinòfils en sang són 300/µl o més.",
+  },
+  GOLD_E: {
+    en: "Group E: exacerbations, whatever the symptoms. Initial treatment: LABA + LAMA; consider adding an inhaled corticosteroid if blood eosinophils are 300/µL or more.",
+    es: "Grupo E: exacerbaciones, sean cuales sean los síntomas. Tratamiento inicial: LABA + LAMA; considerar añadir un corticoide inhalado si los eosinófilos en sangre son 300/µl o más.",
+    ca: "Grup E: exacerbacions, siguin quins siguin els símptomes. Tractament inicial: LABA + LAMA; cal considerar afegir-hi un corticoide inhalat si els eosinòfils en sang són 300/µl o més.",
+  },
+
+  // psi
+  PSI_CLASS_I_II: {
+    en: "Class I-II (<= 70 points): low 30-day mortality. Consider outpatient treatment if there is no hypoxaemia or social barrier.",
+    es: "Clase I-II (<= 70 puntos): mortalidad baja a 30 días. Valorar tratamiento ambulatorio si no hay hipoxemia ni impedimentos sociales.",
+    ca: "Classe I-II (<= 70 punts): mortalitat baixa als 30 dies. Valorar tractament ambulatori si no hi ha hipoxèmia ni impediments socials.",
+  },
+  PSI_CLASS_III: {
+    en: "Class III (71-90 points): 30-day mortality 0.9-2.8% in the original cohorts. Consider outpatient care or brief observation.",
+    es: "Clase III (71-90 puntos): mortalidad a 30 días del 0,9-2,8 % en las cohortes originales. Valorar tratamiento ambulatorio u observación breve.",
+    ca: "Classe III (71-90 punts): mortalitat als 30 dies del 0,9-2,8 % a les cohorts originals. Valorar tractament ambulatori o observació breu.",
+  },
+  PSI_CLASS_IV: {
+    en: "Class IV (91-130 points): high risk. Hospital admission is recommended.",
+    es: "Clase IV (91-130 puntos): riesgo alto. Se recomienda el ingreso hospitalario.",
+    ca: "Classe IV (91-130 punts): risc alt. Es recomana l'ingrés hospitalari.",
+  },
+  PSI_CLASS_V: {
+    en: "Class V (> 130 points): very high risk. Admit to hospital and assess the need for intensive care.",
+    es: "Clase V (> 130 puntos): riesgo muy alto. Ingreso hospitalario y valoración de la necesidad de UCI.",
+    ca: "Classe V (> 130 punts): risc molt alt. Ingrés hospitalari i valoració de la necessitat d'UCI.",
+  },
+
+  // pesi
+  PESI_CLASS_I: {
+    en: "Class I (<= 65): very low risk, 30-day mortality 0-1.6%. Consider early discharge or home treatment if otherwise suitable.",
+    es: "Clase I (<= 65): riesgo muy bajo, mortalidad a 30 días del 0-1,6 %. Valorar alta precoz o tratamiento domiciliario si el resto lo permite.",
+    ca: "Classe I (<= 65): risc molt baix, mortalitat als 30 dies del 0-1,6 %. Valorar alta precoç o tractament domiciliari si la resta ho permet.",
+  },
+  PESI_CLASS_II: {
+    en: "Class II (66-85): low risk, 30-day mortality 1.7-3.5%. Consider early discharge or home treatment if otherwise suitable.",
+    es: "Clase II (66-85): riesgo bajo, mortalidad a 30 días del 1,7-3,5 %. Valorar alta precoz o tratamiento domiciliario si el resto lo permite.",
+    ca: "Classe II (66-85): risc baix, mortalitat als 30 dies de l'1,7-3,5 %. Valorar alta precoç o tractament domiciliari si la resta ho permet.",
+  },
+  PESI_CLASS_III: {
+    en: "Class III (86-105): 30-day mortality 3.2-7.1%. Admit and assess right ventricular function and troponin.",
+    es: "Clase III (86-105): mortalidad a 30 días del 3,2-7,1 %. Ingreso y valoración de la función ventricular derecha y la troponina.",
+    ca: "Classe III (86-105): mortalitat als 30 dies del 3,2-7,1 %. Ingrés i valoració de la funció ventricular dreta i la troponina.",
+  },
+  PESI_CLASS_IV: {
+    en: "Class IV (106-125): 30-day mortality 4.0-11.4%. Admit and assess right ventricular function and troponin.",
+    es: "Clase IV (106-125): mortalidad a 30 días del 4,0-11,4 %. Ingreso y valoración de la función ventricular derecha y la troponina.",
+    ca: "Classe IV (106-125): mortalitat als 30 dies del 4,0-11,4 %. Ingrés i valoració de la funció ventricular dreta i la troponina.",
+  },
+  PESI_CLASS_V: {
+    en: "Class V (> 125): 30-day mortality 10.0-24.5%. Admit with close monitoring.",
+    es: "Clase V (> 125): mortalidad a 30 días del 10,0-24,5 %. Ingreso con monitorización estrecha.",
+    ca: "Classe V (> 125): mortalitat als 30 dies del 10,0-24,5 %. Ingrés amb monitoratge estret.",
+  },
+
+  // spesi
+  SPESI_LOW: {
+    en: "Low risk (0 points): 30-day mortality 1.0% in the derivation cohort. Consider early discharge or home treatment if otherwise suitable.",
+    es: "Riesgo bajo (0 puntos): mortalidad a 30 días del 1,0 % en la cohorte de derivación. Valorar alta precoz o tratamiento domiciliario si el resto lo permite.",
+    ca: "Risc baix (0 punts): mortalitat als 30 dies de l'1,0 % a la cohort de derivació. Valorar alta precoç o tractament domiciliari si la resta ho permet.",
+  },
+  SPESI_HIGH: {
+    en: "High risk (>= 1 point): 30-day mortality 10.9% in the derivation cohort. Admit and assess right ventricular function and troponin.",
+    es: "Riesgo alto (>= 1 punto): mortalidad a 30 días del 10,9 % en la cohorte de derivación. Ingreso y valoración de la función ventricular derecha y la troponina.",
+    ca: "Risc alt (>= 1 punt): mortalitat als 30 dies del 10,9 % a la cohort de derivació. Ingrés i valoració de la funció ventricular dreta i la troponina.",
+  },
+
+  // mmrc-dyspnea
+  MMRC_FEW_SYMPTOMS: {
+    en: "mMRC 0-1: few symptoms by the GOLD threshold for COPD.",
+    es: "mMRC 0-1: pocos síntomas según el umbral GOLD para la EPOC.",
+    ca: "mMRC 0-1: pocs símptomes segons el llindar GOLD per a la MPOC.",
+  },
+  MMRC_MORE_SYMPTOMS: {
+    en: "mMRC 2 or more: more symptoms by the GOLD threshold for COPD. Look for the cause and review the treatment.",
+    es: "mMRC de 2 o más: más síntomas según el umbral GOLD para la EPOC. Buscar la causa y revisar el tratamiento.",
+    ca: "mMRC de 2 o més: més símptomes segons el llindar GOLD per a la MPOC. Cal buscar-ne la causa i revisar el tractament.",
+  },
+
+  // ipss-r-mds
+  IPSSR_VERY_LOW: {
+    en: "Very low risk (0-1.5 points). Median overall survival was 8.8 years in the original untreated cohort.",
+    es: "Riesgo muy bajo (0-1,5 puntos). La mediana de supervivencia global fue de 8,8 años en la cohorte original, sin tratamiento.",
+    ca: "Risc molt baix (0-1,5 punts). La mediana de supervivència global va ser de 8,8 anys a la cohort original, sense tractament.",
+  },
+  IPSSR_LOW: {
+    en: "Low risk (2-3 points). Median overall survival was 5.3 years in the original untreated cohort.",
+    es: "Riesgo bajo (2-3 puntos). La mediana de supervivencia global fue de 5,3 años en la cohorte original, sin tratamiento.",
+    ca: "Risc baix (2-3 punts). La mediana de supervivència global va ser de 5,3 anys a la cohort original, sense tractament.",
+  },
+  IPSSR_INTERMEDIATE: {
+    en: "Intermediate risk (3.5-4.5 points). Median overall survival was 3.0 years in the original untreated cohort.",
+    es: "Riesgo intermedio (3,5-4,5 puntos). La mediana de supervivencia global fue de 3,0 años en la cohorte original, sin tratamiento.",
+    ca: "Risc intermedi (3,5-4,5 punts). La mediana de supervivència global va ser de 3,0 anys a la cohort original, sense tractament.",
+  },
+  IPSSR_HIGH: {
+    en: "High risk (5-6 points). Median overall survival was 1.6 years in the original untreated cohort.",
+    es: "Riesgo alto (5-6 puntos). La mediana de supervivencia global fue de 1,6 años en la cohorte original, sin tratamiento.",
+    ca: "Risc alt (5-6 punts). La mediana de supervivència global va ser de 1,6 anys a la cohort original, sense tractament.",
+  },
+  IPSSR_VERY_HIGH: {
+    en: "Very high risk (more than 6 points). Median overall survival was 0.8 years in the original untreated cohort.",
+    es: "Riesgo muy alto (más de 6 puntos). La mediana de supervivencia global fue de 0,8 años en la cohorte original, sin tratamiento.",
+    ca: "Risc molt alt (més de 6 punts). La mediana de supervivència global va ser de 0,8 anys a la cohort original, sense tractament.",
+  },
+
+  // killip
+  KILLIP_I: {
+    en: "Killip class I: no clinical signs of heart failure.",
+    es: "Clase I de Killip: sin signos clínicos de insuficiencia cardíaca.",
+    ca: "Classe I de Killip: sense signes clínics d'insuficiència cardíaca.",
+  },
+  KILLIP_II: {
+    en: "Killip class II: mild to moderate heart failure. Monitor closely and treat congestion.",
+    es: "Clase II de Killip: insuficiencia cardíaca leve o moderada. Vigilancia estrecha y tratamiento de la congestión.",
+    ca: "Classe II de Killip: insuficiència cardíaca lleu o moderada. Cal vigilància estreta i tractar la congestió.",
+  },
+  KILLIP_III: {
+    en: "Killip class III: acute pulmonary oedema. Needs urgent treatment in a monitored unit.",
+    es: "Clase III de Killip: edema agudo de pulmón. Requiere tratamiento urgente en una unidad monitorizada.",
+    ca: "Classe III de Killip: edema agut de pulmó. Requereix tractament urgent en una unitat monitorada.",
+  },
+  KILLIP_IV: {
+    en: "Killip class IV: cardiogenic shock. Needs immediate intensive care and urgent revascularisation assessment.",
+    es: "Clase IV de Killip: shock cardiogénico. Requiere cuidados intensivos inmediatos y valorar la revascularización urgente.",
+    ca: "Classe IV de Killip: xoc cardiogènic. Requereix cures intensives immediates i valorar la revascularització urgent.",
+  },
+
+  // audit-c
+  AUDITC_NEGATIVE: {
+    en: "Negative screen: below the cut-off (4 points in men, 3 in women). Repeat it if drinking changes.",
+    es: "Cribado negativo: por debajo del punto de corte (4 puntos en hombres, 3 en mujeres). Repetirlo si cambia el consumo.",
+    ca: "Cribratge negatiu: per sota del punt de tall (4 punts en homes, 3 en dones). Cal repetir-lo si canvia el consum.",
+  },
+  AUDITC_POSITIVE: {
+    en: "Positive screen: at or above the cut-off (4 points in men, 3 in women). Possible hazardous drinking; complete the assessment, since the AUDIT-C alone is not diagnostic.",
+    es: "Cribado positivo: igual o por encima del punto de corte (4 puntos en hombres, 3 en mujeres). Posible consumo de riesgo; completar la evaluación, porque el AUDIT-C por sí solo no es diagnóstico.",
+    ca: "Cribratge positiu: igual o per sobre del punt de tall (4 punts en homes, 3 en dones). Possible consum de risc; cal completar l'avaluació, perquè l'AUDIT-C per si sol no és diagnòstic.",
+  },
+
   // SNOT-22
   SNOT22_MILD: {
     en: "Mild sinonasal symptom burden (0-20). Limited impact on daily life on this basis alone.",
