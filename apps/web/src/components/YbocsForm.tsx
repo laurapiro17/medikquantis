@@ -83,7 +83,6 @@ export function YbocsForm() {
           evidenceGrade={result.evidenceGrade}
           i18nNamespace="ybocs"
           shareableInputs={parsed.data}
-          scoreRange={ybocs.calculator.scoreRange}
         />
       )}
     </div>

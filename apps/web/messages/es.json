@@ -2821,6 +2821,9 @@
     },
     "patient": {
       "intro": "Esta calculadora determina tu Índice de Masa Corporal (IMC), Área de Superficie Corporal (ASC) y Peso Corporal Ideal en función de tu peso y altura.",
+      "result_low": "Tu IMC está en el rango normal. Mantén una alimentación equilibrada y actividad física regular.",
+      "result_moderate": "Tu IMC está fuera del rango normal: por debajo de 18,5 indica bajo peso y a partir de 25, sobrepeso. Tu médico puede valorar la causa y aconsejarte sobre alimentación y actividad física.",
+      "result_high": "Tu IMC está en el rango de obesidad, que puede afectar a tu salud. Tu médico puede comprobar si hay enfermedades relacionadas y comentar contigo las opciones de tratamiento.",
       "ask_doctor": "Preguntas para tu equipo médico:",
       "questions": [
         "¿Cuál es mi rango objetivo de IMC?",
@@ -2866,6 +2869,9 @@
     },
     "patient": {
       "intro": "Esta calculadora estima el volumen de líquido necesario para tratar la hipernatremia (nivel elevado de sodio en sangre).",
+      "result_low": "No se ha calculado ningún déficit de agua: tu sodio en sangre está en el objetivo o por debajo.",
+      "result_moderate": "A tu cuerpo le falta agua y tu sodio en sangre está por encima del objetivo. Tu equipo médico repondrá el líquido despacio, porque corregirlo demasiado rápido puede ser perjudicial.",
+      "result_high": "A tu cuerpo le falta una cantidad importante de agua y tu sodio en sangre está por encima del objetivo. Tu equipo médico repondrá el líquido despacio y repetirá los análisis, porque corregirlo demasiado rápido puede ser perjudicial.",
       "ask_doctor": "Preguntas para tu equipo médico:",
       "questions": [
         "¿Qué ha causado el aumento de sodio en mi sangre?",
@@ -2906,6 +2912,9 @@
     },
     "patient": {
       "intro": "Esta calculadora mide el grado de resistencia a la insulina a partir de análisis de sangre en ayunas.",
+      "result_low": "Tu cuerpo responde bien a la insulina. Tu riesgo de resistencia a la insulina es bajo.",
+      "result_moderate": "Tu resultado sugiere una resistencia a la insulina inicial o leve. La actividad física y una alimentación saludable pueden ayudar, y tu médico puede proponerte controles periódicos.",
+      "result_high": "Tu resultado sugiere una resistencia a la insulina significativa, que aumenta el riesgo de diabetes tipo 2 y de enfermedad cardiovascular. No significa que tengas diabetes; comenta con tu médico los siguientes pasos.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué significa mi resultado de HOMA-IR para mi riesgo de diabetes?",
@@ -3542,6 +3551,9 @@
     },
     "patient": {
       "intro": "Este índice estima el pronóstico de un linfoma agresivo, como el linfoma B difuso de células grandes, a partir de cinco datos que se valoran antes del tratamiento: la edad, un análisis de sangre llamado LDH, cuánto limita la enfermedad tu actividad diaria, lo extendida que está y si afecta a órganos fuera de los ganglios.",
+      "result_low": "Tu linfoma está en el grupo de riesgo bajo, el de pronóstico más favorable. Tu hematólogo puede explicarte qué significa para tu tratamiento.",
+      "result_moderate": "Tu linfoma está en uno de los dos grupos de riesgo intermedio. Tu hematólogo combinará este resultado con otras pruebas para planificar el tratamiento.",
+      "result_high": "Tu linfoma está en el grupo de riesgo alto. Esto describe a grupos de pacientes y no predice qué pasará en tu caso; comenta con tu hematólogo las opciones de tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Cuál es mi IPI y cómo cambia mi plan de tratamiento?",
@@ -3584,6 +3596,9 @@
     },
     "patient": {
       "intro": "Esta estadificación clasifica la leucemia linfática crónica (LLC) del estadio 0 al IV según si hay ganglios aumentados de tamaño, el bazo o el hígado agrandados, anemia o un descenso de las plaquetas. Los estadios se agrupan en riesgo bajo, intermedio y alto.",
+      "result_low": "Tu leucemia está en el grupo de riesgo bajo (estadio 0). Lo habitual es hacer controles periódicos sin empezar tratamiento.",
+      "result_moderate": "Tu leucemia está en el grupo de riesgo intermedio (estadio I o II). Solo se empieza tratamiento si hay signos de que la enfermedad está activa; si no, se hace seguimiento.",
+      "result_high": "Tu leucemia está en el grupo de riesgo alto (estadio III o IV), porque hay anemia o plaquetas bajas. Suele recomendarse tratamiento cuando se confirma que la causa es la leucemia.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿En qué estadio de Rai estoy y a qué grupo de riesgo corresponde?",
@@ -3629,6 +3644,9 @@
     },
     "patient": {
       "intro": "Esta escala ayuda a valorar, en pocas horas, la probabilidad de que un cuadro con plaquetas bajas y destrucción de glóbulos rojos sea una púrpura trombótica trombocitopénica (PTT), una urgencia médica causada por la falta de la enzima ADAMTS13. Utiliza siete resultados que suelen estar ya disponibles.",
+      "result_low": "Es poco probable que sea una PTT. Tu equipo buscará otra causa de las plaquetas bajas y de la destrucción de glóbulos rojos.",
+      "result_moderate": "Es posible que sea una PTT. Tu equipo medirá la enzima ADAMTS13 y decidirá con hematología si necesitas un recambio plasmático.",
+      "result_high": "Es bastante probable que sea una PTT, que es una urgencia médica. El recambio plasmático suele empezarse de forma urgente, sin esperar el resultado de ADAMTS13.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué probabilidad hay de que tenga una PTT?",
@@ -3669,6 +3687,9 @@
     },
     "patient": {
       "intro": "Esta estadificación estima el pronóstico del mieloma múltiple al diagnóstico a partir de dos análisis de sangre: la beta-2 microglobulina, que refleja la cantidad de enfermedad y la función renal, y la albúmina. Divide a los pacientes en estadios I, II y III.",
+      "result_low": "Tu mieloma está en estadio I, el de pronóstico más favorable. Tu hematólogo puede explicarte qué significa para tu tratamiento.",
+      "result_moderate": "Tu mieloma está en estadio II, el intermedio. Tu hematólogo combinará este resultado con otras pruebas para planificar el tratamiento.",
+      "result_high": "Tu mieloma está en estadio III, el más avanzado de esta escala. Los problemas de riñón también pueden elevar este resultado, y no predice qué pasará en tu caso; coméntalo con tu hematólogo.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿En qué estadio ISS estoy y cambian el resultado mis pruebas genéticas?",
@@ -3711,6 +3732,9 @@
     },
     "patient": {
       "intro": "Esta estadificación afina el ISS en el mieloma múltiple de nuevo diagnóstico añadiendo dos resultados: alteraciones genéticas de las células del mieloma y un análisis de sangre llamado LDH. Divide a los pacientes en estadios I, II y III.",
+      "result_low": "Tu mieloma está en estadio I, el de pronóstico más favorable. Tu hematólogo puede explicarte qué significa para tu tratamiento.",
+      "result_moderate": "Tu mieloma está en estadio II, el intermedio. Tu hematólogo tendrá en cuenta este resultado al planificar el tratamiento.",
+      "result_high": "Tu mieloma está en estadio III, el de mayor riesgo de esta escala. Esto describe a grupos de pacientes y no predice qué pasará en tu caso; comenta con tu hematólogo las opciones de tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Cuál es mi estadio R-ISS y qué alteraciones genéticas se han encontrado?",
@@ -3764,6 +3788,9 @@
     },
     "patient": {
       "intro": "Esta escala valora si la coagulación de la sangre se ha alterado de forma generalizada como complicación de otra enfermedad grave.",
+      "result_low": "Estos análisis no muestran signos de una alteración generalizada de la coagulación. Pueden repetirse si la enfermedad de base continúa o tu situación cambia.",
+      "result_moderate": "Algunos resultados de la coagulación están alterados, pero no cumplen los criterios de una alteración generalizada establecida. Tu equipo puede repetir los análisis en 1-2 días.",
+      "result_high": "Los resultados son compatibles con una alteración generalizada de la coagulación, que es grave. Tu equipo tratará la enfermedad que la causa y repetirá los análisis cada día.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué enfermedad de base ha provocado esta alteración de la coagulación?",
@@ -3818,6 +3845,9 @@
     },
     "patient": {
       "intro": "Esta escala calcula la probabilidad de que la heparina sea la causa de la bajada de plaquetas.",
+      "result_low": "Es poco probable que la heparina sea la causa de la bajada de plaquetas. Tu equipo buscará otra causa; no dejes la heparina por tu cuenta.",
+      "result_moderate": "Es posible que la heparina sea la causa de la bajada de plaquetas. Tu equipo puede pedir análisis específicos y valorar si hay que suspender la heparina.",
+      "result_high": "Es bastante probable que la heparina sea la causa de la bajada de plaquetas. Lo habitual es que tu equipo suspenda la heparina, la cambie por otro anticoagulante y lo confirme con análisis.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Debo dejar la heparina mientras esperamos los resultados?",
@@ -3864,6 +3894,9 @@
     },
     "patient": {
       "intro": "Esta escala calcula la probabilidad de que aparezca una trombosis (un coágulo en la sangre) durante el tratamiento de quimioterapia, a partir del tipo de tumor y de algunos valores de la analítica.",
+      "result_low": "Tu riesgo de trombosis durante la quimioterapia es bajo. No hace falta medicación preventiva, pero es importante que conozcas los síntomas de una trombosis.",
+      "result_moderate": "Tu riesgo de trombosis durante la quimioterapia es intermedio. La medicación preventiva no se recomienda de forma sistemática; tu equipo lo revaluará si cambia tu situación.",
+      "result_high": "Tu riesgo de trombosis durante la quimioterapia es alto. Suele recomendarse medicación para prevenirla, salvo que tengas riesgo de sangrado.",
       "ask_doctor": "Preguntas para tu oncólogo:",
       "questions": [
         "¿Mi riesgo justifica empezar heparina de bajo peso molecular preventiva?",
@@ -3906,6 +3939,9 @@
     },
     "patient": {
       "intro": "Esta estadificación clasifica la leucemia linfática crónica (LLC) en tres grupos —A, B y C— según cuántas zonas con ganglios linfáticos, el bazo o el hígado están afectados, y según si hay anemia o un descenso de las plaquetas.",
+      "result_low": "Tu leucemia está en estadio A, el más inicial. Lo habitual es hacer controles periódicos sin empezar tratamiento.",
+      "result_moderate": "Tu leucemia está en estadio B, el intermedio. Solo se empieza tratamiento si hay signos de que la enfermedad está activa; si no, se hace seguimiento.",
+      "result_high": "Tu leucemia está en estadio C, porque hay anemia o plaquetas bajas. Suele recomendarse tratamiento.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿En qué estadio de Binet estoy y qué significa para mi pronóstico?",
@@ -3952,6 +3988,9 @@
     },
     "patient": {
       "intro": "Este cuestionario calcula la probabilidad de que tengas apnea del sueño, un trastorno en el que la respiración se interrumpe brevemente muchas veces durante la noche.",
+      "result_low": "Tu riesgo de apnea del sueño es bajo. Solo por este resultado no suele hacer falta un estudio del sueño.",
+      "result_moderate": "Tu riesgo de apnea del sueño es intermedio. Tu médico puede proponerte más pruebas según tus síntomas y otras enfermedades que tengas.",
+      "result_high": "Tu riesgo de apnea del sueño es alto. Se recomienda un estudio del sueño para confirmarlo. Si te van a operar, coméntaselo al anestesista.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Necesito un estudio del sueño para confirmarlo?",
@@ -4004,6 +4043,9 @@
     },
     "patient": {
       "intro": "Este cuestionario valora tu tendencia a quedarte dormido o a dar cabezadas en ocho situaciones de la vida diaria, no solo si te sientes cansado.",
+      "result_low": "Tu nivel de somnolencia durante el día es normal. Si aun así notas sueño o cansancio, coméntalo con tu médico.",
+      "result_moderate": "Tienes más somnolencia de lo normal durante el día. Tu médico puede estudiar si hay un trastorno del sueño, sobre todo si persiste o afecta a tu vida diaria.",
+      "result_high": "Tienes una somnolencia intensa durante el día. Consulta pronto con tu médico para estudiar si hay un trastorno del sueño y no conduzcas si notas sueño.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Puede esta somnolencia diurna deberse a un trastorno del sueño?",
@@ -4072,6 +4114,9 @@
     },
     "patient": {
       "intro": "Este cuestionario valora cómo te han afectado 22 síntomas nasales, de oídos, de sueño y de estado de ánimo durante las últimas dos semanas.",
+      "result_low": "Tus síntomas de nariz y senos paranasales son leves y afectan poco a tu vida diaria. Coméntalos con tu médico si persisten o empeoran.",
+      "result_moderate": "Tus síntomas de nariz y senos paranasales son moderados y afectan a tu calidad de vida. Conviene que tu médico los valore y te proponga tratamiento.",
+      "result_high": "Tus síntomas de nariz y senos paranasales son graves y afectan mucho a tu vida diaria. Se recomienda que te valore un especialista en otorrinolaringología.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Esta puntuación refleja una sinusitis crónica u otra causa?",

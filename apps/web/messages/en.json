@@ -2821,6 +2821,9 @@
     },
     "patient": {
       "intro": "This calculator determines your Body Mass Index (BMI), Body Surface Area (BSA), and Ideal Body Weight based on your height and weight.",
+      "result_low": "Your BMI is in the normal range. Keep up a balanced diet and regular physical activity.",
+      "result_moderate": "Your BMI is outside the normal range: below 18.5 is underweight and from 25 is overweight. Your doctor can look into the cause and advise you on diet and physical activity.",
+      "result_high": "Your BMI is in the obesity range, which can affect your health. Your doctor can check for related conditions and discuss the treatment options with you.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "What is my target BMI range?",
@@ -2866,6 +2869,9 @@
     },
     "patient": {
       "intro": "This calculator estimates the amount of fluid needed to treat hypernatremia (high blood sodium level).",
+      "result_low": "No water deficit has been calculated: your blood sodium is at or below the target.",
+      "result_moderate": "Your body is short of water and your blood sodium is above the target. Your care team will replace the fluid slowly, because correcting it too fast can be harmful.",
+      "result_high": "Your body is short of a large amount of water and your blood sodium is above the target. Your care team will replace the fluid slowly and repeat your blood tests, because correcting it too fast can be harmful.",
       "ask_doctor": "Questions to ask your care team:",
       "questions": [
         "What caused my blood sodium to rise?",
@@ -2906,6 +2912,9 @@
     },
     "patient": {
       "intro": "This calculator measures your level of insulin resistance using fasting blood test results.",
+      "result_low": "Your body responds well to insulin. Your risk of insulin resistance is low.",
+      "result_moderate": "Your result suggests early or mild insulin resistance. Physical activity and a healthy diet can help, and your doctor may suggest regular check-ups.",
+      "result_high": "Your result suggests significant insulin resistance, which raises the risk of type 2 diabetes and heart disease. It does not mean you have diabetes; discuss the next steps with your doctor.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "What does my HOMA-IR score mean for my diabetes risk?",
@@ -3542,6 +3551,9 @@
     },
     "patient": {
       "intro": "This index estimates the outlook of an aggressive lymphoma, such as diffuse large B-cell lymphoma, from five features checked before treatment: age, a blood test called LDH, how much the illness limits daily activity, how widespread the disease is, and whether it affects organs outside the lymph nodes.",
+      "result_low": "Your lymphoma is in the low-risk group, the one with the most favourable outlook. Your haematologist can explain what this means for your treatment.",
+      "result_moderate": "Your lymphoma is in one of the two intermediate-risk groups. Your haematologist will combine this result with other tests to plan your treatment.",
+      "result_high": "Your lymphoma is in the high-risk group. This describes groups of patients and does not predict what will happen to you; discuss your treatment options with your haematologist.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "What is my IPI score and how does it change my treatment plan?",
@@ -3584,6 +3596,9 @@
     },
     "patient": {
       "intro": "This staging system classifies chronic lymphocytic leukaemia (CLL) from stage 0 to IV according to whether there are swollen lymph nodes, an enlarged spleen or liver, anaemia or a low platelet count. The stages are grouped into low, intermediate and high risk.",
+      "result_low": "Your leukaemia is in the low-risk group (stage 0). The usual approach is regular check-ups without starting treatment.",
+      "result_moderate": "Your leukaemia is in the intermediate-risk group (stage I or II). Treatment is started only if there are signs that the disease is active; otherwise it is monitored.",
+      "result_high": "Your leukaemia is in the high-risk group (stage III or IV), because there is anaemia or a low platelet count. Treatment is usually recommended once it is confirmed that the leukaemia is the cause.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "What Rai stage am I in and which risk group does it belong to?",
@@ -3629,6 +3644,9 @@
     },
     "patient": {
       "intro": "This score helps doctors judge, within hours, how likely it is that a condition with low platelets and red-cell breakdown is thrombotic thrombocytopenic purpura (TTP), a medical emergency caused by a lack of the ADAMTS13 enzyme. It uses seven results that are usually already available.",
+      "result_low": "TTP is unlikely. Your team will look for another cause of the low platelets and red-cell breakdown.",
+      "result_moderate": "TTP is possible. Your team will measure the ADAMTS13 enzyme and decide with haematology whether you need plasma exchange.",
+      "result_high": "TTP is quite likely, and it is a medical emergency. Plasma exchange is usually started urgently, without waiting for the ADAMTS13 result.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "How likely is it that I have TTP?",
@@ -3669,6 +3687,9 @@
     },
     "patient": {
       "intro": "This staging system estimates the outlook of multiple myeloma at diagnosis from two blood tests: beta-2 microglobulin, which reflects the amount of disease and kidney function, and albumin. It divides patients into stages I, II and III.",
+      "result_low": "Your myeloma is in stage I, the one with the most favourable outlook. Your haematologist can explain what this means for your treatment.",
+      "result_moderate": "Your myeloma is in stage II, the intermediate stage. Your haematologist will combine this result with other tests to plan your treatment.",
+      "result_high": "Your myeloma is in stage III, the most advanced on this scale. Kidney problems can also raise this result, and it does not predict what will happen to you; discuss it with your haematologist.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "What ISS stage am I in, and do my genetic test results change it?",
@@ -3711,6 +3732,9 @@
     },
     "patient": {
       "intro": "This staging system refines the ISS for newly diagnosed multiple myeloma by adding two results: genetic changes in the myeloma cells and a blood test called LDH. It divides patients into stages I, II and III.",
+      "result_low": "Your myeloma is in stage I, the one with the most favourable outlook. Your haematologist can explain what this means for your treatment.",
+      "result_moderate": "Your myeloma is in stage II, the intermediate stage. Your haematologist will take this result into account when planning your treatment.",
+      "result_high": "Your myeloma is in stage III, the highest-risk stage on this scale. This describes groups of patients and does not predict what will happen to you; discuss your treatment options with your haematologist.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "What is my R-ISS stage, and which genetic changes were found?",
@@ -3764,6 +3788,9 @@
     },
     "patient": {
       "intro": "This score assesses whether blood clotting has become disturbed throughout the body as a complication of another serious illness.",
+      "result_low": "These blood tests show no sign of a widespread clotting problem. They may be repeated if the underlying illness continues or your condition changes.",
+      "result_moderate": "Some clotting results are altered, but they do not meet the criteria for a fully developed widespread clotting problem. Your team may repeat the tests in 1-2 days.",
+      "result_high": "The results are compatible with a widespread clotting problem, which is serious. Your team will treat the illness causing it and repeat the blood tests every day.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Which underlying illness caused this clotting problem?",
@@ -3818,6 +3845,9 @@
     },
     "patient": {
       "intro": "This score estimates how likely it is that heparin is causing the drop in platelets.",
+      "result_low": "It is unlikely that heparin is causing the drop in platelets. Your team will look for another cause; do not stop heparin on your own.",
+      "result_moderate": "Heparin might be causing the drop in platelets. Your team may order specific blood tests and consider stopping heparin.",
+      "result_high": "It is quite likely that heparin is causing the drop in platelets. Your team will usually stop heparin, switch to a different anticoagulant and confirm it with blood tests.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Do I need to stop heparin while we wait for the results?",
@@ -3864,6 +3894,9 @@
     },
     "patient": {
       "intro": "This score estimates how likely you are to develop a blood clot during chemotherapy, based on your tumour type and a few blood test results.",
+      "result_low": "Your risk of a blood clot during chemotherapy is low. Preventive medication is not needed, but it is important to know the symptoms of a clot.",
+      "result_moderate": "Your risk of a blood clot during chemotherapy is intermediate. Preventive medication is not routinely recommended; your team will reassess if your situation changes.",
+      "result_high": "Your risk of a blood clot during chemotherapy is high. Medication to prevent clots is usually recommended, unless you have a risk of bleeding.",
       "ask_doctor": "Questions for your oncologist:",
       "questions": [
         "Does my risk justify starting preventive low-molecular-weight heparin?",
@@ -3906,6 +3939,9 @@
     },
     "patient": {
       "intro": "This staging system classifies chronic lymphocytic leukaemia (CLL) into three groups — A, B and C — based on how many areas with lymph nodes, the spleen or the liver are involved, and on whether anaemia or a drop in platelets is present.",
+      "result_low": "Your leukaemia is in stage A, the earliest stage. The usual approach is regular check-ups without starting treatment.",
+      "result_moderate": "Your leukaemia is in stage B, the intermediate stage. Treatment is started only if there are signs that the disease is active; otherwise it is monitored.",
+      "result_high": "Your leukaemia is in stage C, because there is anaemia or a low platelet count. Treatment is usually recommended.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "What Binet stage am I in and what does it mean for my prognosis?",
@@ -3952,6 +3988,9 @@
     },
     "patient": {
       "intro": "This questionnaire estimates how likely you are to have sleep apnoea, a condition where breathing briefly stops many times during the night.",
+      "result_low": "Your risk of sleep apnoea is low. A sleep study is not usually needed on the basis of this result alone.",
+      "result_moderate": "Your risk of sleep apnoea is intermediate. Your doctor may suggest further tests depending on your symptoms and other conditions.",
+      "result_high": "Your risk of sleep apnoea is high. A sleep study is recommended to confirm it. If you are going to have surgery, tell the anaesthetist.",
       "ask_doctor": "Questions for your doctor:",
       "questions": [
         "Do I need a sleep study to confirm this?",
@@ -4004,6 +4043,9 @@
     },
     "patient": {
       "intro": "This questionnaire assesses how likely you are to doze off or fall asleep in eight everyday situations, not just how tired you feel.",
+      "result_low": "Your level of daytime sleepiness is normal. If you still feel sleepy or tired, mention it to your doctor.",
+      "result_moderate": "You are sleepier than normal during the day. Your doctor may look for a sleep disorder, especially if it persists or affects your daily life.",
+      "result_high": "You have severe daytime sleepiness. See your doctor soon to look for a sleep disorder, and do not drive if you feel sleepy.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "Could my daytime sleepiness be caused by a sleep disorder?",
@@ -4072,6 +4114,9 @@
     },
     "patient": {
       "intro": "This questionnaire assesses how 22 nasal, ear, sleep and mood-related symptoms have affected you over the past two weeks.",
+      "result_low": "Your nose and sinus symptoms are mild and have little impact on your daily life. Mention them to your doctor if they persist or get worse.",
+      "result_moderate": "Your nose and sinus symptoms are moderate and affect your quality of life. It is worth seeing your doctor for assessment and treatment.",
+      "result_high": "Your nose and sinus symptoms are severe and greatly affect your daily life. Assessment by an ear, nose and throat specialist is recommended.",
       "ask_doctor": "Questions to ask your doctor:",
       "questions": [
         "Does this score reflect chronic sinusitis or another cause?",

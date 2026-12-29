@@ -38,26 +38,18 @@ interface ResultPanelProps {
   unit?: string;
   i18nNamespace: string;
   shareableInputs?: Record<string, unknown>;
-  scoreRange?: { min: number; max: number };
 }
 
-function RiskSpectrumMeter({
-  score,
-  tier,
-  scoreRange,
-}: {
-  score: number;
-  tier: Tier;
-  scoreRange?: { min: number; max: number };
-}) {
-  const t = useTranslations();
-  const min = scoreRange?.min ?? 0;
-  const max = scoreRange?.max ?? (tier === "low" ? 3 : tier === "moderate" ? 6 : 10);
+// Centre of each third of the bar. Placed by tier, not by score: in some scales
+// a low score is the bad end, and tier cut-offs rarely split the range evenly.
+const tierPosition: Record<Tier, number> = {
+  low: 17,
+  moderate: 50,
+  high: 83,
+};
 
-  const percentage = Math.min(
-    96,
-    Math.max(4, Math.round(((score - min) / (max - min || 1)) * 100))
-  );
+function RiskSpectrumMeter({ tier }: { tier: Tier }) {
+  const t = useTranslations();
 
   return (
     <div className="mt-4 space-y-2">
@@ -65,7 +57,7 @@ function RiskSpectrumMeter({
         <div className="h-full w-full rounded-full bg-gradient-to-r from-emerald-500 via-amber-500 to-rose-600 opacity-90 dark:from-emerald-400 dark:via-amber-400 dark:to-rose-500" />
         <div
           className="absolute top-0 bottom-0 w-3 -ml-1.5 rounded-full bg-white border-2 border-slate-900 shadow-md transition-all duration-700 ease-out dark:bg-slate-950 dark:border-white"
-          style={{ left: `${percentage}%` }}
+          style={{ left: `${tierPosition[tier]}%` }}
         />
       </div>
 
@@ -95,7 +87,6 @@ export function ResultPanel({
   unit,
   i18nNamespace,
   shareableInputs,
-  scoreRange,
 }: ResultPanelProps) {
   const t = useTranslations();
   const [lit, setLit] = useState(false);
@@ -160,7 +151,7 @@ export function ResultPanel({
           </span>
         </div>
 
-        <RiskSpectrumMeter score={score} tier={tier} scoreRange={scoreRange} />
+        <RiskSpectrumMeter tier={tier} />
 
         <p className="mt-5 text-slate-900 dark:text-slate-100">{recommendation}</p>
 
