@@ -23,7 +23,7 @@ bibliography: paper.bib
 
 # Summary
 
-`MedikQuantis` is an open-source platform of 84 validated clinical calculators
+`MedikQuantis` is an open-source platform of 110 validated clinical calculators
 and risk scores across 20 specialties, each available in Catalan, Spanish and
 English. Clinical scores turn a handful of patient findings into a number that
 guides a decision, such as whether to start an anticoagulant or admit a patient

@@ -4527,5 +4527,792 @@
         "Quina ajuda hi ha per beure menys?"
       ]
     }
+  },
+  "hcmRiskScd": {
+    "title": "HCM Risk-SCD (miocardiopatia hipertròfica)",
+    "subtitle": "Risc (%) de mort sobtada als 5 anys en adults amb miocardiopatia hipertròfica.",
+    "fields": {
+      "age": "Edat (anys)",
+      "maxWallThickness": "Gruix parietal màxim (mm)",
+      "leftAtrialDiameter": "Diàmetre de l'aurícula esquerra (mm)",
+      "maxLvotGradient": "Gradient màxim del tracte de sortida del ventricle esquerre (mmHg)",
+      "familyHistoryScd": "Antecedents familiars de mort sobtada",
+      "nsvt": "Taquicàrdia ventricular no sostinguda",
+      "unexplainedSyncope": "Síncope de causa no aclarida"
+    },
+    "patient": {
+      "intro": "Aquesta eina estima el risc d'una arítmia perillosa en persones amb el múscul del cor engruixit.",
+      "result_low": "El risc estimat d'una arítmia perillosa en els propers 5 anys és baix. Mantén les revisions, perquè pot canviar.",
+      "result_moderate": "El risc estimat d'una arítmia perillosa és intermedi. El teu cardiòleg pot parlar amb tu sobre un desfibril·lador.",
+      "result_high": "El risc estimat d'una arítmia perillosa és alt. Parla aviat amb el teu cardiòleg sobre un desfibril·lador.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "M'hauria de plantejar un desfibril·lador?",
+        "Quins esports o esforços he d'evitar?",
+        "S'han de revisar els meus familiars?"
+      ]
+    }
+  },
+  "dukeTreadmill": {
+    "title": "Puntuació de Duke per a la prova d'esforç",
+    "subtitle": "Pronòstic en la sospita de malaltia coronària a partir de la prova d'esforç.",
+    "fields": {
+      "exerciseMinutes": "Durada de l'exercici (minuts, protocol de Bruce)",
+      "stDeviation": "Desviació màxima del segment ST (mm)",
+      "angina": "Angina durant la prova",
+      "angina_0": "Cap",
+      "angina_1": "Angina no limitant",
+      "angina_2": "Angina que obliga a parar"
+    },
+    "patient": {
+      "intro": "Aquesta puntuació fa servir la teva prova d'esforç per estimar el teu risc cardíac.",
+      "result_low": "La teva prova d'esforç és en el grup de risc baix.",
+      "result_moderate": "La teva prova d'esforç és en el grup de risc intermedi. El teu metge et pot proposar més proves.",
+      "result_high": "La teva prova d'esforç és en el grup de risc alt. El teu cardiòleg et pot proposar estudiar les artèries del cor.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Què ha mostrat la meva prova d'esforç?",
+        "Necessito més proves del cor?",
+        "Quant exercici puc fer amb seguretat?"
+      ]
+    }
+  },
+  "sgarbossaSmith": {
+    "title": "Criteris de Sgarbossa modificats per Smith",
+    "subtitle": "Diagnòstic per ECG de l'oclusió coronària aguda amb bloqueig de branca esquerra.",
+    "fields": {
+      "concordantElevation": "Elevació concordant de l'ST ≥ 1 mm en alguna derivació",
+      "concordantDepression": "Descens de l'ST ≥ 1 mm en V1, V2 o V3",
+      "discordantRatio": "Elevació discordant de l'ST ≥ 1 mm amb un quocient ST/S ≤ −0,25"
+    },
+    "patient": {
+      "intro": "Aquests criteris ajuden a llegir un ECG quan se sospita un infart.",
+      "result_low": "L'ECG no mostra aquests signes d'infart, però això no el descarta. Poden caldre més proves.",
+      "result_high": "L'ECG mostra signes que suggereixen una artèria del cor obstruïda. Cal atenció urgent.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Què ha mostrat el meu ECG?",
+        "Necessito un cateterisme urgent?",
+        "Es repetirà l'ECG?"
+      ]
+    }
+  },
+  "ankleBrachialIndex": {
+    "title": "Índex turmell-braç (ITB)",
+    "subtitle": "Detecció de la malaltia arterial perifèrica a partir de la pressió al turmell i al braç.",
+    "fields": {
+      "ankleSystolic": "Pressió sistòlica més alta del turmell en aquesta cama (mmHg)",
+      "brachialSystolic": "Pressió sistòlica braquial més alta dels dos braços (mmHg)"
+    },
+    "patient": {
+      "intro": "Aquesta prova compara la pressió del turmell amb la del braç per veure si la sang arriba bé a les cames.",
+      "result_low": "El resultat és normal en repòs: la sang arriba bé a aquesta cama. Si et fa mal en caminar, digues-ho al teu metge.",
+      "result_moderate": "El resultat no és concloent. Pot caldre una altra prova per comprovar la circulació d'aquesta cama.",
+      "result_high": "El resultat suggereix que les artèries d'aquesta cama estan estretides. Parla amb el teu metge sobre el tractament i els passos següents.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Tinc un problema de circulació a les cames?",
+        "Necessito una altra prova, com una ecografia?",
+        "Què puc fer per millorar la circulació?"
+      ]
+    }
+  },
+  "lightCriteria": {
+    "title": "Criteris de Light",
+    "subtitle": "Exsudat o transsudat en un vessament pleural.",
+    "fields": {
+      "pleuralProtein": "Proteïnes en líquid pleural (g/l)",
+      "serumProtein": "Proteïnes en sèrum (g/l)",
+      "pleuralLdh": "LDH en líquid pleural (U/l)",
+      "serumLdh": "LDH en sèrum (U/l)",
+      "ldhUpperLimit": "Límit superior normal de l'LDH sèrica al teu laboratori (U/l)"
+    },
+    "patient": {
+      "intro": "Aquests criteris analitzen el líquid que envolta el pulmó per ajudar a saber per què s'ha acumulat.",
+      "result_low": "El líquid és del tipus anomenat transsudat. Sovint es deu a un problema fora del pulmó, com la insuficiència cardíaca.",
+      "result_moderate": "El líquid és del tipus anomenat exsudat. Pot tenir moltes causes i solen caldre més proves per trobar la teva.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Què està causant el líquid?",
+        "Necessito més proves?",
+        "Cal drenar el líquid?"
+      ]
+    }
+  },
+  "severeCap": {
+    "title": "Criteris de pneumònia greu (ATS/IDSA)",
+    "subtitle": "Pneumònia comunitària greu: 1 criteri major o 3 de menors.",
+    "fields": {
+      "septicShock": "Major: xoc sèptic amb vasopressors",
+      "mechanicalVentilation": "Major: insuficiència respiratòria amb ventilació mecànica",
+      "respiratoryRate30": "Freqüència respiratòria ≥ 30/min",
+      "pafi250": "PaO₂/FiO₂ ≤ 250",
+      "multilobar": "Infiltrats multilobars",
+      "confusion": "Confusió o desorientació",
+      "bun20": "Nitrogen ureic en sang ≥ 20 mg/dl",
+      "leukopenia": "Leucòcits < 4.000/µl",
+      "thrombocytopenia": "Plaquetes < 100.000/µl",
+      "hypothermia": "Temperatura central < 36 °C",
+      "hypotension": "Hipotensió que requereix fluidoteràpia intensiva"
+    },
+    "patient": {
+      "intro": "Aquests criteris ajuden a decidir si una pneumònia necessita cures intensives.",
+      "result_low": "La teva pneumònia no compleix els criteris de pneumònia greu. El teu metge decidirà on tractar-la.",
+      "result_high": "La teva pneumònia compleix els criteris de pneumònia greu. Pots necessitar cures intensives.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito cures intensives?",
+        "Quines proves buscaran la causa?",
+        "Com em controlaran?"
+      ]
+    }
+  },
+  "bode": {
+    "title": "Índex BODE per a la MPOC",
+    "subtitle": "Pronòstic de la MPOC segons IMC, obstrucció, dispnea i capacitat d'exercici.",
+    "fields": {
+      "bmi": "Índex de massa corporal",
+      "bmi_0": "> 21 kg/m²",
+      "bmi_1": "≤ 21 kg/m²",
+      "fev1": "FEV₁ (% del teòric)",
+      "fev1_0": "≥ 65 %",
+      "fev1_1": "50-64 %",
+      "fev1_2": "36-49 %",
+      "fev1_3": "≤ 35 %",
+      "dyspnoea": "Dispnea (grau mMRC)",
+      "dyspnoea_0": "mMRC 0-1",
+      "dyspnoea_1": "mMRC 2",
+      "dyspnoea_2": "mMRC 3",
+      "dyspnoea_3": "mMRC 4",
+      "walkDistance": "Distància en la marxa de 6 minuts",
+      "walkDistance_0": "≥ 350 m",
+      "walkDistance_1": "250-349 m",
+      "walkDistance_2": "150-249 m",
+      "walkDistance_3": "≤ 149 m"
+    },
+    "patient": {
+      "intro": "Aquest índex combina pes, funció pulmonar, dispnea i distància caminada per descriure com d'avançada està la MPOC.",
+      "result_low": "La teva MPOC és en el grup de menys risc. Mantenir-te actiu i no fumar ajuden que continuï així.",
+      "result_moderate": "La teva MPOC és en un grup intermedi. La rehabilitació pulmonar i revisar el tractament poden ajudar.",
+      "result_high": "La teva MPOC és en un grup de més risc. Un pneumòleg hauria de revisar el teu tractament i les teves opcions.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "M'ajudaria la rehabilitació pulmonar?",
+        "Com puc frenar la malaltia?",
+        "Quan s'ha de repetir?"
+      ]
+    }
+  },
+  "faced": {
+    "title": "Escala FACED per a bronquièctasis",
+    "subtitle": "Gravetat de les bronquièctasis no degudes a fibrosi quística segons la mortalitat als 5 anys.",
+    "fields": {
+      "fev1Below50": "FEV₁ < 50 % del teòric",
+      "age70": "Edat ≥ 70 anys",
+      "pseudomonas": "Colonització crònica per Pseudomonas aeruginosa",
+      "lobes3": "Tres o més lòbuls afectats",
+      "dyspnoea": "Dispnea mMRC de grau 3-4"
+    },
+    "patient": {
+      "intro": "Aquesta escala descriu la gravetat de les teves bronquièctasis a partir de cinc dades senzilles.",
+      "result_low": "Les teves bronquièctasis són en el grup lleu.",
+      "result_moderate": "Les teves bronquièctasis són en el grup moderat. El teu metge pot revisar com elimines el moc i com prevenir les aguditzacions.",
+      "result_high": "Les teves bronquièctasis són en el grup greu. Es recomana seguiment per un especialista.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Tinc una infecció crònica?",
+        "Com puc eliminar millor el moc?",
+        "Quan he de repetir les proves?"
+      ]
+    }
+  },
+  "flipi": {
+    "title": "FLIPI (índex pronòstic internacional del limfoma fol·licular)",
+    "subtitle": "Pronòstic del limfoma fol·licular en el moment del diagnòstic a partir de cinc factors adversos.",
+    "fields": {
+      "ageOver60": "Edat > 60 anys",
+      "stageIIIorIV": "Estadi d'Ann Arbor III–IV",
+      "haemoglobinLow": "Hemoglobina < 120 g/L",
+      "nodalAreasOver4": "Més de 4 àrees ganglionars afectades",
+      "ldhElevated": "LDH per sobre del límit superior de la normalitat"
+    },
+    "patient": {
+      "intro": "Aquest índex classifica el limfoma fol·licular segons l'evolució esperada, a partir de la teva edat, l'extensió de la malaltia i dues anàlisis de sang.",
+      "result_low": "El teu limfoma és en el grup de risc baix. Algunes persones no necessiten tractament de seguida.",
+      "result_moderate": "El teu limfoma és en el grup de risc intermedi. El tractament depèn també dels teus símptomes i de la seva extensió.",
+      "result_high": "El teu limfoma és en el grup de risc alt. Això per si sol no vol dir que necessitis tractament ara: parla'n amb el teu hematòleg.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito tractament ara o podem vigilar i esperar?",
+        "Què significa el meu grup de risc en el meu cas?",
+        "Quins símptomes he de comunicar entre visites?"
+      ]
+    }
+  },
+  "cllIpi": {
+    "title": "CLL-IPI (leucèmia limfocítica crònica)",
+    "subtitle": "Pronòstic de la leucèmia limfocítica crònica segons la genètica, l'estadi i l'edat.",
+    "fields": {
+      "tp53": "del(17p) o mutació de TP53",
+      "ighvUnmutated": "IGHV no mutat",
+      "beta2Over35": "β2-microglobulina > 3,5 mg/l",
+      "advancedStage": "Estadi Rai I–IV o Binet B–C",
+      "ageOver65": "Edat > 65 anys"
+    },
+    "patient": {
+      "intro": "Aquest índex estima com pot evolucionar la leucèmia limfocítica crònica a partir de proves genètiques, una anàlisi de sang, l'estadi i la teva edat.",
+      "result_low": "La teva leucèmia és en el grup de risc baix. Moltes persones d'aquest grup només necessiten revisions.",
+      "result_moderate": "La teva leucèmia és en el grup de risc intermedi. El tractament depèn també dels teus símptomes i anàlisis.",
+      "result_high": "La teva leucèmia és en un grup de més risc. Aquest índex és anterior als tractaments actuals: pregunta al teu hematòleg què significa avui.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito tractament ara o podem vigilar i esperar?",
+        "Què signifiquen les meves proves genètiques per al tractament?",
+        "Quins símptomes he de comunicar entre visites?"
+      ]
+    }
+  },
+  "ipsetThrombosis": {
+    "title": "IPSET-trombosi revisat (trombocitèmia essencial)",
+    "subtitle": "Categoria de risc trombòtic en la trombocitèmia essencial segons l'edat, JAK2 i l'antecedent de trombosi.",
+    "fields": {
+      "thrombosisHistory": "Antecedent de trombosi",
+      "ageOver60": "Edat > 60 anys",
+      "jak2Mutated": "Mutació JAK2 V617F"
+    },
+    "patient": {
+      "intro": "Aquesta eina estima la probabilitat de trombosi en la trombocitèmia essencial, una malaltia amb massa plaquetes.",
+      "result_low": "El teu risc de trombosi és en un grup baix. No comencis ni deixis l'aspirina sense consultar-ho amb el teu metge.",
+      "result_moderate": "El teu risc de trombosi és en el grup intermedi. El teu hematòleg decidirà amb tu quin tractament necessites.",
+      "result_high": "El teu risc de trombosi és en el grup alt. Se sol valorar un tractament per reduir-lo.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito aspirina o un fàrmac per abaixar les plaquetes?",
+        "Quins factors de risc cardiovascular he de controlar?",
+        "Quins símptomes de trombosi requereixen atenció urgent?"
+      ]
+    }
+  },
+  "slimCrab": {
+    "title": "Criteris SLiM-CRAB (mieloma múltiple)",
+    "subtitle": "Diagnòstic del mieloma múltiple: cèl·lules plasmàtiques clonals i almenys un esdeveniment definitori.",
+    "fields": {
+      "clonalPlasmaCells": "Requisit: cèl·lules plasmàtiques clonals a la medul·la ≥ 10 % o plasmocitoma confirmat per biòpsia",
+      "plasmaCells60": "S: cèl·lules plasmàtiques clonals ≥ 60 %",
+      "lightChainRatio": "Li: quocient de cadenes lleugeres lliures afectada/no afectada ≥ 100 (cadena afectada ≥ 100 mg/l)",
+      "mriLesions": "M: més d'1 lesió focal ≥ 5 mm a la ressonància",
+      "hypercalcaemia": "C: calci > 2,75 mmol/l (11 mg/dl), o > 0,25 mmol/l per sobre del límit superior normal",
+      "renalFailure": "R: creatinina > 177 µmol/l (2 mg/dl) o aclariment < 40 ml/min",
+      "anaemia": "A: hemoglobina < 10 g/dl, o > 2 g/dl per sota del límit inferior normal",
+      "boneLesions": "B: almenys 1 lesió osteolítica"
+    },
+    "patient": {
+      "intro": "Aquests criteris ajuden a decidir si una malaltia de les cèl·lules plasmàtiques és un mieloma que necessita tractament.",
+      "result_low": "Les dades introduïdes no donen suport a un mieloma múltiple. El teu metge pot buscar una altra causa dels teus resultats.",
+      "result_moderate": "Hi ha cèl·lules plasmàtiques anormals, però no es compleixen els criteris de mieloma. Necessites seguiment per hematologia.",
+      "result_high": "Les dades introduïdes compleixen els criteris de mieloma múltiple. Un hematòleg ho ha de confirmar i parlar amb tu del tractament.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Tinc un mieloma o una fase prèvia?",
+        "Necessito tractament ara?",
+        "De quins símptomes he d'avisar de seguida?"
+      ]
+    }
+  },
+  "audit": {
+    "title": "AUDIT (test d'identificació de trastorns per consum d'alcohol)",
+    "subtitle": "Deu preguntes per detectar un consum de risc i una possible dependència.",
+    "fields": {
+      "frequency": "Amb quina freqüència prens alguna beguda alcohòlica?",
+      "frequency_0": "Mai",
+      "frequency_1": "Un cop al mes o menys",
+      "frequency_2": "2–4 cops al mes",
+      "frequency_3": "2–3 cops per setmana",
+      "frequency_4": "4 o més cops per setmana",
+      "typicalDrinks": "Quantes begudes prens en un dia normal de consum?",
+      "typicalDrinks_0": "1–2",
+      "typicalDrinks_1": "3–4",
+      "typicalDrinks_2": "5–6",
+      "typicalDrinks_3": "7–9",
+      "typicalDrinks_4": "10 o més",
+      "sixOrMore": "Amb quina freqüència prens sis o més begudes en una sola ocasió?",
+      "sixOrMore_0": "Mai",
+      "sixOrMore_1": "Menys d'un cop al mes",
+      "sixOrMore_2": "Cada mes",
+      "sixOrMore_3": "Cada setmana",
+      "sixOrMore_4": "Cada dia o gairebé cada dia",
+      "unableToStop": "En l'últim any, amb quina freqüència no vas poder parar de beure un cop havies començat?",
+      "unableToStop_0": "Mai",
+      "unableToStop_1": "Menys d'un cop al mes",
+      "unableToStop_2": "Cada mes",
+      "unableToStop_3": "Cada setmana",
+      "unableToStop_4": "Cada dia o gairebé cada dia",
+      "failedExpectations": "En l'últim any, amb quina freqüència no vas poder fer el que s'esperava de tu perquè havies begut?",
+      "failedExpectations_0": "Mai",
+      "failedExpectations_1": "Menys d'un cop al mes",
+      "failedExpectations_2": "Cada mes",
+      "failedExpectations_3": "Cada setmana",
+      "failedExpectations_4": "Cada dia o gairebé cada dia",
+      "morningDrink": "En l'últim any, amb quina freqüència vas necessitar beure al matí per refer-te després d'haver begut molt?",
+      "morningDrink_0": "Mai",
+      "morningDrink_1": "Menys d'un cop al mes",
+      "morningDrink_2": "Cada mes",
+      "morningDrink_3": "Cada setmana",
+      "morningDrink_4": "Cada dia o gairebé cada dia",
+      "guilt": "En l'últim any, amb quina freqüència vas tenir culpa o remordiments després de beure?",
+      "guilt_0": "Mai",
+      "guilt_1": "Menys d'un cop al mes",
+      "guilt_2": "Cada mes",
+      "guilt_3": "Cada setmana",
+      "guilt_4": "Cada dia o gairebé cada dia",
+      "blackout": "En l'últim any, amb quina freqüència no vas poder recordar què havia passat la nit anterior perquè havies begut?",
+      "blackout_0": "Mai",
+      "blackout_1": "Menys d'un cop al mes",
+      "blackout_2": "Cada mes",
+      "blackout_3": "Cada setmana",
+      "blackout_4": "Cada dia o gairebé cada dia",
+      "injury": "Tu o una altra persona us heu fet mal perquè havies begut?",
+      "injury_0": "No",
+      "injury_2": "Sí, però no en l'últim any",
+      "injury_4": "Sí, en l'últim any",
+      "othersConcerned": "Algun familiar, amic, metge o un altre professional sanitari s'ha preocupat pel teu consum o t'ha suggerit que beguis menys?",
+      "othersConcerned_0": "No",
+      "othersConcerned_2": "Sí, però no en l'últim any",
+      "othersConcerned_4": "Sí, en l'últim any"
+    },
+    "patient": {
+      "intro": "Aquestes deu preguntes ajuden a detectar si l'alcohol et pot estar perjudicant. No són un diagnòstic.",
+      "result_low": "Les teves respostes són en el rang de baix risc.",
+      "result_moderate": "Les teves respostes suggereixen que l'alcohol pot estar perjudicant la teva salut. Convé reduir el consum.",
+      "result_high": "Les teves respostes suggereixen un consum perjudicial o una possible dependència. Demana ajuda i no ho deixis de cop sense consell mèdic.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "El meu consum d'alcohol està afectant la meva salut?",
+        "És segur que deixi de beure de cop?",
+        "Quina ajuda hi ha per beure menys?"
+      ]
+    }
+  },
+  "caineWernicke": {
+    "title": "Criteris de Caine per a l'encefalopatia de Wernicke",
+    "subtitle": "Quatre signes clínics en persones amb consum crònic d'alcohol; n'hi ha prou amb dos.",
+    "fields": {
+      "dietaryDeficiency": "Dèficit nutricional",
+      "oculomotor": "Alteracions oculomotores",
+      "cerebellar": "Disfunció cerebel·losa",
+      "mentalState": "Alteració de l'estat mental o deteriorament lleu de la memòria"
+    },
+    "patient": {
+      "intro": "Aquests criteris ajuden a detectar una malaltia cerebral causada per la manca de vitamina B1 (tiamina).",
+      "result_low": "No es compleixen els criteris, però això no descarta la malaltia. Si hi ha confusió o inestabilitat en caminar, busca atenció mèdica.",
+      "result_high": "Els signes suggereixen una manca greu de vitamina B1 que afecta el cervell. Cal tractament urgent.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito tiamina i per quina via?",
+        "Pot influir la meva alimentació en aquests símptomes?",
+        "Quina ajuda hi ha per reduir el meu consum d'alcohol?"
+      ]
+    }
+  },
+  "triScore": {
+    "title": "TRI-SCORE per a la cirurgia tricuspídia aïllada",
+    "subtitle": "Risc de mortalitat hospitalària en la insuficiència tricuspídia greu.",
+    "fields": {
+      "age70": "Edat ≥ 70 anys",
+      "nyha34": "Classe NYHA III-IV",
+      "rightHeartFailure": "Signes d'insuficiència cardíaca dreta",
+      "furosemide125": "Dosi diària de furosemida ≥ 125 mg",
+      "gfrBelow30": "Filtrat glomerular < 30 ml/min",
+      "bilirubinHigh": "Bilirubina total elevada",
+      "lvefBelow60": "Fracció d'ejecció del ventricle esquerre < 60 %",
+      "rvDysfunction": "Disfunció moderada o greu del ventricle dret"
+    },
+    "patient": {
+      "intro": "Aquesta escala estima el risc d'una operació només de la vàlvula tricúspide.",
+      "result_low": "El risc estimat d'aquesta operació de vàlvula és baix.",
+      "result_moderate": "El risc estimat d'aquesta operació de vàlvula és intermedi. Parla amb l'equip de cardiologia dels beneficis i les alternatives.",
+      "result_high": "El risc estimat d'aquesta operació de vàlvula és alt. L'equip de cardiologia et pot explicar si hi ha altres opcions.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Quin risc tinc amb la cirurgia?",
+        "Hi ha una opció per catèter per a mi?",
+        "Què passa si esperem?"
+      ]
+    }
+  },
+  "sgarbossa": {
+    "title": "Criteris de Sgarbossa (originals)",
+    "subtitle": "Diagnòstic per ECG, amb puntuació ponderada, de l'infart amb bloqueig de branca esquerra.",
+    "fields": {
+      "concordantElevation": "Elevació concordant de l'ST ≥ 1 mm",
+      "concordantDepression": "Descens de l'ST ≥ 1 mm en V1, V2 o V3",
+      "discordantElevation": "Elevació discordant de l'ST ≥ 5 mm"
+    },
+    "patient": {
+      "intro": "Aquests criteris ajuden a llegir un ECG quan se sospita un infart.",
+      "result_low": "L'ECG no mostra prou signes d'infart d'aquest tipus, però això no el descarta. Poden caldre més proves.",
+      "result_high": "L'ECG mostra signes que suggereixen un infart. Cal atenció urgent.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Què ha mostrat el meu ECG?",
+        "Necessito un cateterisme urgent?",
+        "Es repetirà l'ECG?"
+      ]
+    }
+  },
+  "ccsAngina": {
+    "title": "Classe CCS de l'angina",
+    "subtitle": "Classificació de la Canadian Cardiovascular Society per a l'angina d'esforç.",
+    "fields": {
+      "ccsClass": "Quan apareix l'angina?",
+      "ccsClass_1": "Classe I: només amb esforços intensos, ràpids o prolongats",
+      "ccsClass_2": "Classe II: en caminar més de dues illes de cases en pla, pujar més d'un pis, o en caminar de pressa, costa amunt, després dels àpats, amb fred o amb estrès",
+      "ccsClass_3": "Classe III: en caminar una o dues illes de cases en pla o pujar un pis a pas normal",
+      "ccsClass_4": "Classe IV: amb qualsevol activitat física; pot aparèixer en repòs"
+    },
+    "patient": {
+      "intro": "Aquesta escala descriu quant limita la teva activitat diària el dolor de pit d'origen cardíac.",
+      "result_low": "El dolor apareix només amb esforços intensos. Si canvia o apareix en repòs, busca atenció mèdica.",
+      "result_moderate": "El dolor limita una mica la teva activitat diària. Si es torna més freqüent o apareix en repòs, busca atenció mèdica.",
+      "result_high": "El dolor limita molt la teva activitat diària. Parla aviat amb el teu metge. Si tens dolor de pit en repòs o no et passa, truca a emergències.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Es pot ajustar el meu tractament perquè pugui fer més coses?",
+        "Necessito més proves del cor?",
+        "Quan he d'anar a urgències?"
+      ]
+    }
+  },
+  "bsi": {
+    "title": "Índex de gravetat de les bronquièctasis (BSI)",
+    "subtitle": "Gravetat i pronòstic de les bronquièctasis.",
+    "fields": {
+      "age": "Edat",
+      "age_0": "< 50 anys",
+      "age_2": "50-69 anys",
+      "age_4": "70-79 anys",
+      "age_6": "≥ 80 anys",
+      "bmiBelow185": "IMC < 18,5 kg/m²",
+      "fev1": "FEV₁ (% del teòric)",
+      "fev1_0": "> 80 %",
+      "fev1_1": "50-80 %",
+      "fev1_2": "30-49 %",
+      "fev1_3": "< 30 %",
+      "hospitalAdmission": "Ingrés hospitalari en els 2 anys previs",
+      "exacerbations3": "Tres o més aguditzacions en l'any previ",
+      "dyspnoea": "Dispnea (escala MRC, graus 1-5)",
+      "dyspnoea_0": "MRC 1-3",
+      "dyspnoea_2": "MRC 4",
+      "dyspnoea_3": "MRC 5",
+      "colonisation": "Colonització bacteriana crònica",
+      "colonisation_0": "Cap",
+      "colonisation_1": "Altres microorganismes",
+      "colonisation_3": "Pseudomonas aeruginosa",
+      "extensive": "Tres o més lòbuls afectats, o bronquièctasis quístiques"
+    },
+    "patient": {
+      "intro": "Aquest índex descriu la gravetat de les teves bronquièctasis i com d'estret ha de ser el seguiment.",
+      "result_low": "Les teves bronquièctasis són en el rang lleu.",
+      "result_moderate": "Les teves bronquièctasis són en el rang moderat. El teu metge pot revisar el tractament i els exercicis per expulsar el moc.",
+      "result_high": "Les teves bronquièctasis són en el rang greu. Convé un seguiment per un especialista.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Com puc prevenir les aguditzacions?",
+        "Tinc una infecció crònica?",
+        "Cada quant m'han de revisar?"
+      ]
+    }
+  },
+  "mipi": {
+    "title": "MIPI (índex pronòstic internacional del limfoma del mantell)",
+    "subtitle": "Pronòstic del limfoma del mantell avançat segons l'edat, l'ECOG, l'LDH i els leucòcits.",
+    "fields": {
+      "age": "Edat (anys)",
+      "ldhRatio": "LDH dividida pel límit superior de la normalitat (quocient)",
+      "leukocytes": "Leucòcits (×10⁹/L)",
+      "ecogOver1": "Estat funcional ECOG 2–4"
+    },
+    "patient": {
+      "intro": "Aquest índex estima l'evolució esperada del limfoma del mantell a partir de la teva edat, el teu estat general i dues anàlisis de sang.",
+      "result_low": "El teu resultat és en el grup de menys risc. Descriu grups de pacients, no el que et passarà a tu.",
+      "result_moderate": "El teu resultat és en el grup de risc intermedi. Aquest índex és anterior als tractaments actuals: pregunta al teu hematòleg què significa avui.",
+      "result_high": "El teu resultat és en el grup de més risc. Aquest índex és anterior als tractaments actuals: pregunta al teu hematòleg què significa avui.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Què significa el meu grup de risc per al meu tractament?",
+        "Quines altres proves, com el Ki-67, completen el pronòstic?",
+        "Hi ha assajos clínics adequats per a mi?"
+      ]
+    }
+  },
+  "mipss70": {
+    "title": "MIPSS70 (mielofibrosi primària)",
+    "subtitle": "Supervivència en la mielofibrosi primària fins als 70 anys, a partir de dades clíniques i mutacions.",
+    "fields": {
+      "hemoglobinLow": "Hemoglobina < 100 g/l",
+      "leukocytesHigh": "Leucòcits > 25 × 10⁹/l",
+      "plateletsLow": "Plaquetes < 100 × 10⁹/l",
+      "blastsHigh": "Blasts circulants ≥ 2 %",
+      "fibrosisHigh": "Fibrosi medul·lar de grau ≥ 2",
+      "constitutionalSymptoms": "Símptomes constitucionals",
+      "noCalrType1": "Absència de mutació de CALR de tipus 1",
+      "highRiskMutations": "Mutacions d'alt risc molecular (ASXL1, EZH2, SRSF2, IDH1/2)",
+      "highRiskMutations_0": "Cap",
+      "highRiskMutations_1": "Una",
+      "highRiskMutations_2": "Dues o més"
+    },
+    "patient": {
+      "intro": "Aquesta puntuació ajuda a estimar com pot evolucionar la mielofibrosi i si convé parlar d'un trasplantament.",
+      "result_low": "El teu resultat és en el grup de menys risc. Descriu grups de pacients, no el que et passarà a tu.",
+      "result_moderate": "El teu resultat és en el grup de risc intermedi. El teu hematòleg et pot explicar quin tractament et convé.",
+      "result_high": "El teu resultat és en el grup de més risc. Pregunta al teu hematòleg per totes les opcions, inclòs el trasplantament.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Convé plantejar un trasplantament en el meu cas?",
+        "Què signifiquen les meves mutacions?",
+        "Quins tractaments poden alleujar els meus símptomes?"
+      ]
+    }
+  },
+  "iceScore": {
+    "title": "Escala ICE (neurotoxicitat després de CAR-T)",
+    "subtitle": "Exploració a peu de llit de l'encefalopatia associada a cèl·lules immunoefectores en adults.",
+    "fields": {
+      "orientation": "Orientació: any, mes, ciutat i hospital",
+      "orientation_4": "4 de 4 correctes",
+      "orientation_3": "3 de 4 correctes",
+      "orientation_2": "2 de 4 correctes",
+      "orientation_1": "1 de 4 correctes",
+      "orientation_0": "0 de 4 correctes",
+      "naming": "Anomena 3 objectes",
+      "naming_3": "3 de 3 correctes",
+      "naming_2": "2 de 3 correctes",
+      "naming_1": "1 de 3 correctes",
+      "naming_0": "0 de 3 correctes",
+      "followsCommands": "Obeeix una ordre senzilla",
+      "followsCommands_1": "Correcte",
+      "followsCommands_0": "Incorrecte",
+      "writing": "Escriu una frase normal",
+      "writing_1": "Correcte",
+      "writing_0": "Incorrecte",
+      "attention": "Compta enrere des de 100 de deu en deu",
+      "attention_1": "Correcte",
+      "attention_0": "Incorrecte",
+      "unarousable": "No se'l pot despertar i no pot fer la prova"
+    },
+    "patient": {
+      "intro": "Després d'algunes teràpies cel·lulars es repeteixen cada dia preguntes senzilles per detectar aviat efectes sobre el cervell.",
+      "result_low": "Totes les respostes són correctes. La prova es repetirà, perquè els problemes poden aparèixer més tard.",
+      "result_moderate": "La prova mostra alguns canvis en l'atenció, el llenguatge o l'orientació. L'equip mèdic els ha de valorar ara.",
+      "result_high": "La prova mostra un efecte greu sobre el cervell. Cal atenció mèdica urgent.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "És reversible aquest efecte secundari?",
+        "Quins signes d'alarma ha de vigilar la meva família?",
+        "Durant quant temps em faran aquestes proves?"
+      ]
+    }
+  },
+  "chrs": {
+    "title": "CHRS (hematopoesi clonal)",
+    "subtitle": "Risc de progressió a neoplàsia mieloide en CHIP i CCUS.",
+    "fields": {
+      "mutationProfile": "Perfil de mutacions. Gens d'alt risc: SRSF2, SF3B1, ZRSR2, IDH1, IDH2, FLT3, RUNX1, JAK2, TP53",
+      "mutationProfile_dnmt3a": "Una sola mutació, a DNMT3A",
+      "mutationProfile_single-other": "Una sola mutació en un altre gen que no és d'alt risc",
+      "mutationProfile_single-high": "Una sola mutació d'alt risc",
+      "mutationProfile_multiple": "Dues mutacions o més, cap d'alt risc",
+      "mutationProfile_multiple-high": "Dues mutacions o més, almenys una d'alt risc",
+      "vafHigh": "Fracció al·lèlica més alta de la variant ≥ 0,2 (20 %)",
+      "rdwHigh": "Amplitud de distribució eritrocitària (ADE) ≥ 15 %",
+      "mcvHigh": "Volum corpuscular mitjà ≥ 100 fl",
+      "cytopenia": "Citopènia inexplicada (CCUS en lloc de CHIP)",
+      "age65": "Edat ≥ 65 anys"
+    },
+    "patient": {
+      "intro": "Algunes cèl·lules de la sang poden tenir canvis genètics sense causar malaltia. Aquesta puntuació estima la probabilitat que portin a un càncer de la sang.",
+      "result_low": "El teu resultat és en el grup de risc baix: poques persones d'aquest grup van desenvolupar un càncer de la sang. Segueix els controls que t'indiqui el teu metge.",
+      "result_moderate": "El teu resultat és en el grup de risc intermedi. La majoria de les persones d'aquest grup no van desenvolupar un càncer de la sang, però el seguiment és important.",
+      "result_high": "El teu resultat és en el grup de risc alt. Necessites un seguiment estret per hematologia.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Cada quant necessito anàlisis de sang?",
+        "Afecta això el meu risc cardiovascular?",
+        "De quins símptomes he d'avisar?"
+      ]
+    }
+  },
+  "aplasticAnemiaSeverity": {
+    "title": "Gravetat de l'aplàsia medul·lar (Camitta)",
+    "subtitle": "Malaltia no greu, greu o molt greu en l'aplàsia medul·lar confirmada.",
+    "fields": {
+      "hypocellularMarrow": "Cel·lularitat medul·lar < 25 %, o del 25-50 % amb < 30 % de cèl·lules hematopoètiques residuals",
+      "neutrophils": "Neutròfils (× 10⁹/l)",
+      "neutrophils_normal": "0,5 o més",
+      "neutrophils_low": "De 0,2 a menys de 0,5",
+      "neutrophils_very-low": "Menys de 0,2",
+      "plateletsLow": "Plaquetes < 20 × 10⁹/l",
+      "reticulocytesLow": "Reticulòcits < 60 × 10⁹/l (recompte automàtic) o < 20 × 10⁹/l (recompte manual)"
+    },
+    "patient": {
+      "intro": "En l'aplàsia medul·lar, la medul·la òssia fabrica poques cèl·lules de la sang. Aquests criteris n'indiquen la gravetat.",
+      "result_moderate": "No es compleixen els criteris de malaltia greu. Tot i així calen anàlisis periòdiques, perquè pot canviar.",
+      "result_high": "Es compleixen els criteris de malaltia greu. Necessites atenció en un centre especialitzat. Si tens febre o sagnat, ves a urgències.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito un trasplantament o medicació?",
+        "Què he de fer si tinc febre?",
+        "S'han d'estudiar els meus germans com a donants?"
+      ]
+    }
+  },
+  "sydneyAps": {
+    "title": "Criteris de Sydney (síndrome antifosfolipídica)",
+    "subtitle": "Classificació del 2006 de la síndrome antifosfolipídica definida.",
+    "fields": {
+      "vascularThrombosis": "Clínic: una o més trombosis arterials, venoses o de petit vas, confirmades de manera objectiva",
+      "fetalDeath": "Clínic: una o més morts inexplicades d'un fetus morfològicament normal a partir de la setmana 10",
+      "prematureBirth": "Clínic: un o més parts prematurs abans de la setmana 34 per eclàmpsia, preeclàmpsia greu o insuficiència placentària",
+      "recurrentAbortion": "Clínic: tres o més avortaments espontanis consecutius inexplicats abans de la setmana 10",
+      "lupusAnticoagulant": "Laboratori: anticoagulant lúpic, dues vegades amb almenys 12 setmanes de diferència",
+      "anticardiolipin": "Laboratori: anticardiolipina IgG o IgM > 40 GPL/MPL o > percentil 99, dues vegades amb almenys 12 setmanes de diferència",
+      "antiBeta2Gp1": "Laboratori: anti-β2-glicoproteïna I IgG o IgM > percentil 99, dues vegades amb almenys 12 setmanes de diferència"
+    },
+    "patient": {
+      "intro": "Alguns anticossos fan que la sang coaguli amb més facilitat. Aquests criteris combinen els teus antecedents i les anàlisis.",
+      "result_low": "Amb aquestes dades no es compleixen els criteris. Això no descarta del tot la malaltia: consulta-ho amb el teu metge.",
+      "result_high": "Les dades compleixen els criteris de síndrome antifosfolipídica. El teu metge ho ha de confirmar. No deixis els anticoagulants pel teu compte.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Necessito anticoagulants i durant quant temps?",
+        "Cal repetir les anàlisis?",
+        "Què he de saber si vull quedar-me embarassada?"
+      ]
+    }
+  },
+  "cage": {
+    "title": "Qüestionari CAGE",
+    "subtitle": "Quatre preguntes de sí o no per detectar problemes amb l'alcohol.",
+    "fields": {
+      "cutDown": "Ha sentit la necessitat de beure menys",
+      "annoyed": "L'han molestat les crítiques a la seva manera de beure",
+      "guilty": "S'ha sentit culpable per beure",
+      "eyeOpener": "Ha begut alcohol només llevar-se"
+    },
+    "patient": {
+      "intro": "Aquestes quatre preguntes ajuden a detectar si l'alcohol et pot estar causant problemes. No són un diagnòstic.",
+      "result_low": "Les teves respostes no suggereixen un problema amb l'alcohol, però aquesta prova pot no detectar un consum de risc. Explica al teu metge quant beus.",
+      "result_high": "Les teves respostes suggereixen un possible problema amb l'alcohol. Demana ajuda i no ho deixis de cop sense consell mèdic.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "El meu consum d'alcohol està afectant la meva salut?",
+        "És segur que deixi de beure de cop?",
+        "Quina ajuda hi ha per beure menys?"
+      ]
+    }
+  },
+  "hamiltonDepression": {
+    "title": "Escala de Hamilton per a la depressió (HAM-D 17)",
+    "subtitle": "Gravetat de la depressió, valorada pel clínic, en persones ja diagnosticades.",
+    "fields": {
+      "depressedMood": "Humor depressiu",
+      "depressedMood_0": "Absent",
+      "depressedMood_1": "Dubtós o trivial",
+      "depressedMood_2": "Lleu",
+      "depressedMood_3": "Moderat",
+      "depressedMood_4": "Greu",
+      "guilt": "Sentiments de culpa",
+      "guilt_0": "Absent",
+      "guilt_1": "Dubtós o trivial",
+      "guilt_2": "Lleu",
+      "guilt_3": "Moderat",
+      "guilt_4": "Greu",
+      "suicide": "Suïcidi",
+      "suicide_0": "Absent",
+      "suicide_1": "Dubtós o trivial",
+      "suicide_2": "Lleu",
+      "suicide_3": "Moderat",
+      "suicide_4": "Greu",
+      "insomniaEarly": "Insomni precoç (en conciliar el son)",
+      "insomniaEarly_0": "Absent",
+      "insomniaEarly_1": "Lleuger o dubtós",
+      "insomniaEarly_2": "Clarament present",
+      "insomniaMiddle": "Insomni mitjà (durant la nit)",
+      "insomniaMiddle_0": "Absent",
+      "insomniaMiddle_1": "Lleuger o dubtós",
+      "insomniaMiddle_2": "Clarament present",
+      "insomniaLate": "Insomni tardà (despertar d'hora)",
+      "insomniaLate_0": "Absent",
+      "insomniaLate_1": "Lleuger o dubtós",
+      "insomniaLate_2": "Clarament present",
+      "work": "Feina i activitats",
+      "work_0": "Absent",
+      "work_1": "Dubtós o trivial",
+      "work_2": "Lleu",
+      "work_3": "Moderat",
+      "work_4": "Greu",
+      "retardation": "Inhibició psicomotora",
+      "retardation_0": "Absent",
+      "retardation_1": "Dubtós o trivial",
+      "retardation_2": "Lleu",
+      "retardation_3": "Moderat",
+      "retardation_4": "Greu",
+      "agitation": "Agitació",
+      "agitation_0": "Absent",
+      "agitation_1": "Dubtós o trivial",
+      "agitation_2": "Lleu",
+      "agitation_3": "Moderat",
+      "agitation_4": "Greu",
+      "anxietyPsychic": "Ansietat psíquica",
+      "anxietyPsychic_0": "Absent",
+      "anxietyPsychic_1": "Dubtós o trivial",
+      "anxietyPsychic_2": "Lleu",
+      "anxietyPsychic_3": "Moderat",
+      "anxietyPsychic_4": "Greu",
+      "anxietySomatic": "Ansietat somàtica",
+      "anxietySomatic_0": "Absent",
+      "anxietySomatic_1": "Dubtós o trivial",
+      "anxietySomatic_2": "Lleu",
+      "anxietySomatic_3": "Moderat",
+      "anxietySomatic_4": "Greu",
+      "somaticGastrointestinal": "Símptomes somàtics gastrointestinals",
+      "somaticGastrointestinal_0": "Absent",
+      "somaticGastrointestinal_1": "Lleuger o dubtós",
+      "somaticGastrointestinal_2": "Clarament present",
+      "somaticGeneral": "Símptomes somàtics generals",
+      "somaticGeneral_0": "Absent",
+      "somaticGeneral_1": "Lleuger o dubtós",
+      "somaticGeneral_2": "Clarament present",
+      "genital": "Símptomes genitals",
+      "genital_0": "Absent",
+      "genital_1": "Lleuger o dubtós",
+      "genital_2": "Clarament present",
+      "hypochondriasis": "Hipocondria",
+      "hypochondriasis_0": "Absent",
+      "hypochondriasis_1": "Dubtós o trivial",
+      "hypochondriasis_2": "Lleu",
+      "hypochondriasis_3": "Moderat",
+      "hypochondriasis_4": "Greu",
+      "weightLoss": "Pèrdua de pes",
+      "weightLoss_0": "Absent",
+      "weightLoss_1": "Lleuger o dubtós",
+      "weightLoss_2": "Clarament present",
+      "insight": "Falta de consciència de malaltia",
+      "insight_0": "Absent",
+      "insight_1": "Lleuger o dubtós",
+      "insight_2": "Clarament present"
+    },
+    "patient": {
+      "intro": "Un professional completa aquesta escala després de parlar amb tu, per mesurar la gravetat de la depressió i com canvia.",
+      "result_low": "La puntuació és en el rang sense símptomes depressius importants. Si penses a fer-te mal, demana ajuda ara mateix.",
+      "result_moderate": "La puntuació suggereix una depressió lleu o moderada. Hi ha tractaments eficaços. Si penses a fer-te mal, demana ajuda ara mateix.",
+      "result_high": "La puntuació suggereix una depressió greu. Es pot tractar i necessites atenció aviat. Si penses a fer-te mal, truca ara mateix a emergències.",
+      "ask_doctor": "Preguntes per al teu metge:",
+      "questions": [
+        "Quin tractament em convé més?",
+        "Quan hauria de notar millora?",
+        "A qui puc trucar si empitjoro o penso a fer-me mal?"
+      ]
+    }
   }
 }
