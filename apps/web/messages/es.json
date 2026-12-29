@@ -4503,5 +4503,391 @@
         "¿Qué ayuda hay para beber menos?"
       ]
     }
+  },
+  "hcmRiskScd": {
+    "title": "HCM Risk-SCD (miocardiopatía hipertrófica)",
+    "subtitle": "Riesgo (%) de muerte súbita a 5 años en adultos con miocardiopatía hipertrófica.",
+    "fields": {
+      "age": "Edad (años)",
+      "maxWallThickness": "Grosor parietal máximo (mm)",
+      "leftAtrialDiameter": "Diámetro de la aurícula izquierda (mm)",
+      "maxLvotGradient": "Gradiente máximo del tracto de salida del ventrículo izquierdo (mmHg)",
+      "familyHistoryScd": "Antecedentes familiares de muerte súbita",
+      "nsvt": "Taquicardia ventricular no sostenida",
+      "unexplainedSyncope": "Síncope de causa no aclarada"
+    },
+    "patient": {
+      "intro": "Esta herramienta estima el riesgo de una arritmia peligrosa en personas con el músculo del corazón engrosado.",
+      "result_low": "El riesgo estimado de una arritmia peligrosa en los próximos 5 años es bajo. Mantén tus revisiones, porque puede cambiar.",
+      "result_moderate": "El riesgo estimado de una arritmia peligrosa es intermedio. Tu cardiólogo puede hablar contigo sobre un desfibrilador.",
+      "result_high": "El riesgo estimado de una arritmia peligrosa es alto. Habla pronto con tu cardiólogo sobre un desfibrilador.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Debería plantearme un desfibrilador?",
+        "¿Qué deportes o esfuerzos debo evitar?",
+        "¿Se tienen que revisar mis familiares?"
+      ]
+    }
+  },
+  "dukeTreadmill": {
+    "title": "Puntuación de Duke para la prueba de esfuerzo",
+    "subtitle": "Pronóstico en la sospecha de enfermedad coronaria a partir de la prueba de esfuerzo.",
+    "fields": {
+      "exerciseMinutes": "Duración del ejercicio (minutos, protocolo de Bruce)",
+      "stDeviation": "Desviación máxima del segmento ST (mm)",
+      "angina": "Angina durante la prueba",
+      "angina_0": "Ninguna",
+      "angina_1": "Angina no limitante",
+      "angina_2": "Angina que obliga a parar"
+    },
+    "patient": {
+      "intro": "Esta puntuación usa tu prueba de esfuerzo para estimar tu riesgo cardíaco.",
+      "result_low": "Tu prueba de esfuerzo está en el grupo de riesgo bajo.",
+      "result_moderate": "Tu prueba de esfuerzo está en el grupo de riesgo intermedio. Tu médico puede proponerte más pruebas.",
+      "result_high": "Tu prueba de esfuerzo está en el grupo de riesgo alto. Tu cardiólogo puede proponerte estudiar las arterias del corazón.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué ha mostrado mi prueba de esfuerzo?",
+        "¿Necesito más pruebas del corazón?",
+        "¿Cuánto ejercicio puedo hacer con seguridad?"
+      ]
+    }
+  },
+  "sgarbossaSmith": {
+    "title": "Criterios de Sgarbossa modificados por Smith",
+    "subtitle": "Diagnóstico por ECG de la oclusión coronaria aguda con bloqueo de rama izquierda.",
+    "fields": {
+      "concordantElevation": "Elevación concordante del ST ≥ 1 mm en alguna derivación",
+      "concordantDepression": "Descenso del ST ≥ 1 mm en V1, V2 o V3",
+      "discordantRatio": "Elevación discordante del ST ≥ 1 mm con un cociente ST/S ≤ −0,25"
+    },
+    "patient": {
+      "intro": "Estos criterios ayudan a leer un ECG cuando se sospecha un infarto.",
+      "result_low": "El ECG no muestra estos signos de infarto, pero eso no lo descarta. Pueden hacer falta más pruebas.",
+      "result_high": "El ECG muestra signos que sugieren una arteria del corazón obstruida. Se necesita atención urgente.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué ha mostrado mi ECG?",
+        "¿Necesito un cateterismo urgente?",
+        "¿Se repetirá el ECG?"
+      ]
+    }
+  },
+  "ankleBrachialIndex": {
+    "title": "Índice tobillo-brazo (ITB)",
+    "subtitle": "Detección de la enfermedad arterial periférica a partir de la presión en el tobillo y el brazo.",
+    "fields": {
+      "ankleSystolic": "Presión sistólica más alta del tobillo en esta pierna (mmHg)",
+      "brachialSystolic": "Presión sistólica braquial más alta de los dos brazos (mmHg)"
+    },
+    "patient": {
+      "intro": "Esta prueba compara la presión del tobillo con la del brazo para ver si la sangre llega bien a las piernas.",
+      "result_low": "El resultado es normal en reposo: la sangre llega bien a esta pierna. Si te duele al caminar, díselo a tu médico.",
+      "result_moderate": "El resultado no es concluyente. Puede hacer falta otra prueba para comprobar la circulación de esta pierna.",
+      "result_high": "El resultado sugiere que las arterias de esta pierna están estrechadas. Habla con tu médico sobre el tratamiento y los siguientes pasos.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Tengo un problema de circulación en las piernas?",
+        "¿Necesito otra prueba, como una ecografía?",
+        "¿Qué puedo hacer para mejorar la circulación?"
+      ]
+    }
+  },
+  "lightCriteria": {
+    "title": "Criterios de Light",
+    "subtitle": "Exudado o trasudado en un derrame pleural.",
+    "fields": {
+      "pleuralProtein": "Proteínas en líquido pleural (g/l)",
+      "serumProtein": "Proteínas en suero (g/l)",
+      "pleuralLdh": "LDH en líquido pleural (U/l)",
+      "serumLdh": "LDH en suero (U/l)",
+      "ldhUpperLimit": "Límite superior normal de la LDH sérica en tu laboratorio (U/l)"
+    },
+    "patient": {
+      "intro": "Estos criterios analizan el líquido que rodea el pulmón para ayudar a saber por qué se ha acumulado.",
+      "result_low": "El líquido es del tipo llamado trasudado. A menudo se debe a un problema fuera del pulmón, como la insuficiencia cardíaca.",
+      "result_moderate": "El líquido es del tipo llamado exudado. Puede tener muchas causas y suelen hacer falta más pruebas para encontrar la tuya.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué está causando el líquido?",
+        "¿Necesito más pruebas?",
+        "¿Hay que drenar el líquido?"
+      ]
+    }
+  },
+  "severeCap": {
+    "title": "Criterios de neumonía grave (ATS/IDSA)",
+    "subtitle": "Neumonía comunitaria grave: 1 criterio mayor o 3 menores.",
+    "fields": {
+      "septicShock": "Mayor: choque séptico con vasopresores",
+      "mechanicalVentilation": "Mayor: insuficiencia respiratoria con ventilación mecánica",
+      "respiratoryRate30": "Frecuencia respiratoria ≥ 30/min",
+      "pafi250": "PaO₂/FiO₂ ≤ 250",
+      "multilobar": "Infiltrados multilobares",
+      "confusion": "Confusión o desorientación",
+      "bun20": "Nitrógeno ureico en sangre ≥ 20 mg/dl",
+      "leukopenia": "Leucocitos < 4.000/µl",
+      "thrombocytopenia": "Plaquetas < 100.000/µl",
+      "hypothermia": "Temperatura central < 36 °C",
+      "hypotension": "Hipotensión que requiere fluidoterapia intensiva"
+    },
+    "patient": {
+      "intro": "Estos criterios ayudan a decidir si una neumonía necesita cuidados intensivos.",
+      "result_low": "Tu neumonía no cumple los criterios de neumonía grave. Tu médico decidirá dónde tratarla.",
+      "result_high": "Tu neumonía cumple los criterios de neumonía grave. Puedes necesitar cuidados intensivos.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito cuidados intensivos?",
+        "¿Qué pruebas buscarán la causa?",
+        "¿Cómo me controlarán?"
+      ]
+    }
+  },
+  "bode": {
+    "title": "Índice BODE para la EPOC",
+    "subtitle": "Pronóstico de la EPOC según IMC, obstrucción, disnea y capacidad de ejercicio.",
+    "fields": {
+      "bmi": "Índice de masa corporal",
+      "bmi_0": "> 21 kg/m²",
+      "bmi_1": "≤ 21 kg/m²",
+      "fev1": "FEV₁ (% del teórico)",
+      "fev1_0": "≥ 65 %",
+      "fev1_1": "50-64 %",
+      "fev1_2": "36-49 %",
+      "fev1_3": "≤ 35 %",
+      "dyspnoea": "Disnea (grado mMRC)",
+      "dyspnoea_0": "mMRC 0-1",
+      "dyspnoea_1": "mMRC 2",
+      "dyspnoea_2": "mMRC 3",
+      "dyspnoea_3": "mMRC 4",
+      "walkDistance": "Distancia en la marcha de 6 minutos",
+      "walkDistance_0": "≥ 350 m",
+      "walkDistance_1": "250-349 m",
+      "walkDistance_2": "150-249 m",
+      "walkDistance_3": "≤ 149 m"
+    },
+    "patient": {
+      "intro": "Este índice combina peso, función pulmonar, disnea y distancia caminada para describir lo avanzada que está la EPOC.",
+      "result_low": "Tu EPOC está en el grupo de menor riesgo. Mantenerte activo y no fumar ayudan a que siga así.",
+      "result_moderate": "Tu EPOC está en un grupo intermedio. La rehabilitación pulmonar y revisar el tratamiento pueden ayudar.",
+      "result_high": "Tu EPOC está en un grupo de mayor riesgo. Un neumólogo debería revisar tu tratamiento y tus opciones.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Me ayudaría la rehabilitación pulmonar?",
+        "¿Cómo puedo frenar la enfermedad?",
+        "¿Cuándo hay que repetirlo?"
+      ]
+    }
+  },
+  "faced": {
+    "title": "Escala FACED para bronquiectasias",
+    "subtitle": "Gravedad de las bronquiectasias no debidas a fibrosis quística según la mortalidad a 5 años.",
+    "fields": {
+      "fev1Below50": "FEV₁ < 50 % del teórico",
+      "age70": "Edad ≥ 70 años",
+      "pseudomonas": "Colonización crónica por Pseudomonas aeruginosa",
+      "lobes3": "Tres o más lóbulos afectados",
+      "dyspnoea": "Disnea mMRC de grado 3-4"
+    },
+    "patient": {
+      "intro": "Esta escala describe la gravedad de tus bronquiectasias a partir de cinco datos sencillos.",
+      "result_low": "Tus bronquiectasias están en el grupo leve.",
+      "result_moderate": "Tus bronquiectasias están en el grupo moderado. Tu médico puede revisar cómo eliminas el moco y cómo prevenir las agudizaciones.",
+      "result_high": "Tus bronquiectasias están en el grupo grave. Se recomienda seguimiento por un especialista.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Tengo una infección crónica?",
+        "¿Cómo puedo eliminar mejor el moco?",
+        "¿Cuándo debo repetir las pruebas?"
+      ]
+    }
+  },
+  "flipi": {
+    "title": "FLIPI (índice pronóstico internacional del linfoma folicular)",
+    "subtitle": "Pronóstico del linfoma folicular al diagnóstico a partir de cinco factores adversos.",
+    "fields": {
+      "ageOver60": "Edad > 60 años",
+      "stageIIIorIV": "Estadio de Ann Arbor III–IV",
+      "haemoglobinLow": "Hemoglobina < 120 g/L",
+      "nodalAreasOver4": "Más de 4 áreas ganglionares afectadas",
+      "ldhElevated": "LDH por encima del límite superior de la normalidad"
+    },
+    "patient": {
+      "intro": "Este índice clasifica el linfoma folicular según su evolución esperada, a partir de tu edad, la extensión de la enfermedad y dos análisis de sangre.",
+      "result_low": "Tu linfoma está en el grupo de riesgo bajo. Algunas personas no necesitan tratamiento de inmediato.",
+      "result_moderate": "Tu linfoma está en el grupo de riesgo intermedio. El tratamiento depende también de tus síntomas y de su extensión.",
+      "result_high": "Tu linfoma está en el grupo de riesgo alto. Eso por sí solo no significa que necesites tratamiento ahora: háblalo con tu hematólogo.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito tratamiento ahora o podemos vigilar y esperar?",
+        "¿Qué significa mi grupo de riesgo en mi caso?",
+        "¿Qué síntomas debo comunicar entre visitas?"
+      ]
+    }
+  },
+  "cllIpi": {
+    "title": "CLL-IPI (leucemia linfocítica crónica)",
+    "subtitle": "Pronóstico de la leucemia linfocítica crónica según genética, estadio y edad.",
+    "fields": {
+      "tp53": "del(17p) o mutación de TP53",
+      "ighvUnmutated": "IGHV no mutado",
+      "beta2Over35": "β2-microglobulina > 3,5 mg/l",
+      "advancedStage": "Estadio Rai I–IV o Binet B–C",
+      "ageOver65": "Edad > 65 años"
+    },
+    "patient": {
+      "intro": "Este índice estima cómo puede evolucionar la leucemia linfocítica crónica a partir de pruebas genéticas, un análisis de sangre, el estadio y tu edad.",
+      "result_low": "Tu leucemia está en el grupo de riesgo bajo. Muchas personas de este grupo solo necesitan revisiones.",
+      "result_moderate": "Tu leucemia está en el grupo de riesgo intermedio. El tratamiento depende también de tus síntomas y análisis.",
+      "result_high": "Tu leucemia está en un grupo de mayor riesgo. Este índice es anterior a los tratamientos actuales: pregunta a tu hematólogo qué significa hoy.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito tratamiento ahora o podemos vigilar y esperar?",
+        "¿Qué significan mis pruebas genéticas para el tratamiento?",
+        "¿Qué síntomas debo comunicar entre visitas?"
+      ]
+    }
+  },
+  "ipsetThrombosis": {
+    "title": "IPSET-trombosis revisado (trombocitemia esencial)",
+    "subtitle": "Categoría de riesgo trombótico en la trombocitemia esencial según edad, JAK2 y antecedente de trombosis.",
+    "fields": {
+      "thrombosisHistory": "Antecedente de trombosis",
+      "ageOver60": "Edad > 60 años",
+      "jak2Mutated": "Mutación JAK2 V617F"
+    },
+    "patient": {
+      "intro": "Esta herramienta estima la probabilidad de trombosis en la trombocitemia esencial, una enfermedad con demasiadas plaquetas.",
+      "result_low": "Tu riesgo de trombosis está en un grupo bajo. No empieces ni dejes la aspirina sin consultarlo con tu médico.",
+      "result_moderate": "Tu riesgo de trombosis está en el grupo intermedio. Tu hematólogo decidirá contigo qué tratamiento necesitas.",
+      "result_high": "Tu riesgo de trombosis está en el grupo alto. Suele valorarse un tratamiento para reducirlo.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito aspirina o un fármaco para bajar las plaquetas?",
+        "¿Qué factores de riesgo cardiovascular debo controlar?",
+        "¿Qué síntomas de trombosis requieren atención urgente?"
+      ]
+    }
+  },
+  "slimCrab": {
+    "title": "Criterios SLiM-CRAB (mieloma múltiple)",
+    "subtitle": "Diagnóstico del mieloma múltiple: células plasmáticas clonales y al menos un evento definitorio.",
+    "fields": {
+      "clonalPlasmaCells": "Requisito: células plasmáticas clonales en médula ≥ 10 % o plasmocitoma confirmado por biopsia",
+      "plasmaCells60": "S: células plasmáticas clonales ≥ 60 %",
+      "lightChainRatio": "Li: cociente de cadenas ligeras libres afectada/no afectada ≥ 100 (cadena afectada ≥ 100 mg/l)",
+      "mriLesions": "M: más de 1 lesión focal ≥ 5 mm en la resonancia",
+      "hypercalcaemia": "C: calcio > 2,75 mmol/l (11 mg/dl), o > 0,25 mmol/l por encima del límite superior normal",
+      "renalFailure": "R: creatinina > 177 µmol/l (2 mg/dl) o aclaramiento < 40 ml/min",
+      "anaemia": "A: hemoglobina < 10 g/dl, o > 2 g/dl por debajo del límite inferior normal",
+      "boneLesions": "B: al menos 1 lesión osteolítica"
+    },
+    "patient": {
+      "intro": "Estos criterios ayudan a decidir si una enfermedad de las células plasmáticas es un mieloma que necesita tratamiento.",
+      "result_low": "Los datos introducidos no apoyan un mieloma múltiple. Tu médico puede buscar otra causa de tus resultados.",
+      "result_moderate": "Hay células plasmáticas anormales, pero no se cumplen los criterios de mieloma. Necesitas seguimiento por hematología.",
+      "result_high": "Los datos introducidos cumplen los criterios de mieloma múltiple. Un hematólogo tiene que confirmarlo y hablar contigo del tratamiento.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Tengo un mieloma o una fase previa?",
+        "¿Necesito tratamiento ahora?",
+        "¿De qué síntomas debo avisar enseguida?"
+      ]
+    }
+  },
+  "audit": {
+    "title": "AUDIT (test de identificación de trastornos por consumo de alcohol)",
+    "subtitle": "Diez preguntas para detectar un consumo de riesgo y una posible dependencia.",
+    "fields": {
+      "frequency": "¿Con qué frecuencia tomas alguna bebida alcohólica?",
+      "frequency_0": "Nunca",
+      "frequency_1": "Una vez al mes o menos",
+      "frequency_2": "2–4 veces al mes",
+      "frequency_3": "2–3 veces por semana",
+      "frequency_4": "4 o más veces por semana",
+      "typicalDrinks": "¿Cuántas bebidas tomas en un día normal de consumo?",
+      "typicalDrinks_0": "1–2",
+      "typicalDrinks_1": "3–4",
+      "typicalDrinks_2": "5–6",
+      "typicalDrinks_3": "7–9",
+      "typicalDrinks_4": "10 o más",
+      "sixOrMore": "¿Con qué frecuencia tomas seis o más bebidas en una sola ocasión?",
+      "sixOrMore_0": "Nunca",
+      "sixOrMore_1": "Menos de una vez al mes",
+      "sixOrMore_2": "Cada mes",
+      "sixOrMore_3": "Cada semana",
+      "sixOrMore_4": "A diario o casi a diario",
+      "unableToStop": "En el último año, ¿con qué frecuencia no pudiste parar de beber una vez que habías empezado?",
+      "unableToStop_0": "Nunca",
+      "unableToStop_1": "Menos de una vez al mes",
+      "unableToStop_2": "Cada mes",
+      "unableToStop_3": "Cada semana",
+      "unableToStop_4": "A diario o casi a diario",
+      "failedExpectations": "En el último año, ¿con qué frecuencia no pudiste hacer lo que se esperaba de ti por haber bebido?",
+      "failedExpectations_0": "Nunca",
+      "failedExpectations_1": "Menos de una vez al mes",
+      "failedExpectations_2": "Cada mes",
+      "failedExpectations_3": "Cada semana",
+      "failedExpectations_4": "A diario o casi a diario",
+      "morningDrink": "En el último año, ¿con qué frecuencia necesitaste beber por la mañana para recuperarte después de haber bebido mucho?",
+      "morningDrink_0": "Nunca",
+      "morningDrink_1": "Menos de una vez al mes",
+      "morningDrink_2": "Cada mes",
+      "morningDrink_3": "Cada semana",
+      "morningDrink_4": "A diario o casi a diario",
+      "guilt": "En el último año, ¿con qué frecuencia tuviste culpa o remordimientos después de beber?",
+      "guilt_0": "Nunca",
+      "guilt_1": "Menos de una vez al mes",
+      "guilt_2": "Cada mes",
+      "guilt_3": "Cada semana",
+      "guilt_4": "A diario o casi a diario",
+      "blackout": "En el último año, ¿con qué frecuencia no pudiste recordar lo que pasó la noche anterior por haber bebido?",
+      "blackout_0": "Nunca",
+      "blackout_1": "Menos de una vez al mes",
+      "blackout_2": "Cada mes",
+      "blackout_3": "Cada semana",
+      "blackout_4": "A diario o casi a diario",
+      "injury": "¿Tú u otra persona habéis resultado heridos porque habías bebido?",
+      "injury_0": "No",
+      "injury_2": "Sí, pero no en el último año",
+      "injury_4": "Sí, en el último año",
+      "othersConcerned": "¿Algún familiar, amigo, médico u otro profesional sanitario se ha preocupado por tu consumo o te ha sugerido que bebas menos?",
+      "othersConcerned_0": "No",
+      "othersConcerned_2": "Sí, pero no en el último año",
+      "othersConcerned_4": "Sí, en el último año"
+    },
+    "patient": {
+      "intro": "Estas diez preguntas ayudan a detectar si el alcohol puede estar perjudicándote. No son un diagnóstico.",
+      "result_low": "Tus respuestas están en el rango de bajo riesgo.",
+      "result_moderate": "Tus respuestas sugieren que el alcohol puede estar perjudicando tu salud. Conviene reducir el consumo.",
+      "result_high": "Tus respuestas sugieren un consumo perjudicial o una posible dependencia. Pide ayuda y no lo dejes de golpe sin consejo médico.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Mi consumo de alcohol está afectando a mi salud?",
+        "¿Es seguro que deje de beber de golpe?",
+        "¿Qué ayuda hay para beber menos?"
+      ]
+    }
+  },
+  "caineWernicke": {
+    "title": "Criterios de Caine para la encefalopatía de Wernicke",
+    "subtitle": "Cuatro signos clínicos en personas con consumo crónico de alcohol; bastan dos.",
+    "fields": {
+      "dietaryDeficiency": "Déficit nutricional",
+      "oculomotor": "Alteraciones oculomotoras",
+      "cerebellar": "Disfunción cerebelosa",
+      "mentalState": "Alteración del estado mental o deterioro leve de la memoria"
+    },
+    "patient": {
+      "intro": "Estos criterios ayudan a detectar una enfermedad cerebral causada por la falta de vitamina B1 (tiamina).",
+      "result_low": "No se cumplen los criterios, pero eso no descarta la enfermedad. Si hay confusión o inestabilidad al andar, busca atención médica.",
+      "result_high": "Los signos sugieren una falta grave de vitamina B1 que afecta al cerebro. Se necesita tratamiento urgente.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito tiamina y por qué vía?",
+        "¿Puede influir mi alimentación en estos síntomas?",
+        "¿Qué ayuda hay para reducir mi consumo de alcohol?"
+      ]
+    }
   }
 }

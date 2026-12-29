@@ -4503,5 +4503,391 @@
         "What help is available to drink less?"
       ]
     }
+  },
+  "hcmRiskScd": {
+    "title": "HCM Risk-SCD (hypertrophic cardiomyopathy)",
+    "subtitle": "Five-year risk (%) of sudden cardiac death in adults with hypertrophic cardiomyopathy.",
+    "fields": {
+      "age": "Age (years)",
+      "maxWallThickness": "Maximal wall thickness (mm)",
+      "leftAtrialDiameter": "Left atrial diameter (mm)",
+      "maxLvotGradient": "Maximal left ventricular outflow tract gradient (mmHg)",
+      "familyHistoryScd": "Family history of sudden cardiac death",
+      "nsvt": "Non-sustained ventricular tachycardia",
+      "unexplainedSyncope": "Unexplained syncope"
+    },
+    "patient": {
+      "intro": "This tool estimates the risk of a dangerous heart rhythm in people with a thickened heart muscle.",
+      "result_low": "The estimated risk of a dangerous heart rhythm in the next 5 years is low. Keep your check-ups, because it can change.",
+      "result_moderate": "The estimated risk of a dangerous heart rhythm is intermediate. Your cardiologist may discuss a defibrillator with you.",
+      "result_high": "The estimated risk of a dangerous heart rhythm is high. Talk with your cardiologist soon about a defibrillator.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Should I consider a defibrillator?",
+        "Which sports or efforts should I avoid?",
+        "Should my relatives be checked?"
+      ]
+    }
+  },
+  "dukeTreadmill": {
+    "title": "Duke treadmill score",
+    "subtitle": "Prognosis in suspected coronary disease from an exercise test.",
+    "fields": {
+      "exerciseMinutes": "Exercise duration (minutes, Bruce protocol)",
+      "stDeviation": "Maximal ST-segment deviation (mm)",
+      "angina": "Angina during the test",
+      "angina_0": "None",
+      "angina_1": "Non-limiting angina",
+      "angina_2": "Exercise-limiting angina"
+    },
+    "patient": {
+      "intro": "This score uses your exercise test to estimate your heart risk.",
+      "result_low": "Your exercise test is in the low-risk group.",
+      "result_moderate": "Your exercise test is in the intermediate-risk group. Your doctor may suggest more tests.",
+      "result_high": "Your exercise test is in the high-risk group. Your cardiologist may suggest looking at your heart arteries.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What did my exercise test show?",
+        "Do I need more heart tests?",
+        "How much exercise is safe for me?"
+      ]
+    }
+  },
+  "sgarbossaSmith": {
+    "title": "Smith-modified Sgarbossa criteria",
+    "subtitle": "ECG diagnosis of acute coronary occlusion in left bundle branch block.",
+    "fields": {
+      "concordantElevation": "Concordant ST elevation ≥ 1 mm in any lead",
+      "concordantDepression": "ST depression ≥ 1 mm in V1, V2 or V3",
+      "discordantRatio": "Discordant ST elevation ≥ 1 mm with an ST/S ratio ≤ −0.25"
+    },
+    "patient": {
+      "intro": "These criteria help read an ECG when a heart attack is suspected.",
+      "result_low": "The ECG does not show these signs of a heart attack, but that does not rule one out. More tests may be needed.",
+      "result_high": "The ECG shows signs that suggest a blocked heart artery. Urgent care is needed.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What did my ECG show?",
+        "Do I need an urgent catheterisation?",
+        "Will the ECG be repeated?"
+      ]
+    }
+  },
+  "ankleBrachialIndex": {
+    "title": "Ankle-brachial index (ABI)",
+    "subtitle": "Detection of peripheral artery disease from ankle and arm pressures.",
+    "fields": {
+      "ankleSystolic": "Higher ankle systolic pressure in this leg (mmHg)",
+      "brachialSystolic": "Higher brachial systolic pressure of both arms (mmHg)"
+    },
+    "patient": {
+      "intro": "This test compares the blood pressure in your ankle and your arm to see how well blood reaches your legs.",
+      "result_low": "The result is normal at rest: blood reaches this leg well. If you have pain when walking, tell your doctor.",
+      "result_moderate": "The result is not conclusive. You may need another test to check the circulation in this leg.",
+      "result_high": "The result suggests that the arteries of this leg are narrowed. Talk with your doctor about treatment and next steps.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I have a circulation problem in my legs?",
+        "Do I need another test, such as an ultrasound?",
+        "What can I do to improve my circulation?"
+      ]
+    }
+  },
+  "lightCriteria": {
+    "title": "Light's criteria",
+    "subtitle": "Exudate or transudate in a pleural effusion.",
+    "fields": {
+      "pleuralProtein": "Pleural fluid protein (g/L)",
+      "serumProtein": "Serum protein (g/L)",
+      "pleuralLdh": "Pleural fluid LDH (U/L)",
+      "serumLdh": "Serum LDH (U/L)",
+      "ldhUpperLimit": "Upper limit of normal of serum LDH in your laboratory (U/L)"
+    },
+    "patient": {
+      "intro": "These criteria analyse the fluid around the lung to help find out why it has built up.",
+      "result_low": "The fluid is of the type called a transudate. It often comes from a problem outside the lung, such as heart failure.",
+      "result_moderate": "The fluid is of the type called an exudate. It can have many causes, and more tests are usually needed to find yours.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What is causing the fluid?",
+        "Do I need more tests?",
+        "Does the fluid need to be drained?"
+      ]
+    }
+  },
+  "severeCap": {
+    "title": "Severe pneumonia criteria (ATS/IDSA)",
+    "subtitle": "Severe community-acquired pneumonia: 1 major or 3 minor criteria.",
+    "fields": {
+      "septicShock": "Major: septic shock needing vasopressors",
+      "mechanicalVentilation": "Major: respiratory failure needing mechanical ventilation",
+      "respiratoryRate30": "Respiratory rate ≥ 30/min",
+      "pafi250": "PaO₂/FiO₂ ≤ 250",
+      "multilobar": "Multilobar infiltrates",
+      "confusion": "Confusion or disorientation",
+      "bun20": "Blood urea nitrogen ≥ 20 mg/dL",
+      "leukopenia": "White cells < 4,000/µL",
+      "thrombocytopenia": "Platelets < 100,000/µL",
+      "hypothermia": "Core temperature < 36 °C",
+      "hypotension": "Hypotension needing aggressive fluids"
+    },
+    "patient": {
+      "intro": "These criteria help decide whether a pneumonia needs intensive care.",
+      "result_low": "Your pneumonia does not meet the criteria for severe pneumonia. Your doctor will decide where to treat it.",
+      "result_high": "Your pneumonia meets the criteria for severe pneumonia. You may need intensive care.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need intensive care?",
+        "Which tests will find the cause?",
+        "How will you monitor me?"
+      ]
+    }
+  },
+  "bode": {
+    "title": "BODE index for COPD",
+    "subtitle": "Prognosis in COPD from BMI, obstruction, dyspnoea and exercise capacity.",
+    "fields": {
+      "bmi": "Body mass index",
+      "bmi_0": "> 21 kg/m²",
+      "bmi_1": "≤ 21 kg/m²",
+      "fev1": "FEV₁ (% predicted)",
+      "fev1_0": "≥ 65%",
+      "fev1_1": "50-64%",
+      "fev1_2": "36-49%",
+      "fev1_3": "≤ 35%",
+      "dyspnoea": "Dyspnoea (mMRC grade)",
+      "dyspnoea_0": "mMRC 0-1",
+      "dyspnoea_1": "mMRC 2",
+      "dyspnoea_2": "mMRC 3",
+      "dyspnoea_3": "mMRC 4",
+      "walkDistance": "6-minute walk distance",
+      "walkDistance_0": "≥ 350 m",
+      "walkDistance_1": "250-349 m",
+      "walkDistance_2": "150-249 m",
+      "walkDistance_3": "≤ 149 m"
+    },
+    "patient": {
+      "intro": "This index combines weight, lung function, breathlessness and walking distance to describe how advanced COPD is.",
+      "result_low": "Your COPD is in the group with the lowest risk. Staying active and not smoking help keep it there.",
+      "result_moderate": "Your COPD is in an intermediate group. Pulmonary rehabilitation and a treatment review can help.",
+      "result_high": "Your COPD is in a higher-risk group. A lung specialist should review your treatment and options.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Would pulmonary rehabilitation help me?",
+        "How can I slow the disease?",
+        "When should this be repeated?"
+      ]
+    }
+  },
+  "faced": {
+    "title": "FACED score for bronchiectasis",
+    "subtitle": "Severity of non-cystic fibrosis bronchiectasis by 5-year mortality.",
+    "fields": {
+      "fev1Below50": "FEV₁ < 50% predicted",
+      "age70": "Age ≥ 70 years",
+      "pseudomonas": "Chronic Pseudomonas aeruginosa colonisation",
+      "lobes3": "Three or more lobes affected",
+      "dyspnoea": "Dyspnoea mMRC grade 3-4"
+    },
+    "patient": {
+      "intro": "This score describes how severe your bronchiectasis is from five simple data.",
+      "result_low": "Your bronchiectasis is in the mild group.",
+      "result_moderate": "Your bronchiectasis is in the moderate group. Your doctor may review how you clear mucus and prevent flare-ups.",
+      "result_high": "Your bronchiectasis is in the severe group. Follow-up by a specialist is recommended.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I have a chronic infection?",
+        "How can I clear mucus better?",
+        "When should I repeat the tests?"
+      ]
+    }
+  },
+  "flipi": {
+    "title": "FLIPI (Follicular Lymphoma International Prognostic Index)",
+    "subtitle": "Prognosis of follicular lymphoma at diagnosis from five adverse factors.",
+    "fields": {
+      "ageOver60": "Age > 60 years",
+      "stageIIIorIV": "Ann Arbor stage III–IV",
+      "haemoglobinLow": "Haemoglobin < 120 g/L",
+      "nodalAreasOver4": "More than 4 nodal areas involved",
+      "ldhElevated": "LDH above the upper limit of normal"
+    },
+    "patient": {
+      "intro": "This index groups follicular lymphoma by expected course, using your age, the extent of the disease and two blood tests.",
+      "result_low": "Your lymphoma is in the low-risk group. Some people do not need treatment straight away.",
+      "result_moderate": "Your lymphoma is in the intermediate-risk group. Treatment also depends on your symptoms and how extensive it is.",
+      "result_high": "Your lymphoma is in the high-risk group. That does not by itself mean you need treatment now: talk with your haematologist.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need treatment now, or can we watch and wait?",
+        "What does my risk group mean in my case?",
+        "Which symptoms should I report between visits?"
+      ]
+    }
+  },
+  "cllIpi": {
+    "title": "CLL-IPI (chronic lymphocytic leukaemia)",
+    "subtitle": "Prognosis of chronic lymphocytic leukaemia from genetics, stage and age.",
+    "fields": {
+      "tp53": "del(17p) or TP53 mutation",
+      "ighvUnmutated": "Unmutated IGHV",
+      "beta2Over35": "β2-microglobulin > 3.5 mg/L",
+      "advancedStage": "Rai stage I–IV or Binet B–C",
+      "ageOver65": "Age > 65 years"
+    },
+    "patient": {
+      "intro": "This index estimates how chronic lymphocytic leukaemia may evolve, from genetic tests, a blood test, the stage and your age.",
+      "result_low": "Your leukaemia is in the low-risk group. Many people in this group only need check-ups.",
+      "result_moderate": "Your leukaemia is in the intermediate-risk group. Treatment also depends on your symptoms and blood tests.",
+      "result_high": "Your leukaemia is in a higher-risk group. This index predates current treatments, so ask your haematologist what it means today.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need treatment now, or can we watch and wait?",
+        "What do my genetic tests mean for treatment?",
+        "Which symptoms should I report between visits?"
+      ]
+    }
+  },
+  "ipsetThrombosis": {
+    "title": "Revised IPSET-thrombosis (essential thrombocythaemia)",
+    "subtitle": "Thrombosis risk category in essential thrombocythaemia from age, JAK2 and thrombosis history.",
+    "fields": {
+      "thrombosisHistory": "Previous thrombosis",
+      "ageOver60": "Age > 60 years",
+      "jak2Mutated": "JAK2 V617F mutation"
+    },
+    "patient": {
+      "intro": "This tool estimates how likely a blood clot is in essential thrombocythaemia, a condition with too many platelets.",
+      "result_low": "Your risk of a blood clot is in a low group. Do not start or stop aspirin without asking your doctor.",
+      "result_moderate": "Your risk of a blood clot is in the intermediate group. Your haematologist will decide with you which treatment you need.",
+      "result_high": "Your risk of a blood clot is in the high group. Treatment to lower it is usually considered.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need aspirin or a drug to lower my platelets?",
+        "Which cardiovascular risk factors should I control?",
+        "Which symptoms of thrombosis need urgent care?"
+      ]
+    }
+  },
+  "slimCrab": {
+    "title": "SLiM-CRAB criteria (multiple myeloma)",
+    "subtitle": "Diagnosis of multiple myeloma: clonal plasma cells plus at least one defining event.",
+    "fields": {
+      "clonalPlasmaCells": "Requirement: clonal bone marrow plasma cells ≥ 10% or biopsy-proven plasmacytoma",
+      "plasmaCells60": "S: clonal plasma cells ≥ 60%",
+      "lightChainRatio": "Li: involved/uninvolved free light chain ratio ≥ 100 (involved chain ≥ 100 mg/L)",
+      "mriLesions": "M: more than 1 focal lesion ≥ 5 mm on MRI",
+      "hypercalcaemia": "C: calcium > 2.75 mmol/L (11 mg/dL), or > 0.25 mmol/L above the upper limit of normal",
+      "renalFailure": "R: creatinine > 177 µmol/L (2 mg/dL) or clearance < 40 mL/min",
+      "anaemia": "A: haemoglobin < 10 g/dL, or > 2 g/dL below the lower limit of normal",
+      "boneLesions": "B: at least 1 osteolytic lesion"
+    },
+    "patient": {
+      "intro": "These criteria help decide whether a blood plasma cell disorder is a myeloma that needs treatment.",
+      "result_low": "The data entered do not support multiple myeloma. Your doctor may look for another cause of your results.",
+      "result_moderate": "There are abnormal plasma cells, but the criteria for myeloma are not met. You need follow-up by haematology.",
+      "result_high": "The data entered meet the criteria for multiple myeloma. A haematologist needs to confirm it and discuss treatment.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I have myeloma, or an earlier stage?",
+        "Do I need treatment now?",
+        "Which symptoms should I report at once?"
+      ]
+    }
+  },
+  "audit": {
+    "title": "AUDIT (Alcohol Use Disorders Identification Test)",
+    "subtitle": "Ten questions to detect hazardous drinking and possible dependence.",
+    "fields": {
+      "frequency": "How often do you have a drink containing alcohol?",
+      "frequency_0": "Never",
+      "frequency_1": "Monthly or less",
+      "frequency_2": "2–4 times a month",
+      "frequency_3": "2–3 times a week",
+      "frequency_4": "4 or more times a week",
+      "typicalDrinks": "How many drinks do you have on a typical drinking day?",
+      "typicalDrinks_0": "1–2",
+      "typicalDrinks_1": "3–4",
+      "typicalDrinks_2": "5–6",
+      "typicalDrinks_3": "7–9",
+      "typicalDrinks_4": "10 or more",
+      "sixOrMore": "How often do you have six or more drinks on one occasion?",
+      "sixOrMore_0": "Never",
+      "sixOrMore_1": "Less than monthly",
+      "sixOrMore_2": "Monthly",
+      "sixOrMore_3": "Weekly",
+      "sixOrMore_4": "Daily or almost daily",
+      "unableToStop": "In the last year, how often were you unable to stop drinking once you had started?",
+      "unableToStop_0": "Never",
+      "unableToStop_1": "Less than monthly",
+      "unableToStop_2": "Monthly",
+      "unableToStop_3": "Weekly",
+      "unableToStop_4": "Daily or almost daily",
+      "failedExpectations": "In the last year, how often did you fail to do what was expected of you because of drinking?",
+      "failedExpectations_0": "Never",
+      "failedExpectations_1": "Less than monthly",
+      "failedExpectations_2": "Monthly",
+      "failedExpectations_3": "Weekly",
+      "failedExpectations_4": "Daily or almost daily",
+      "morningDrink": "In the last year, how often did you need a drink in the morning to get going after heavy drinking?",
+      "morningDrink_0": "Never",
+      "morningDrink_1": "Less than monthly",
+      "morningDrink_2": "Monthly",
+      "morningDrink_3": "Weekly",
+      "morningDrink_4": "Daily or almost daily",
+      "guilt": "In the last year, how often did you feel guilt or remorse after drinking?",
+      "guilt_0": "Never",
+      "guilt_1": "Less than monthly",
+      "guilt_2": "Monthly",
+      "guilt_3": "Weekly",
+      "guilt_4": "Daily or almost daily",
+      "blackout": "In the last year, how often could you not remember what happened the night before because of drinking?",
+      "blackout_0": "Never",
+      "blackout_1": "Less than monthly",
+      "blackout_2": "Monthly",
+      "blackout_3": "Weekly",
+      "blackout_4": "Daily or almost daily",
+      "injury": "Have you or someone else been injured because of your drinking?",
+      "injury_0": "No",
+      "injury_2": "Yes, but not in the last year",
+      "injury_4": "Yes, in the last year",
+      "othersConcerned": "Has a relative, friend, doctor or other health worker been concerned about your drinking or suggested you cut down?",
+      "othersConcerned_0": "No",
+      "othersConcerned_2": "Yes, but not in the last year",
+      "othersConcerned_4": "Yes, in the last year"
+    },
+    "patient": {
+      "intro": "These ten questions help detect whether alcohol may be harming you. They are not a diagnosis.",
+      "result_low": "Your answers are in the low-risk range.",
+      "result_moderate": "Your answers suggest that your drinking may be harming your health. Cutting down is advisable.",
+      "result_high": "Your answers suggest harmful drinking or possible dependence. Ask for help, and do not stop suddenly without medical advice.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Is my drinking affecting my health?",
+        "Is it safe for me to stop drinking suddenly?",
+        "What help is available to drink less?"
+      ]
+    }
+  },
+  "caineWernicke": {
+    "title": "Caine criteria for Wernicke encephalopathy",
+    "subtitle": "Four clinical signs in people with chronic alcohol use; two are enough.",
+    "fields": {
+      "dietaryDeficiency": "Dietary deficiency",
+      "oculomotor": "Oculomotor abnormalities",
+      "cerebellar": "Cerebellar dysfunction",
+      "mentalState": "Altered mental state or mild memory impairment"
+    },
+    "patient": {
+      "intro": "These criteria help detect a brain condition caused by lack of vitamin B1 (thiamine).",
+      "result_low": "The criteria are not met, but this does not rule out the condition. If there is confusion or unsteadiness, seek medical care.",
+      "result_high": "The signs suggest a serious lack of vitamin B1 that affects the brain. Urgent treatment is needed.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need thiamine, and by which route?",
+        "Could my nutrition be contributing to these symptoms?",
+        "What support is available to reduce my alcohol use?"
+      ]
+    }
   }
 }

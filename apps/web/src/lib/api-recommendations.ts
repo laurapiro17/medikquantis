@@ -1370,6 +1370,254 @@ const recommendations: Record<string, Translations> = {
     ca: "Cribratge positiu: igual o per sobre del punt de tall (4 punts en homes, 3 en dones). Possible consum de risc; cal completar l'avaluació, perquè l'AUDIT-C per si sol no és diagnòstic.",
   },
 
+  // hcm-risk-scd
+  HCM_SCD_LOW: {
+    en: "Estimated 5-year risk below 4%: a defibrillator is generally not indicated by the ESC bands. Not validated under 16 years, in elite athletes, or in metabolic diseases or syndromes.",
+    es: "Riesgo estimado a 5 años inferior al 4 %: según los rangos de la ESC, en general no se indica un desfibrilador. No está validada en menores de 16 años, en deportistas de élite ni en enfermedades metabólicas o síndromes.",
+    ca: "Risc estimat als 5 anys inferior al 4 %: segons els rangs de l'ESC, en general no s'indica un desfibril·lador. No està validada en menors de 16 anys, en esportistes d'elit ni en malalties metabòliques o síndromes.",
+  },
+  HCM_SCD_INTERMEDIATE: {
+    en: "Estimated 5-year risk of 4% to below 6%: by the ESC bands a defibrillator may be considered. Not validated under 16 years, in elite athletes, or in metabolic diseases or syndromes.",
+    es: "Riesgo estimado a 5 años del 4 % a menos del 6 %: según los rangos de la ESC, puede considerarse un desfibrilador. No está validada en menores de 16 años, en deportistas de élite ni en enfermedades metabólicas o síndromes.",
+    ca: "Risc estimat als 5 anys del 4 % a menys del 6 %: segons els rangs de l'ESC, es pot considerar un desfibril·lador. No està validada en menors de 16 anys, en esportistes d'elit ni en malalties metabòliques o síndromes.",
+  },
+  HCM_SCD_HIGH: {
+    en: "Estimated 5-year risk of 6% or more: by the ESC bands a defibrillator should be considered. Not validated under 16 years, in elite athletes, or in metabolic diseases or syndromes.",
+    es: "Riesgo estimado a 5 años del 6 % o más: según los rangos de la ESC, debe considerarse un desfibrilador. No está validada en menores de 16 años, en deportistas de élite ni en enfermedades metabólicas o síndromes.",
+    ca: "Risc estimat als 5 anys del 6 % o més: segons els rangs de l'ESC, s'ha de considerar un desfibril·lador. No està validada en menors de 16 anys, en esportistes d'elit ni en malalties metabòliques o síndromes.",
+  },
+
+  // duke-treadmill
+  DUKE_TREADMILL_LOW: {
+    en: "Low risk (score >= +5). Four-year survival was 99% in the original outpatient cohort.",
+    es: "Riesgo bajo (puntuación >= +5). La supervivencia a cuatro años fue del 99 % en la cohorte ambulatoria original.",
+    ca: "Risc baix (puntuació >= +5). La supervivència a quatre anys va ser del 99 % en la cohort ambulatòria original.",
+  },
+  DUKE_TREADMILL_MODERATE: {
+    en: "Intermediate risk (score from -10 to below +5). Consider further testing according to the clinical picture.",
+    es: "Riesgo intermedio (puntuación de -10 a menos de +5). Valorar más pruebas según el cuadro clínico.",
+    ca: "Risc intermedi (puntuació de -10 a menys de +5). Cal valorar més proves segons el quadre clínic.",
+  },
+  DUKE_TREADMILL_HIGH: {
+    en: "High risk (score < -10). Four-year survival was 79% in the original cohort; consider referral for coronary angiography.",
+    es: "Riesgo alto (puntuación < -10). La supervivencia a cuatro años fue del 79 % en la cohorte original; valorar la derivación a coronariografía.",
+    ca: "Risc alt (puntuació < -10). La supervivència a quatre anys va ser del 79 % en la cohort original; cal valorar la derivació a coronariografia.",
+  },
+
+  // sgarbossa-smith
+  SGARBOSSA_SMITH_NEGATIVE: {
+    en: "No criterion met. This does not exclude acute coronary occlusion; repeat the ECG and correlate with the clinical picture and troponin.",
+    es: "Ningún criterio. No descarta una oclusión coronaria aguda; repetir el ECG y correlacionar con la clínica y la troponina.",
+    ca: "Cap criteri. No descarta una oclusió coronària aguda; cal repetir l'ECG i correlacionar-lo amb la clínica i la troponina.",
+  },
+  SGARBOSSA_SMITH_POSITIVE: {
+    en: "Positive rule (at least 1 criterion). Suggests acute coronary occlusion; assess for emergency reperfusion.",
+    es: "Regla positiva (al menos 1 criterio). Sugiere una oclusión coronaria aguda; valorar la reperfusión urgente.",
+    ca: "Regla positiva (almenys 1 criteri). Suggereix una oclusió coronària aguda; cal valorar la reperfusió urgent.",
+  },
+
+  // ankle-brachial-index
+  ABI_ABNORMAL: {
+    en: "ABI of 0.90 or less: consistent with peripheral artery disease in this leg.",
+    es: "ITB de 0,90 o menos: compatible con enfermedad arterial periférica en esta pierna.",
+    ca: "ITB de 0,90 o menys: compatible amb malaltia arterial perifèrica en aquesta cama.",
+  },
+  ABI_BORDERLINE: {
+    en: "ABI of 0.91 to 0.99: borderline. If symptoms suggest peripheral artery disease, consider an exercise ABI.",
+    es: "ITB de 0,91 a 0,99: límite. Si los síntomas sugieren enfermedad arterial periférica, considerar un ITB tras esfuerzo.",
+    ca: "ITB de 0,91 a 0,99: límit. Si els símptomes suggereixen malaltia arterial perifèrica, cal considerar un ITB després d'esforç.",
+  },
+  ABI_NORMAL: {
+    en: "ABI of 1.00 to 1.40: normal at rest. If clinical suspicion persists, consider an exercise ABI.",
+    es: "ITB de 1,00 a 1,40: normal en reposo. Si persiste la sospecha clínica, considerar un ITB tras esfuerzo.",
+    ca: "ITB d'1,00 a 1,40: normal en repòs. Si persisteix la sospita clínica, cal considerar un ITB després d'esforç.",
+  },
+  ABI_NONCOMPRESSIBLE: {
+    en: "ABI above 1.40: noncompressible arteries, so it does not exclude peripheral artery disease. Consider a toe-brachial index.",
+    es: "ITB superior a 1,40: arterias no compresibles, por lo que no descarta enfermedad arterial periférica. Considerar el índice dedo-brazo.",
+    ca: "ITB superior a 1,40: artèries no compressibles, de manera que no descarta malaltia arterial perifèrica. Cal considerar l'índex dit-braç.",
+  },
+
+  // light-criteria
+  LIGHT_TRANSUDATE: {
+    en: "No criterion met: transudate.",
+    es: "Ningún criterio: trasudado.",
+    ca: "Cap criteri: transsudat.",
+  },
+  LIGHT_EXUDATE: {
+    en: "At least 1 criterion met: exudate. Look for the cause. Some transudates are misclassified as exudates, so correlate with the clinical picture.",
+    es: "Al menos 1 criterio: exudado. Buscar la causa. Algunos trasudados se clasifican por error como exudados, así que conviene correlacionar con la clínica.",
+    ca: "Almenys 1 criteri: exsudat. Cal buscar-ne la causa. Alguns transsudats es classifiquen per error com a exsudats, de manera que convé correlacionar-ho amb la clínica.",
+  },
+
+  // severe-cap
+  SEVERE_CAP_NO: {
+    en: "Does not meet the ATS/IDSA definition of severe pneumonia (no major and fewer than 3 minor criteria).",
+    es: "No cumple la definición ATS/IDSA de neumonía grave (ningún criterio mayor y menos de 3 menores).",
+    ca: "No compleix la definició ATS/IDSA de pneumònia greu (cap criteri major i menys de 3 de menors).",
+  },
+  SEVERE_CAP_MINOR: {
+    en: "Severe pneumonia: at least 3 minor criteria. Assess the need for intensive care.",
+    es: "Neumonía grave: al menos 3 criterios menores. Valorar la necesidad de UCI.",
+    ca: "Pneumònia greu: almenys 3 criteris menors. Cal valorar la necessitat d'UCI.",
+  },
+  SEVERE_CAP_MAJOR: {
+    en: "Severe pneumonia: at least 1 major criterion. The score only counts minor criteria. Assess the need for intensive care.",
+    es: "Neumonía grave: al menos 1 criterio mayor. La puntuación solo cuenta los criterios menores. Valorar la necesidad de UCI.",
+    ca: "Pneumònia greu: almenys 1 criteri major. La puntuació només compta els criteris menors. Cal valorar la necessitat d'UCI.",
+  },
+
+  // bode
+  BODE_Q1: {
+    en: "BODE 0-2 (first quartile): lowest risk of death. Continue treatment, activity and smoking cessation.",
+    es: "BODE 0-2 (primer cuartil): riesgo de muerte más bajo. Mantener tratamiento, actividad física y abandono del tabaco.",
+    ca: "BODE 0-2 (primer quartil): risc de mort més baix. Mantenir tractament, activitat física i abandonament del tabac.",
+  },
+  BODE_Q2: {
+    en: "BODE 3-4 (second quartile): intermediate risk. Optimise treatment and offer pulmonary rehabilitation.",
+    es: "BODE 3-4 (segundo cuartil): riesgo intermedio. Optimizar el tratamiento y ofrecer rehabilitación pulmonar.",
+    ca: "BODE 3-4 (segon quartil): risc intermedi. Optimitzar el tractament i oferir rehabilitació pulmonar.",
+  },
+  BODE_Q3: {
+    en: "BODE 5-6 (third quartile): high risk. Specialist review and pulmonary rehabilitation.",
+    es: "BODE 5-6 (tercer cuartil): riesgo alto. Valoración especializada y rehabilitación pulmonar.",
+    ca: "BODE 5-6 (tercer quartil): risc alt. Valoració especialitzada i rehabilitació pulmonar.",
+  },
+  BODE_Q4: {
+    en: "BODE 7-10 (fourth quartile): highest risk of death. Specialist review, including assessment for lung transplantation if suitable.",
+    es: "BODE 7-10 (cuarto cuartil): riesgo de muerte más alto. Valoración especializada, incluida la de trasplante pulmonar si procede.",
+    ca: "BODE 7-10 (quart quartil): risc de mort més alt. Valoració especialitzada, inclosa la de trasplantament pulmonar si escau.",
+  },
+
+  // faced
+  FACED_MILD: {
+    en: "Mild bronchiectasis (0-2 points).",
+    es: "Bronquiectasias leves (0-2 puntos).",
+    ca: "Bronquièctasis lleus (0-2 punts).",
+  },
+  FACED_MODERATE: {
+    en: "Moderate bronchiectasis (3-4 points). Review airway clearance, microbiology and exacerbations.",
+    es: "Bronquiectasias moderadas (3-4 puntos). Revisar drenaje bronquial, microbiología y agudizaciones.",
+    ca: "Bronquièctasis moderades (3-4 punts). Revisar el drenatge bronquial, la microbiologia i les aguditzacions.",
+  },
+  FACED_SEVERE: {
+    en: "Severe bronchiectasis (5-7 points): highest 5-year mortality. Specialist follow-up recommended.",
+    es: "Bronquiectasias graves (5-7 puntos): mayor mortalidad a 5 años. Se recomienda seguimiento especializado.",
+    ca: "Bronquièctasis greus (5-7 punts): més mortalitat als 5 anys. Es recomana seguiment especialitzat.",
+  },
+
+  // flipi
+  FLIPI_LOW: {
+    en: "Low risk (0-1 adverse factors). Prognostic group only: the decision to treat depends on symptoms and tumour burden.",
+    es: "Riesgo bajo (0-1 factores adversos). Solo es un grupo pronóstico: la decisión de tratar depende de los síntomas y la carga tumoral.",
+    ca: "Risc baix (0-1 factors adversos). Només és un grup pronòstic: la decisió de tractar depèn dels símptomes i de la càrrega tumoral.",
+  },
+  FLIPI_INTERMEDIATE: {
+    en: "Intermediate risk (2 adverse factors; hazard ratio 2.3 versus low risk in the original study). Interpret with symptoms and tumour burden.",
+    es: "Riesgo intermedio (2 factores adversos; hazard ratio 2,3 frente a riesgo bajo en el estudio original). Interpretar junto con los síntomas y la carga tumoral.",
+    ca: "Risc intermedi (2 factors adversos; hazard ratio 2,3 respecte del risc baix a l'estudi original). Cal interpretar-lo amb els símptomes i la càrrega tumoral.",
+  },
+  FLIPI_HIGH: {
+    en: "High risk (3 or more adverse factors; hazard ratio 4.3 versus low risk in the original study). Does not by itself indicate treatment in an asymptomatic patient.",
+    es: "Riesgo alto (3 o más factores adversos; hazard ratio 4,3 frente a riesgo bajo en el estudio original). Por sí solo no indica tratamiento en un paciente asintomático.",
+    ca: "Risc alt (3 o més factors adversos; hazard ratio 4,3 respecte del risc baix a l'estudi original). Per si sol no indica tractament en un pacient asimptomàtic.",
+  },
+
+  // cll-ipi
+  CLLIPI_LOW: {
+    en: "Low risk (0-1 points). Five-year overall survival was 93.2% in the original cohort, which predates current targeted therapies.",
+    es: "Riesgo bajo (0-1 puntos). La supervivencia global a 5 años fue del 93,2 % en la cohorte original, anterior a los tratamientos dirigidos actuales.",
+    ca: "Risc baix (0-1 punts). La supervivència global als 5 anys va ser del 93,2 % a la cohort original, anterior als tractaments dirigits actuals.",
+  },
+  CLLIPI_INTERMEDIATE: {
+    en: "Intermediate risk (2-3 points). Five-year overall survival was 79.3% in the original cohort, which predates current targeted therapies.",
+    es: "Riesgo intermedio (2-3 puntos). La supervivencia global a 5 años fue del 79,3 % en la cohorte original, anterior a los tratamientos dirigidos actuales.",
+    ca: "Risc intermedi (2-3 punts). La supervivència global als 5 anys va ser del 79,3 % a la cohort original, anterior als tractaments dirigits actuals.",
+  },
+  CLLIPI_HIGH: {
+    en: "High risk (4-6 points). Five-year overall survival was 63.3% in the original cohort, which predates current targeted therapies.",
+    es: "Riesgo alto (4-6 puntos). La supervivencia global a 5 años fue del 63,3 % en la cohorte original, anterior a los tratamientos dirigidos actuales.",
+    ca: "Risc alt (4-6 punts). La supervivència global als 5 anys va ser del 63,3 % a la cohort original, anterior als tractaments dirigits actuals.",
+  },
+  CLLIPI_VERY_HIGH: {
+    en: "Very high risk (7-10 points). Five-year overall survival was 23.3% in the original cohort, which predates current targeted therapies.",
+    es: "Riesgo muy alto (7-10 puntos). La supervivencia global a 5 años fue del 23,3 % en la cohorte original, anterior a los tratamientos dirigidos actuales.",
+    ca: "Risc molt alt (7-10 punts). La supervivència global als 5 anys va ser del 23,3 % a la cohort original, anterior als tractaments dirigits actuals.",
+  },
+
+  // ipset-thrombosis
+  IPSET_VERY_LOW: {
+    en: "Very low risk: no thrombosis history, age 60 or under, JAK2 unmutated. The authors do not insist on aspirin without cardiovascular risk factors, and advise once-daily aspirin when they are present.",
+    es: "Riesgo muy bajo: sin trombosis previa, edad de 60 años o menos y JAK2 no mutado. Los autores no insisten en la aspirina si no hay factores de riesgo cardiovascular y aconsejan aspirina una vez al día si los hay.",
+    ca: "Risc molt baix: sense trombosi prèvia, edat de 60 anys o menys i JAK2 no mutat. Els autors no insisteixen en l'aspirina si no hi ha factors de risc cardiovascular i aconsellen aspirina un cop al dia si n'hi ha.",
+  },
+  IPSET_LOW: {
+    en: "Low risk: no thrombosis history, age 60 or under, JAK2 mutated. Low-dose aspirin is usually considered; the authors regard twice-daily dosing as reasonable but not mandatory, especially with cardiovascular risk factors.",
+    es: "Riesgo bajo: sin trombosis previa, edad de 60 años o menos y JAK2 mutado. Suele considerarse la aspirina a dosis baja; los autores ven razonable, pero no obligatoria, la pauta de dos veces al día, sobre todo con factores de riesgo cardiovascular.",
+    ca: "Risc baix: sense trombosi prèvia, edat de 60 anys o menys i JAK2 mutat. Se sol considerar l'aspirina a dosi baixa; els autors veuen raonable, però no obligatòria, la pauta de dos cops al dia, sobretot amb factors de risc cardiovascular.",
+  },
+  IPSET_INTERMEDIATE: {
+    en: "Intermediate risk: no thrombosis history, age over 60, JAK2 unmutated. Individualise cytoreduction and antiplatelet therapy with haematology.",
+    es: "Riesgo intermedio: sin trombosis previa, edad superior a 60 años y JAK2 no mutado. Individualizar la citorreducción y la antiagregación con hematología.",
+    ca: "Risc intermedi: sense trombosi prèvia, edat superior a 60 anys i JAK2 no mutat. Cal individualitzar la citoreducció i l'antiagregació amb hematologia.",
+  },
+  IPSET_HIGH: {
+    en: "High risk: previous thrombosis, or age over 60 with JAK2 mutation. Specialist assessment for cytoreduction plus antithrombotic therapy.",
+    es: "Riesgo alto: trombosis previa, o edad superior a 60 años con JAK2 mutado. Valoración especializada para citorreducción y tratamiento antitrombótico.",
+    ca: "Risc alt: trombosi prèvia, o edat superior a 60 anys amb JAK2 mutat. Valoració especialitzada per a citoreducció i tractament antitrombòtic.",
+  },
+
+  // slim-crab
+  SLIMCRAB_NO_CLONAL: {
+    en: "The requirement is not met (clonal plasma cells >= 10% or plasmacytoma), so these criteria do not support multiple myeloma. Look for another cause of any abnormality ticked.",
+    es: "No se cumple el requisito (células plasmáticas clonales >= 10 % o plasmocitoma), así que estos criterios no apoyan un mieloma múltiple. Buscar otra causa de las alteraciones marcadas.",
+    ca: "No es compleix el requisit (cèl·lules plasmàtiques clonals >= 10 % o plasmocitoma), de manera que aquests criteris no donen suport a un mieloma múltiple. Cal buscar una altra causa de les alteracions marcades.",
+  },
+  SLIMCRAB_NO_EVENT: {
+    en: "Clonal plasma cells or plasmacytoma without a myeloma-defining event: criteria for multiple myeloma not met. Consider smouldering myeloma or solitary plasmacytoma, with haematology follow-up.",
+    es: "Células plasmáticas clonales o plasmocitoma sin ningún evento definitorio: no cumple los criterios de mieloma múltiple. Considerar mieloma quiescente o plasmocitoma solitario, con seguimiento por hematología.",
+    ca: "Cèl·lules plasmàtiques clonals o plasmocitoma sense cap esdeveniment definitori: no compleix els criteris de mieloma múltiple. Cal considerar mieloma quiescent o plasmocitoma solitari, amb seguiment per hematologia.",
+  },
+  SLIMCRAB_MET: {
+    en: "Criteria for multiple myeloma met: the requirement plus at least 1 defining event. CRAB findings count only if attributable to the plasma cell disorder. Refer to haematology.",
+    es: "Cumple los criterios de mieloma múltiple: el requisito y al menos 1 evento definitorio. Los hallazgos CRAB solo cuentan si se atribuyen a la enfermedad de células plasmáticas. Derivar a hematología.",
+    ca: "Compleix els criteris de mieloma múltiple: el requisit i almenys 1 esdeveniment definitori. Les troballes CRAB només compten si s'atribueixen a la malaltia de cèl·lules plasmàtiques. Cal derivar a hematologia.",
+  },
+
+  // audit
+  AUDIT_ZONE_I: {
+    en: "Zone I (0-7 points): low-risk drinking or abstinence. Alcohol education.",
+    es: "Zona I (0-7 puntos): consumo de bajo riesgo o abstinencia. Educación sobre el alcohol.",
+    ca: "Zona I (0-7 punts): consum de baix risc o abstinència. Educació sobre l'alcohol.",
+  },
+  AUDIT_ZONE_II: {
+    en: "Zone II (8-15 points): hazardous drinking. Simple advice to cut down.",
+    es: "Zona II (8-15 puntos): consumo de riesgo. Consejo simple para reducirlo.",
+    ca: "Zona II (8-15 punts): consum de risc. Consell simple per reduir-lo.",
+  },
+  AUDIT_ZONE_III: {
+    en: "Zone III (16-19 points): simple advice plus brief counselling and continued monitoring.",
+    es: "Zona III (16-19 puntos): consejo simple, intervención breve y seguimiento continuado.",
+    ca: "Zona III (16-19 punts): consell simple, intervenció breu i seguiment continuat.",
+  },
+  AUDIT_ZONE_IV: {
+    en: "Zone IV (20-40 points): possible alcohol dependence. Refer to a specialist for diagnostic evaluation and treatment.",
+    es: "Zona IV (20-40 puntos): posible dependencia del alcohol. Derivar a un especialista para evaluación diagnóstica y tratamiento.",
+    ca: "Zona IV (20-40 punts): possible dependència de l'alcohol. Cal derivar a un especialista per a avaluació diagnòstica i tractament.",
+  },
+
+  // caine-wernicke
+  CAINE_NOT_MET: {
+    en: "Caine criteria not met (fewer than 2 of 4 signs). This does not exclude Wernicke encephalopathy if clinical suspicion persists.",
+    es: "No cumple los criterios de Caine (menos de 2 de 4 signos). No descarta la encefalopatía de Wernicke si persiste la sospecha clínica.",
+    ca: "No compleix els criteris de Caine (menys de 2 de 4 signes). No descarta l'encefalopatia de Wernicke si persisteix la sospita clínica.",
+  },
+  CAINE_MET: {
+    en: "Caine criteria met (at least 2 of 4 signs): treat as Wernicke encephalopathy. Do not delay thiamine while awaiting tests.",
+    es: "Cumple los criterios de Caine (al menos 2 de 4 signos): tratar como encefalopatía de Wernicke. No retrasar la tiamina a la espera de pruebas.",
+    ca: "Compleix els criteris de Caine (almenys 2 de 4 signes): cal tractar-ho com a encefalopatia de Wernicke. No s'ha d'endarrerir la tiamina a l'espera de proves.",
+  },
+
   // SNOT-22
   SNOT22_MILD: {
     en: "Mild sinonasal symptom burden (0-20). Limited impact on daily life on this basis alone.",
