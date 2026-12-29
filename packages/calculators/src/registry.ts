@@ -98,6 +98,18 @@ import { calculator as ipsetThrombosis } from "./ipset-thrombosis";
 import { calculator as slimCrab } from "./slim-crab";
 import { calculator as audit } from "./audit";
 import { calculator as caineWernicke } from "./caine-wernicke";
+import { calculator as triScore } from "./tri-score";
+import { calculator as sgarbossa } from "./sgarbossa";
+import { calculator as ccsAngina } from "./ccs-angina";
+import { calculator as bsi } from "./bsi";
+import { calculator as mipi } from "./mipi";
+import { calculator as mipss70 } from "./mipss70";
+import { calculator as iceScore } from "./ice-score";
+import { calculator as chrs } from "./chrs";
+import { calculator as aplasticAnemiaSeverity } from "./aplastic-anemia-severity";
+import { calculator as sydneyAps } from "./sydney-aps";
+import { calculator as cage } from "./cage";
+import { calculator as hamiltonDepression } from "./hamilton-depression";
 
 // `any` here is intentional: CalcDefinition is contravariant in its Schema
 // generic (the formula/interpret functions accept inputs typed by Schema),
@@ -205,6 +217,18 @@ const registry: Record<string, AnyCalc> = {
   "slim-crab": slimCrab,
   audit,
   "caine-wernicke": caineWernicke,
+  "tri-score": triScore,
+  sgarbossa,
+  "ccs-angina": ccsAngina,
+  bsi,
+  mipi,
+  mipss70,
+  "ice-score": iceScore,
+  chrs,
+  "aplastic-anemia-severity": aplasticAnemiaSeverity,
+  "sydney-aps": sydneyAps,
+  cage,
+  "hamilton-depression": hamiltonDepression,
 };
 
 export function getCalc(id: string): AnyCalc | undefined {

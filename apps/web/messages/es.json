@@ -4844,5 +4844,406 @@
         "¿Qué ayuda hay para reducir mi consumo de alcohol?"
       ]
     }
+  },
+  "triScore": {
+    "title": "TRI-SCORE para la cirugía tricuspídea aislada",
+    "subtitle": "Riesgo de mortalidad hospitalaria en la insuficiencia tricuspídea grave.",
+    "fields": {
+      "age70": "Edad ≥ 70 años",
+      "nyha34": "Clase NYHA III-IV",
+      "rightHeartFailure": "Signos de insuficiencia cardíaca derecha",
+      "furosemide125": "Dosis diaria de furosemida ≥ 125 mg",
+      "gfrBelow30": "Filtrado glomerular < 30 ml/min",
+      "bilirubinHigh": "Bilirrubina total elevada",
+      "lvefBelow60": "Fracción de eyección del ventrículo izquierdo < 60 %",
+      "rvDysfunction": "Disfunción moderada o grave del ventrículo derecho"
+    },
+    "patient": {
+      "intro": "Esta escala estima el riesgo de una operación solo de la válvula tricúspide.",
+      "result_low": "El riesgo estimado de esta operación de válvula es bajo.",
+      "result_moderate": "El riesgo estimado de esta operación de válvula es intermedio. Habla con el equipo de cardiología de los beneficios y las alternativas.",
+      "result_high": "El riesgo estimado de esta operación de válvula es alto. El equipo de cardiología puede explicarte si hay otras opciones.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué riesgo tengo con la cirugía?",
+        "¿Hay una opción por catéter para mí?",
+        "¿Qué pasa si esperamos?"
+      ]
+    }
+  },
+  "sgarbossa": {
+    "title": "Criterios de Sgarbossa (originales)",
+    "subtitle": "Diagnóstico por ECG, con puntuación ponderada, del infarto con bloqueo de rama izquierda.",
+    "fields": {
+      "concordantElevation": "Elevación concordante del ST ≥ 1 mm",
+      "concordantDepression": "Descenso del ST ≥ 1 mm en V1, V2 o V3",
+      "discordantElevation": "Elevación discordante del ST ≥ 5 mm"
+    },
+    "patient": {
+      "intro": "Estos criterios ayudan a leer un ECG cuando se sospecha un infarto.",
+      "result_low": "El ECG no muestra suficientes signos de infarto de este tipo, pero eso no lo descarta. Pueden hacer falta más pruebas.",
+      "result_high": "El ECG muestra signos que sugieren un infarto. Se necesita atención urgente.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué ha mostrado mi ECG?",
+        "¿Necesito un cateterismo urgente?",
+        "¿Se repetirá el ECG?"
+      ]
+    }
+  },
+  "ccsAngina": {
+    "title": "Clase CCS de la angina",
+    "subtitle": "Clasificación de la Canadian Cardiovascular Society para la angina de esfuerzo.",
+    "fields": {
+      "ccsClass": "¿Cuándo aparece la angina?",
+      "ccsClass_1": "Clase I: solo con esfuerzos intensos, rápidos o prolongados",
+      "ccsClass_2": "Clase II: al caminar más de dos manzanas en llano, subir más de un piso, o al caminar deprisa, cuesta arriba, tras las comidas, con frío o con estrés",
+      "ccsClass_3": "Clase III: al caminar una o dos manzanas en llano o subir un piso a paso normal",
+      "ccsClass_4": "Clase IV: con cualquier actividad física; puede aparecer en reposo"
+    },
+    "patient": {
+      "intro": "Esta escala describe cuánto limita tu actividad diaria el dolor de pecho de origen cardíaco.",
+      "result_low": "El dolor aparece solo con esfuerzos intensos. Si cambia o aparece en reposo, busca atención médica.",
+      "result_moderate": "El dolor limita un poco tu actividad diaria. Si se vuelve más frecuente o aparece en reposo, busca atención médica.",
+      "result_high": "El dolor limita mucho tu actividad diaria. Habla pronto con tu médico. Si tienes dolor de pecho en reposo o no se te pasa, llama a emergencias.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Se puede ajustar mi tratamiento para que pueda hacer más cosas?",
+        "¿Necesito más pruebas del corazón?",
+        "¿Cuándo debo ir a urgencias?"
+      ]
+    }
+  },
+  "bsi": {
+    "title": "Índice de gravedad de las bronquiectasias (BSI)",
+    "subtitle": "Gravedad y pronóstico de las bronquiectasias.",
+    "fields": {
+      "age": "Edad",
+      "age_0": "< 50 años",
+      "age_2": "50-69 años",
+      "age_4": "70-79 años",
+      "age_6": "≥ 80 años",
+      "bmiBelow185": "IMC < 18,5 kg/m²",
+      "fev1": "FEV₁ (% del teórico)",
+      "fev1_0": "> 80 %",
+      "fev1_1": "50-80 %",
+      "fev1_2": "30-49 %",
+      "fev1_3": "< 30 %",
+      "hospitalAdmission": "Ingreso hospitalario en los 2 años previos",
+      "exacerbations3": "Tres o más agudizaciones en el año previo",
+      "dyspnoea": "Disnea (escala MRC, grados 1-5)",
+      "dyspnoea_0": "MRC 1-3",
+      "dyspnoea_2": "MRC 4",
+      "dyspnoea_3": "MRC 5",
+      "colonisation": "Colonización bacteriana crónica",
+      "colonisation_0": "Ninguna",
+      "colonisation_1": "Otros microorganismos",
+      "colonisation_3": "Pseudomonas aeruginosa",
+      "extensive": "Tres o más lóbulos afectados, o bronquiectasias quísticas"
+    },
+    "patient": {
+      "intro": "Este índice describe la gravedad de tus bronquiectasias y lo estrecho que debe ser el seguimiento.",
+      "result_low": "Tus bronquiectasias están en el rango leve.",
+      "result_moderate": "Tus bronquiectasias están en el rango moderado. Tu médico puede revisar el tratamiento y los ejercicios para expulsar el moco.",
+      "result_high": "Tus bronquiectasias están en el rango grave. Conviene un seguimiento por un especialista.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Cómo puedo prevenir las agudizaciones?",
+        "¿Tengo una infección crónica?",
+        "¿Cada cuánto deben revisarme?"
+      ]
+    }
+  },
+  "mipi": {
+    "title": "MIPI (índice pronóstico internacional del linfoma del manto)",
+    "subtitle": "Pronóstico del linfoma del manto avanzado según edad, ECOG, LDH y leucocitos.",
+    "fields": {
+      "age": "Edad (años)",
+      "ldhRatio": "LDH dividida por el límite superior de la normalidad (cociente)",
+      "leukocytes": "Leucocitos (×10⁹/L)",
+      "ecogOver1": "Estado funcional ECOG 2–4"
+    },
+    "patient": {
+      "intro": "Este índice estima la evolución esperada del linfoma del manto a partir de tu edad, tu estado general y dos análisis de sangre.",
+      "result_low": "Tu resultado está en el grupo de menor riesgo. Describe a grupos de pacientes, no lo que te pasará a ti.",
+      "result_moderate": "Tu resultado está en el grupo de riesgo intermedio. Este índice es anterior a los tratamientos actuales: pregunta a tu hematólogo qué significa hoy.",
+      "result_high": "Tu resultado está en el grupo de mayor riesgo. Este índice es anterior a los tratamientos actuales: pregunta a tu hematólogo qué significa hoy.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué significa mi grupo de riesgo para mi tratamiento?",
+        "¿Qué otras pruebas, como el Ki-67, completan el pronóstico?",
+        "¿Hay ensayos clínicos adecuados para mí?"
+      ]
+    }
+  },
+  "mipss70": {
+    "title": "MIPSS70 (mielofibrosis primaria)",
+    "subtitle": "Supervivencia en la mielofibrosis primaria hasta los 70 años, a partir de datos clínicos y mutaciones.",
+    "fields": {
+      "hemoglobinLow": "Hemoglobina < 100 g/l",
+      "leukocytesHigh": "Leucocitos > 25 × 10⁹/l",
+      "plateletsLow": "Plaquetas < 100 × 10⁹/l",
+      "blastsHigh": "Blastos circulantes ≥ 2 %",
+      "fibrosisHigh": "Fibrosis medular de grado ≥ 2",
+      "constitutionalSymptoms": "Síntomas constitucionales",
+      "noCalrType1": "Ausencia de mutación de CALR de tipo 1",
+      "highRiskMutations": "Mutaciones de alto riesgo molecular (ASXL1, EZH2, SRSF2, IDH1/2)",
+      "highRiskMutations_0": "Ninguna",
+      "highRiskMutations_1": "Una",
+      "highRiskMutations_2": "Dos o más"
+    },
+    "patient": {
+      "intro": "Esta puntuación ayuda a estimar cómo puede evolucionar la mielofibrosis y si conviene hablar de un trasplante.",
+      "result_low": "Tu resultado está en el grupo de menor riesgo. Describe a grupos de pacientes, no lo que te pasará a ti.",
+      "result_moderate": "Tu resultado está en el grupo de riesgo intermedio. Tu hematólogo puede explicarte qué tratamiento te conviene.",
+      "result_high": "Tu resultado está en el grupo de mayor riesgo. Pregunta a tu hematólogo por todas las opciones, incluido el trasplante.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Conviene plantear un trasplante en mi caso?",
+        "¿Qué significan mis mutaciones?",
+        "¿Qué tratamientos pueden aliviar mis síntomas?"
+      ]
+    }
+  },
+  "iceScore": {
+    "title": "Escala ICE (neurotoxicidad tras CAR-T)",
+    "subtitle": "Exploración a pie de cama de la encefalopatía asociada a células inmunoefectoras en adultos.",
+    "fields": {
+      "orientation": "Orientación: año, mes, ciudad y hospital",
+      "orientation_4": "4 de 4 correctas",
+      "orientation_3": "3 de 4 correctas",
+      "orientation_2": "2 de 4 correctas",
+      "orientation_1": "1 de 4 correctas",
+      "orientation_0": "0 de 4 correctas",
+      "naming": "Nombra 3 objetos",
+      "naming_3": "3 de 3 correctos",
+      "naming_2": "2 de 3 correctos",
+      "naming_1": "1 de 3 correctos",
+      "naming_0": "0 de 3 correctos",
+      "followsCommands": "Obedece una orden sencilla",
+      "followsCommands_1": "Correcto",
+      "followsCommands_0": "Incorrecto",
+      "writing": "Escribe una frase normal",
+      "writing_1": "Correcto",
+      "writing_0": "Incorrecto",
+      "attention": "Cuenta hacia atrás desde 100 de diez en diez",
+      "attention_1": "Correcto",
+      "attention_0": "Incorrecto",
+      "unarousable": "No se le puede despertar y no puede hacer la prueba"
+    },
+    "patient": {
+      "intro": "Después de algunas terapias celulares se repiten a diario preguntas sencillas para detectar pronto efectos sobre el cerebro.",
+      "result_low": "Todas las respuestas son correctas. La prueba se repetirá, porque los problemas pueden aparecer más tarde.",
+      "result_moderate": "La prueba muestra algunos cambios en la atención, el lenguaje o la orientación. El equipo médico tiene que valorarlos ahora.",
+      "result_high": "La prueba muestra un efecto grave sobre el cerebro. Se necesita atención médica urgente.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Es reversible este efecto secundario?",
+        "¿Qué signos de alarma debe vigilar mi familia?",
+        "¿Durante cuánto tiempo me harán estas pruebas?"
+      ]
+    }
+  },
+  "chrs": {
+    "title": "CHRS (hematopoyesis clonal)",
+    "subtitle": "Riesgo de progresión a neoplasia mieloide en CHIP y CCUS.",
+    "fields": {
+      "mutationProfile": "Perfil de mutaciones. Genes de alto riesgo: SRSF2, SF3B1, ZRSR2, IDH1, IDH2, FLT3, RUNX1, JAK2, TP53",
+      "mutationProfile_dnmt3a": "Una sola mutación, en DNMT3A",
+      "mutationProfile_single-other": "Una sola mutación en otro gen que no es de alto riesgo",
+      "mutationProfile_single-high": "Una sola mutación de alto riesgo",
+      "mutationProfile_multiple": "Dos o más mutaciones, ninguna de alto riesgo",
+      "mutationProfile_multiple-high": "Dos o más mutaciones, al menos una de alto riesgo",
+      "vafHigh": "Mayor fracción alélica de la variante ≥ 0,2 (20 %)",
+      "rdwHigh": "Amplitud de distribución eritrocitaria (ADE) ≥ 15 %",
+      "mcvHigh": "Volumen corpuscular medio ≥ 100 fl",
+      "cytopenia": "Citopenia inexplicada (CCUS en lugar de CHIP)",
+      "age65": "Edad ≥ 65 años"
+    },
+    "patient": {
+      "intro": "Algunas células de la sangre pueden tener cambios genéticos sin causar enfermedad. Esta puntuación estima la probabilidad de que lleven a un cáncer de la sangre.",
+      "result_low": "Tu resultado está en el grupo de riesgo bajo: pocas personas de este grupo desarrollaron un cáncer de la sangre. Sigue los controles que te indique tu médico.",
+      "result_moderate": "Tu resultado está en el grupo de riesgo intermedio. La mayoría de las personas de este grupo no desarrollaron un cáncer de la sangre, pero el seguimiento es importante.",
+      "result_high": "Tu resultado está en el grupo de riesgo alto. Necesitas un seguimiento estrecho por hematología.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Cada cuánto necesito análisis de sangre?",
+        "¿Afecta esto a mi riesgo cardiovascular?",
+        "¿De qué síntomas debo avisar?"
+      ]
+    }
+  },
+  "aplasticAnemiaSeverity": {
+    "title": "Gravedad de la aplasia medular (Camitta)",
+    "subtitle": "Enfermedad no grave, grave o muy grave en la aplasia medular confirmada.",
+    "fields": {
+      "hypocellularMarrow": "Celularidad medular < 25 %, o del 25-50 % con < 30 % de células hematopoyéticas residuales",
+      "neutrophils": "Neutrófilos (× 10⁹/l)",
+      "neutrophils_normal": "0,5 o más",
+      "neutrophils_low": "De 0,2 a menos de 0,5",
+      "neutrophils_very-low": "Menos de 0,2",
+      "plateletsLow": "Plaquetas < 20 × 10⁹/l",
+      "reticulocytesLow": "Reticulocitos < 60 × 10⁹/l (recuento automático) o < 20 × 10⁹/l (recuento manual)"
+    },
+    "patient": {
+      "intro": "En la aplasia medular, la médula ósea fabrica pocas células de la sangre. Estos criterios indican su gravedad.",
+      "result_moderate": "No se cumplen los criterios de enfermedad grave. Aun así hacen falta análisis periódicos, porque puede cambiar.",
+      "result_high": "Se cumplen los criterios de enfermedad grave. Necesitas atención en un centro especializado. Si tienes fiebre o sangrado, ve a urgencias.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito un trasplante o medicación?",
+        "¿Qué debo hacer si tengo fiebre?",
+        "¿Deben estudiarse mis hermanos como donantes?"
+      ]
+    }
+  },
+  "sydneyAps": {
+    "title": "Criterios de Sídney (síndrome antifosfolipídico)",
+    "subtitle": "Clasificación de 2006 del síndrome antifosfolipídico definido.",
+    "fields": {
+      "vascularThrombosis": "Clínico: una o más trombosis arteriales, venosas o de pequeño vaso, confirmadas de forma objetiva",
+      "fetalDeath": "Clínico: una o más muertes inexplicadas de un feto morfológicamente normal a partir de la semana 10",
+      "prematureBirth": "Clínico: uno o más partos prematuros antes de la semana 34 por eclampsia, preeclampsia grave o insuficiencia placentaria",
+      "recurrentAbortion": "Clínico: tres o más abortos espontáneos consecutivos inexplicados antes de la semana 10",
+      "lupusAnticoagulant": "Laboratorio: anticoagulante lúpico, dos veces con al menos 12 semanas de diferencia",
+      "anticardiolipin": "Laboratorio: anticardiolipina IgG o IgM > 40 GPL/MPL o > percentil 99, dos veces con al menos 12 semanas de diferencia",
+      "antiBeta2Gp1": "Laboratorio: anti-β2-glicoproteína I IgG o IgM > percentil 99, dos veces con al menos 12 semanas de diferencia"
+    },
+    "patient": {
+      "intro": "Algunos anticuerpos hacen que la sangre coagule con más facilidad. Estos criterios combinan tus antecedentes y los análisis.",
+      "result_low": "Con estos datos no se cumplen los criterios. Eso no descarta del todo la enfermedad: consulta con tu médico.",
+      "result_high": "Los datos cumplen los criterios de síndrome antifosfolipídico. Tu médico tiene que confirmarlo. No dejes los anticoagulantes por tu cuenta.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Necesito anticoagulantes y durante cuánto tiempo?",
+        "¿Hay que repetir los análisis?",
+        "¿Qué debo saber si quiero quedarme embarazada?"
+      ]
+    }
+  },
+  "cage": {
+    "title": "Cuestionario CAGE",
+    "subtitle": "Cuatro preguntas de sí o no para detectar problemas con el alcohol.",
+    "fields": {
+      "cutDown": "Ha sentido la necesidad de beber menos",
+      "annoyed": "Le han molestado las críticas a su forma de beber",
+      "guilty": "Se ha sentido culpable por beber",
+      "eyeOpener": "Ha bebido alcohol nada más levantarse"
+    },
+    "patient": {
+      "intro": "Estas cuatro preguntas ayudan a detectar si el alcohol puede estar causándote problemas. No son un diagnóstico.",
+      "result_low": "Tus respuestas no sugieren un problema con el alcohol, pero esta prueba puede no detectar un consumo de riesgo. Cuéntale a tu médico cuánto bebes.",
+      "result_high": "Tus respuestas sugieren un posible problema con el alcohol. Pide ayuda y no lo dejes de golpe sin consejo médico.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Mi consumo de alcohol está afectando a mi salud?",
+        "¿Es seguro que deje de beber de golpe?",
+        "¿Qué ayuda hay para beber menos?"
+      ]
+    }
+  },
+  "hamiltonDepression": {
+    "title": "Escala de Hamilton para la depresión (HAM-D 17)",
+    "subtitle": "Gravedad de la depresión, valorada por el clínico, en personas ya diagnosticadas.",
+    "fields": {
+      "depressedMood": "Humor depresivo",
+      "depressedMood_0": "Ausente",
+      "depressedMood_1": "Dudoso o trivial",
+      "depressedMood_2": "Leve",
+      "depressedMood_3": "Moderado",
+      "depressedMood_4": "Grave",
+      "guilt": "Sentimientos de culpa",
+      "guilt_0": "Ausente",
+      "guilt_1": "Dudoso o trivial",
+      "guilt_2": "Leve",
+      "guilt_3": "Moderado",
+      "guilt_4": "Grave",
+      "suicide": "Suicidio",
+      "suicide_0": "Ausente",
+      "suicide_1": "Dudoso o trivial",
+      "suicide_2": "Leve",
+      "suicide_3": "Moderado",
+      "suicide_4": "Grave",
+      "insomniaEarly": "Insomnio precoz (al conciliar el sueño)",
+      "insomniaEarly_0": "Ausente",
+      "insomniaEarly_1": "Ligero o dudoso",
+      "insomniaEarly_2": "Claramente presente",
+      "insomniaMiddle": "Insomnio medio (durante la noche)",
+      "insomniaMiddle_0": "Ausente",
+      "insomniaMiddle_1": "Ligero o dudoso",
+      "insomniaMiddle_2": "Claramente presente",
+      "insomniaLate": "Insomnio tardío (despertar temprano)",
+      "insomniaLate_0": "Ausente",
+      "insomniaLate_1": "Ligero o dudoso",
+      "insomniaLate_2": "Claramente presente",
+      "work": "Trabajo y actividades",
+      "work_0": "Ausente",
+      "work_1": "Dudoso o trivial",
+      "work_2": "Leve",
+      "work_3": "Moderado",
+      "work_4": "Grave",
+      "retardation": "Inhibición psicomotora",
+      "retardation_0": "Ausente",
+      "retardation_1": "Dudoso o trivial",
+      "retardation_2": "Leve",
+      "retardation_3": "Moderado",
+      "retardation_4": "Grave",
+      "agitation": "Agitación",
+      "agitation_0": "Ausente",
+      "agitation_1": "Dudoso o trivial",
+      "agitation_2": "Leve",
+      "agitation_3": "Moderado",
+      "agitation_4": "Grave",
+      "anxietyPsychic": "Ansiedad psíquica",
+      "anxietyPsychic_0": "Ausente",
+      "anxietyPsychic_1": "Dudoso o trivial",
+      "anxietyPsychic_2": "Leve",
+      "anxietyPsychic_3": "Moderado",
+      "anxietyPsychic_4": "Grave",
+      "anxietySomatic": "Ansiedad somática",
+      "anxietySomatic_0": "Ausente",
+      "anxietySomatic_1": "Dudoso o trivial",
+      "anxietySomatic_2": "Leve",
+      "anxietySomatic_3": "Moderado",
+      "anxietySomatic_4": "Grave",
+      "somaticGastrointestinal": "Síntomas somáticos gastrointestinales",
+      "somaticGastrointestinal_0": "Ausente",
+      "somaticGastrointestinal_1": "Ligero o dudoso",
+      "somaticGastrointestinal_2": "Claramente presente",
+      "somaticGeneral": "Síntomas somáticos generales",
+      "somaticGeneral_0": "Ausente",
+      "somaticGeneral_1": "Ligero o dudoso",
+      "somaticGeneral_2": "Claramente presente",
+      "genital": "Síntomas genitales",
+      "genital_0": "Ausente",
+      "genital_1": "Ligero o dudoso",
+      "genital_2": "Claramente presente",
+      "hypochondriasis": "Hipocondría",
+      "hypochondriasis_0": "Ausente",
+      "hypochondriasis_1": "Dudoso o trivial",
+      "hypochondriasis_2": "Leve",
+      "hypochondriasis_3": "Moderado",
+      "hypochondriasis_4": "Grave",
+      "weightLoss": "Pérdida de peso",
+      "weightLoss_0": "Ausente",
+      "weightLoss_1": "Ligero o dudoso",
+      "weightLoss_2": "Claramente presente",
+      "insight": "Falta de conciencia de enfermedad",
+      "insight_0": "Ausente",
+      "insight_1": "Ligero o dudoso",
+      "insight_2": "Claramente presente"
+    },
+    "patient": {
+      "intro": "Un profesional completa esta escala después de hablar contigo, para medir la gravedad de la depresión y cómo cambia.",
+      "result_low": "La puntuación está en el rango sin síntomas depresivos importantes. Si piensas en hacerte daño, pide ayuda ya.",
+      "result_moderate": "La puntuación sugiere una depresión leve o moderada. Hay tratamientos eficaces. Si piensas en hacerte daño, pide ayuda ya.",
+      "result_high": "La puntuación sugiere una depresión grave. Se puede tratar y necesitas atención pronto. Si piensas en hacerte daño, llama ya a emergencias.",
+      "ask_doctor": "Preguntas para tu médico:",
+      "questions": [
+        "¿Qué tratamiento me conviene más?",
+        "¿Cuándo debería notar mejoría?",
+        "¿A quién puedo llamar si empeoro o pienso en hacerme daño?"
+      ]
+    }
   }
 }
