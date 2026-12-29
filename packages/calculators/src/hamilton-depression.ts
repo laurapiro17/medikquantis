@@ -3,6 +3,7 @@ import type { CalcDefinition, InterpretResult } from "./types";
 
 // Hamilton rating scale for depression, 17 items, 0-52 (Hamilton M, 1960,
 // PMID 14399272). Clinician-rated: nine items 0-4 and eight items 0-2.
+// Option texts follow the anchored version reproduced in PMC7781553 (CC BY); hypochondriasis 4 per PMC13125137.
 // Hamilton set no cut-offs; the bands are the commonly used 0-7, 8-13, 14-18, 19-22, 23+.
 
 export const HamiltonDepressionInputs = z.object({
