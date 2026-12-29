@@ -171,6 +171,15 @@ export function DynamicCalcForm({
         />
       </form>
 
+      {/* A positive suicide item needs its own alert: the total can still read as "no depression". */}
+      {calculator.id === "hamilton-depression" && Number(inputs.suicide) > 0 && (
+        <div role="alert" className="rounded-lg border border-red-500/30 bg-red-500/10 p-4 text-red-800 dark:text-red-200">
+          <p className="font-semibold">
+            {t(mode === "patient" ? "hamiltonDepression.patient.suicide_alert" : "hamiltonDepression.suicide_alert")}
+          </p>
+        </div>
+      )}
+
       <ResultPanel
         mode={mode}
         score={score}
