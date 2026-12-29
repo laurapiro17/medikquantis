@@ -3158,6 +3158,7 @@
       "result_low": "Tus respuestas se sitúan en el rango de síntomas mínimos o leves. Consulta si los síntomas persisten o dificultan tu vida diaria.",
       "result_moderate": "Tus respuestas indican síntomas depresivos moderados. Una valoración clínica ayudará a decidir los siguientes pasos.",
       "result_high": "Tus respuestas indican síntomas depresivos moderadamente graves o graves. Solicita una valoración clínica pronta.",
+      "suicide_alert": "Has marcado que has tenido pensamientos de que sería mejor estar muerto/a o de hacerte daño. Sea cual sea tu puntuación total, habla hoy mismo de ello con un profesional sanitario. Si ahora piensas en hacerte daño o no te sientes a salvo, llama al 024 o al 112 (España) e intenta no quedarte a solas. Hay ayuda y no tienes que pasar por esto en soledad.",
       "ask_doctor": "Preguntas para tu médico:",
       "questions": [
         "¿Qué significa mi puntuación PHQ-9 para mi plan de tratamiento?",

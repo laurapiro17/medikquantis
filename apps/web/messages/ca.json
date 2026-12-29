@@ -3158,6 +3158,7 @@
       "result_low": "Les teves respostes se situen en el rang de símptomes mínims o lleus. Consulta si els símptomes persisteixen o dificulten la vida diària.",
       "result_moderate": "Les teves respostes indiquen símptomes depressius moderats. Una valoració clínica ajudarà a decidir els passos següents.",
       "result_high": "Les teves respostes indiquen símptomes depressius moderadament greus o greus. Demana una valoració clínica aviat.",
+      "suicide_alert": "Has marcat que has tingut pensaments que seria millor estar mort/a o de fer-te mal. Sigui quina sigui la teva puntuació total, parla'n avui mateix amb un professional sanitari. Si ara penses a fer-te mal o no et sents fora de perill, truca al 024 o al 112 (Espanya) i intenta no quedar-te a soles. Hi ha ajuda i no has de passar per això en soledat.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Què significa la meva puntuació PHQ-9 per al meu pla de tractament?",

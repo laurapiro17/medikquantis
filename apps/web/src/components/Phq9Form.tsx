@@ -86,7 +86,9 @@ export function Phq9Form() {
 
       {inputs.q9 !== "0" && (
         <div role="alert" className="rounded-lg border border-red-500/30 bg-red-500/10 p-4 text-red-800 dark:text-red-200">
-          <p className="font-semibold">{t("phq9.suicide_alert")}</p>
+          <p className="font-semibold">
+            {t(mode === "patient" ? "phq9.patient.suicide_alert" : "phq9.suicide_alert")}
+          </p>
         </div>
       )}
 

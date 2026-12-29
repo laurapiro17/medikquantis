@@ -3158,6 +3158,7 @@
       "result_low": "Your answers fall in the minimal or mild symptom range. Discuss persistent symptoms or difficulties in daily life with a healthcare professional.",
       "result_moderate": "Your answers indicate moderate depressive symptoms. A clinical assessment can help decide the next steps.",
       "result_high": "Your answers indicate moderately severe or severe depressive symptoms. Arrange a prompt clinical assessment.",
+      "suicide_alert": "You have marked that you have had thoughts of being better off dead or of hurting yourself. Whatever your total score, please talk to a health professional about it today. If you are thinking of hurting yourself now, or do not feel safe, call or text 988 (in the US) or call your local emergency number (112 in the EU), and try not to be alone. There is help, and you do not have to go through this alone.",
       "ask_doctor": "Questions to ask your healthcare provider:",
       "questions": [
         "What does my PHQ-9 score mean for my mental health treatment plan?",
