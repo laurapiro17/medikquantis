@@ -4889,5 +4889,406 @@
         "What support is available to reduce my alcohol use?"
       ]
     }
+  },
+  "triScore": {
+    "title": "TRI-SCORE for isolated tricuspid valve surgery",
+    "subtitle": "In-hospital mortality risk in severe tricuspid regurgitation.",
+    "fields": {
+      "age70": "Age ≥ 70 years",
+      "nyha34": "NYHA class III–IV",
+      "rightHeartFailure": "Right-sided heart failure signs",
+      "furosemide125": "Daily furosemide dose ≥ 125 mg",
+      "gfrBelow30": "Glomerular filtration rate < 30 mL/min",
+      "bilirubinHigh": "Elevated total bilirubin",
+      "lvefBelow60": "Left ventricular ejection fraction < 60%",
+      "rvDysfunction": "Moderate or severe right ventricular dysfunction"
+    },
+    "patient": {
+      "intro": "This score estimates the risk of an operation on the tricuspid valve alone.",
+      "result_low": "The estimated risk of this valve operation is low.",
+      "result_moderate": "The estimated risk of this valve operation is intermediate. Discuss the benefits and alternatives with the heart team.",
+      "result_high": "The estimated risk of this valve operation is high. The heart team can explain whether there are other options.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What is my risk with surgery?",
+        "Is there a catheter-based option for me?",
+        "What happens if we wait?"
+      ]
+    }
+  },
+  "sgarbossa": {
+    "title": "Sgarbossa criteria (original)",
+    "subtitle": "Weighted ECG diagnosis of myocardial infarction in left bundle branch block.",
+    "fields": {
+      "concordantElevation": "Concordant ST elevation ≥ 1 mm",
+      "concordantDepression": "ST depression ≥ 1 mm in V1, V2 or V3",
+      "discordantElevation": "Discordant ST elevation ≥ 5 mm"
+    },
+    "patient": {
+      "intro": "These criteria help read an ECG when a heart attack is suspected.",
+      "result_low": "The ECG does not show enough of these signs of a heart attack, but that does not rule one out. More tests may be needed.",
+      "result_high": "The ECG shows signs that suggest a heart attack. Urgent care is needed.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What did my ECG show?",
+        "Do I need an urgent catheterisation?",
+        "Will the ECG be repeated?"
+      ]
+    }
+  },
+  "ccsAngina": {
+    "title": "CCS angina class",
+    "subtitle": "Canadian Cardiovascular Society grading of exertional angina.",
+    "fields": {
+      "ccsClass": "When does angina occur?",
+      "ccsClass_1": "Class I: only with strenuous, rapid or prolonged exertion",
+      "ccsClass_2": "Class II: walking more than two blocks on the level, climbing more than one flight of stairs, or walking fast, uphill, after meals, in the cold or under stress",
+      "ccsClass_3": "Class III: walking one or two blocks on the level or climbing one flight of stairs at a normal pace",
+      "ccsClass_4": "Class IV: with any physical activity; it may be present at rest"
+    },
+    "patient": {
+      "intro": "This scale describes how much chest pain from the heart limits your daily activity.",
+      "result_low": "The pain appears only with intense effort. If it changes or appears at rest, seek medical care.",
+      "result_moderate": "The pain limits your daily activity a little. If it becomes more frequent or appears at rest, seek medical care.",
+      "result_high": "The pain limits your daily activity a lot. Talk to your doctor soon. If you have chest pain at rest or it does not go away, call emergency services.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Can my treatment be adjusted so I can do more?",
+        "Do I need more heart tests?",
+        "When should I go to the emergency department?"
+      ]
+    }
+  },
+  "bsi": {
+    "title": "Bronchiectasis Severity Index (BSI)",
+    "subtitle": "Severity and prognosis in bronchiectasis.",
+    "fields": {
+      "age": "Age",
+      "age_0": "< 50 years",
+      "age_2": "50-69 years",
+      "age_4": "70-79 years",
+      "age_6": "≥ 80 years",
+      "bmiBelow185": "BMI < 18.5 kg/m²",
+      "fev1": "FEV₁ (% predicted)",
+      "fev1_0": "> 80%",
+      "fev1_1": "50-80%",
+      "fev1_2": "30-49%",
+      "fev1_3": "< 30%",
+      "hospitalAdmission": "Hospital admission in the previous 2 years",
+      "exacerbations3": "Three or more exacerbations in the previous year",
+      "dyspnoea": "Dyspnoea (MRC scale, grades 1-5)",
+      "dyspnoea_0": "MRC 1-3",
+      "dyspnoea_2": "MRC 4",
+      "dyspnoea_3": "MRC 5",
+      "colonisation": "Chronic bacterial colonisation",
+      "colonisation_0": "None",
+      "colonisation_1": "Other organisms",
+      "colonisation_3": "Pseudomonas aeruginosa",
+      "extensive": "Three or more lobes affected, or cystic bronchiectasis"
+    },
+    "patient": {
+      "intro": "This index describes how severe your bronchiectasis is and how closely it should be followed.",
+      "result_low": "Your bronchiectasis is in the mild range.",
+      "result_moderate": "Your bronchiectasis is in the moderate range. Your doctor may review your treatment and exercises to clear mucus.",
+      "result_high": "Your bronchiectasis is in the severe range. Follow-up by a specialist is advisable.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "How can I prevent exacerbations?",
+        "Do I have a chronic infection?",
+        "How often should I be reviewed?"
+      ]
+    }
+  },
+  "mipi": {
+    "title": "MIPI (Mantle Cell Lymphoma International Prognostic Index)",
+    "subtitle": "Prognosis of advanced mantle cell lymphoma from age, ECOG, LDH and leukocytes.",
+    "fields": {
+      "age": "Age (years)",
+      "ldhRatio": "LDH divided by the upper limit of normal (ratio)",
+      "leukocytes": "Leukocytes (×10⁹/L)",
+      "ecogOver1": "ECOG performance status 2–4"
+    },
+    "patient": {
+      "intro": "This index estimates the expected course of mantle cell lymphoma from your age, your general condition and two blood tests.",
+      "result_low": "Your result is in the lower-risk group. It describes groups of patients, not what will happen to you.",
+      "result_moderate": "Your result is in the intermediate-risk group. This index predates current treatments: ask your haematologist what it means today.",
+      "result_high": "Your result is in the higher-risk group. This index predates current treatments: ask your haematologist what it means today.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What does my risk group mean for my treatment?",
+        "Which other tests, such as Ki-67, complete the prognosis?",
+        "Are there clinical trials suitable for me?"
+      ]
+    }
+  },
+  "mipss70": {
+    "title": "MIPSS70 (primary myelofibrosis)",
+    "subtitle": "Survival in primary myelofibrosis up to 70 years of age, from clinical and mutation data.",
+    "fields": {
+      "hemoglobinLow": "Haemoglobin < 100 g/L",
+      "leukocytesHigh": "Leukocytes > 25 × 10⁹/L",
+      "plateletsLow": "Platelets < 100 × 10⁹/L",
+      "blastsHigh": "Circulating blasts ≥ 2%",
+      "fibrosisHigh": "Bone marrow fibrosis grade ≥ 2",
+      "constitutionalSymptoms": "Constitutional symptoms",
+      "noCalrType1": "Absence of CALR type 1 mutation",
+      "highRiskMutations": "High-molecular-risk mutations (ASXL1, EZH2, SRSF2, IDH1/2)",
+      "highRiskMutations_0": "None",
+      "highRiskMutations_1": "One",
+      "highRiskMutations_2": "Two or more"
+    },
+    "patient": {
+      "intro": "This score helps estimate how myelofibrosis may progress and whether to discuss a transplant.",
+      "result_low": "Your result is in the lower-risk group. It describes groups of patients, not what will happen to you.",
+      "result_moderate": "Your result is in the intermediate-risk group. Your haematologist can explain which treatment suits you.",
+      "result_high": "Your result is in the higher-risk group. Ask your haematologist about all the options, including a transplant.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Should a transplant be considered in my case?",
+        "What do my mutations mean?",
+        "Which treatments can relieve my symptoms?"
+      ]
+    }
+  },
+  "iceScore": {
+    "title": "ICE score (neurotoxicity after CAR-T)",
+    "subtitle": "Bedside screening of immune effector cell-associated encephalopathy in adults.",
+    "fields": {
+      "orientation": "Orientation to year, month, city and hospital",
+      "orientation_4": "4 of 4 correct",
+      "orientation_3": "3 of 4 correct",
+      "orientation_2": "2 of 4 correct",
+      "orientation_1": "1 of 4 correct",
+      "orientation_0": "0 of 4 correct",
+      "naming": "Names 3 objects",
+      "naming_3": "3 of 3 correct",
+      "naming_2": "2 of 3 correct",
+      "naming_1": "1 of 3 correct",
+      "naming_0": "0 of 3 correct",
+      "followsCommands": "Follows a simple command",
+      "followsCommands_1": "Correct",
+      "followsCommands_0": "Incorrect",
+      "writing": "Writes a standard sentence",
+      "writing_1": "Correct",
+      "writing_0": "Incorrect",
+      "attention": "Counts backwards from 100 by ten",
+      "attention_1": "Correct",
+      "attention_0": "Incorrect",
+      "unarousable": "Unarousable and unable to perform the test"
+    },
+    "patient": {
+      "intro": "After some cell therapies, simple questions are repeated every day to detect early effects on the brain.",
+      "result_low": "The answers are all correct. The test will be repeated, because problems can appear later.",
+      "result_moderate": "The test shows some changes in attention, language or orientation. The medical team needs to assess them now.",
+      "result_high": "The test shows a serious effect on the brain. Urgent medical care is needed.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Is this side effect reversible?",
+        "Which warning signs should my family watch for?",
+        "How long will I need these checks?"
+      ]
+    }
+  },
+  "chrs": {
+    "title": "CHRS (clonal hematopoiesis)",
+    "subtitle": "Risk of progression to myeloid neoplasm in CHIP and CCUS.",
+    "fields": {
+      "mutationProfile": "Mutation profile. High-risk genes: SRSF2, SF3B1, ZRSR2, IDH1, IDH2, FLT3, RUNX1, JAK2, TP53",
+      "mutationProfile_dnmt3a": "A single DNMT3A mutation",
+      "mutationProfile_single-other": "A single mutation in another gene that is not high-risk",
+      "mutationProfile_single-high": "A single high-risk mutation",
+      "mutationProfile_multiple": "Two or more mutations, none high-risk",
+      "mutationProfile_multiple-high": "Two or more mutations, at least one high-risk",
+      "vafHigh": "Largest variant allele fraction ≥ 0.2 (20%)",
+      "rdwHigh": "Red cell distribution width ≥ 15%",
+      "mcvHigh": "Mean corpuscular volume ≥ 100 fL",
+      "cytopenia": "Unexplained cytopenia (CCUS rather than CHIP)",
+      "age65": "Age ≥ 65 years"
+    },
+    "patient": {
+      "intro": "Some blood cells can carry genetic changes without causing disease. This score estimates the chance that they lead to a blood cancer.",
+      "result_low": "Your result is in the low-risk group: few people in this group developed a blood cancer. Follow the check-ups your doctor advises.",
+      "result_moderate": "Your result is in the intermediate-risk group. Most people in this group did not develop a blood cancer, but follow-up is important.",
+      "result_high": "Your result is in the high-risk group. You need close follow-up by haematology.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "How often do I need blood tests?",
+        "Does this affect my heart risk?",
+        "Which symptoms should I report?"
+      ]
+    }
+  },
+  "aplasticAnemiaSeverity": {
+    "title": "Aplastic anaemia severity (Camitta)",
+    "subtitle": "Non-severe, severe or very severe disease in confirmed aplastic anaemia.",
+    "fields": {
+      "hypocellularMarrow": "Marrow cellularity < 25%, or 25-50% with < 30% residual haematopoietic cells",
+      "neutrophils": "Neutrophils (× 10⁹/L)",
+      "neutrophils_normal": "0.5 or more",
+      "neutrophils_low": "0.2 to below 0.5",
+      "neutrophils_very-low": "Below 0.2",
+      "plateletsLow": "Platelets < 20 × 10⁹/L",
+      "reticulocytesLow": "Reticulocytes < 60 × 10⁹/L (automated count) or < 20 × 10⁹/L (manual count)"
+    },
+    "patient": {
+      "intro": "In aplastic anaemia the bone marrow makes too few blood cells. These criteria show how severe it is.",
+      "result_moderate": "The criteria for severe disease are not met. Regular blood tests are still needed, because it can change.",
+      "result_high": "The criteria for severe disease are met. You need care in a specialised centre. If you have a fever or bleeding, go to the emergency department.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need a transplant or medicines?",
+        "What should I do if I have a fever?",
+        "Should my siblings be tested as donors?"
+      ]
+    }
+  },
+  "sydneyAps": {
+    "title": "Sydney criteria (antiphospholipid syndrome)",
+    "subtitle": "2006 classification of definite antiphospholipid syndrome.",
+    "fields": {
+      "vascularThrombosis": "Clinical: one or more arterial, venous or small-vessel thromboses, objectively confirmed",
+      "fetalDeath": "Clinical: one or more unexplained deaths of a morphologically normal fetus at or beyond week 10",
+      "prematureBirth": "Clinical: one or more premature births before week 34 due to eclampsia, severe pre-eclampsia or placental insufficiency",
+      "recurrentAbortion": "Clinical: three or more unexplained consecutive spontaneous abortions before week 10",
+      "lupusAnticoagulant": "Laboratory: lupus anticoagulant, twice at least 12 weeks apart",
+      "anticardiolipin": "Laboratory: anticardiolipin IgG or IgM > 40 GPL/MPL or > 99th percentile, twice at least 12 weeks apart",
+      "antiBeta2Gp1": "Laboratory: anti-β2-glycoprotein I IgG or IgM > 99th percentile, twice at least 12 weeks apart"
+    },
+    "patient": {
+      "intro": "Some antibodies make blood clot more easily. These criteria combine your history and blood tests.",
+      "result_low": "The criteria are not met with these data. That does not completely rule out the condition: ask your doctor.",
+      "result_high": "The data meet the criteria for antiphospholipid syndrome. Your doctor needs to confirm it. Do not stop blood thinners on your own.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Do I need blood thinners, and for how long?",
+        "Do the blood tests need to be repeated?",
+        "What should I know if I want to become pregnant?"
+      ]
+    }
+  },
+  "cage": {
+    "title": "CAGE questionnaire",
+    "subtitle": "Four yes/no questions to screen for alcohol problems.",
+    "fields": {
+      "cutDown": "Has felt the need to cut down on drinking",
+      "annoyed": "Has been annoyed by criticism of their drinking",
+      "guilty": "Has felt guilty about drinking",
+      "eyeOpener": "Has had a drink first thing in the morning (eye-opener)"
+    },
+    "patient": {
+      "intro": "These four questions help detect whether alcohol may be causing you problems. They are not a diagnosis.",
+      "result_low": "Your answers do not suggest an alcohol problem, but this test can miss risky drinking. Tell your doctor how much you drink.",
+      "result_high": "Your answers suggest a possible alcohol problem. Ask for help, and do not stop suddenly without medical advice.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Is my drinking affecting my health?",
+        "Is it safe for me to stop drinking suddenly?",
+        "What help is available to drink less?"
+      ]
+    }
+  },
+  "hamiltonDepression": {
+    "title": "Hamilton depression scale (HAM-D 17)",
+    "subtitle": "Clinician-rated severity of depression in people already diagnosed.",
+    "fields": {
+      "depressedMood": "Depressed mood",
+      "depressedMood_0": "Absent",
+      "depressedMood_1": "Doubtful or trivial",
+      "depressedMood_2": "Mild",
+      "depressedMood_3": "Moderate",
+      "depressedMood_4": "Severe",
+      "guilt": "Feelings of guilt",
+      "guilt_0": "Absent",
+      "guilt_1": "Doubtful or trivial",
+      "guilt_2": "Mild",
+      "guilt_3": "Moderate",
+      "guilt_4": "Severe",
+      "suicide": "Suicide",
+      "suicide_0": "Absent",
+      "suicide_1": "Doubtful or trivial",
+      "suicide_2": "Mild",
+      "suicide_3": "Moderate",
+      "suicide_4": "Severe",
+      "insomniaEarly": "Insomnia, early (falling asleep)",
+      "insomniaEarly_0": "Absent",
+      "insomniaEarly_1": "Slight or doubtful",
+      "insomniaEarly_2": "Clearly present",
+      "insomniaMiddle": "Insomnia, middle (during the night)",
+      "insomniaMiddle_0": "Absent",
+      "insomniaMiddle_1": "Slight or doubtful",
+      "insomniaMiddle_2": "Clearly present",
+      "insomniaLate": "Insomnia, late (early waking)",
+      "insomniaLate_0": "Absent",
+      "insomniaLate_1": "Slight or doubtful",
+      "insomniaLate_2": "Clearly present",
+      "work": "Work and activities",
+      "work_0": "Absent",
+      "work_1": "Doubtful or trivial",
+      "work_2": "Mild",
+      "work_3": "Moderate",
+      "work_4": "Severe",
+      "retardation": "Psychomotor retardation",
+      "retardation_0": "Absent",
+      "retardation_1": "Doubtful or trivial",
+      "retardation_2": "Mild",
+      "retardation_3": "Moderate",
+      "retardation_4": "Severe",
+      "agitation": "Agitation",
+      "agitation_0": "Absent",
+      "agitation_1": "Doubtful or trivial",
+      "agitation_2": "Mild",
+      "agitation_3": "Moderate",
+      "agitation_4": "Severe",
+      "anxietyPsychic": "Anxiety, psychic",
+      "anxietyPsychic_0": "Absent",
+      "anxietyPsychic_1": "Doubtful or trivial",
+      "anxietyPsychic_2": "Mild",
+      "anxietyPsychic_3": "Moderate",
+      "anxietyPsychic_4": "Severe",
+      "anxietySomatic": "Anxiety, somatic",
+      "anxietySomatic_0": "Absent",
+      "anxietySomatic_1": "Doubtful or trivial",
+      "anxietySomatic_2": "Mild",
+      "anxietySomatic_3": "Moderate",
+      "anxietySomatic_4": "Severe",
+      "somaticGastrointestinal": "Somatic symptoms, gastrointestinal",
+      "somaticGastrointestinal_0": "Absent",
+      "somaticGastrointestinal_1": "Slight or doubtful",
+      "somaticGastrointestinal_2": "Clearly present",
+      "somaticGeneral": "Somatic symptoms, general",
+      "somaticGeneral_0": "Absent",
+      "somaticGeneral_1": "Slight or doubtful",
+      "somaticGeneral_2": "Clearly present",
+      "genital": "Genital symptoms",
+      "genital_0": "Absent",
+      "genital_1": "Slight or doubtful",
+      "genital_2": "Clearly present",
+      "hypochondriasis": "Hypochondriasis",
+      "hypochondriasis_0": "Absent",
+      "hypochondriasis_1": "Doubtful or trivial",
+      "hypochondriasis_2": "Mild",
+      "hypochondriasis_3": "Moderate",
+      "hypochondriasis_4": "Severe",
+      "weightLoss": "Loss of weight",
+      "weightLoss_0": "Absent",
+      "weightLoss_1": "Slight or doubtful",
+      "weightLoss_2": "Clearly present",
+      "insight": "Loss of insight",
+      "insight_0": "Absent",
+      "insight_1": "Slight or doubtful",
+      "insight_2": "Clearly present"
+    },
+    "patient": {
+      "intro": "A professional completes this scale after talking with you, to measure how severe the depression is and how it changes.",
+      "result_low": "The score is in the range without significant depressive symptoms. If you think about harming yourself, ask for help now.",
+      "result_moderate": "The score suggests mild or moderate depression. There are effective treatments. If you think about harming yourself, ask for help now.",
+      "result_high": "The score suggests severe depression. It can be treated, and you need care soon. If you think about harming yourself, call emergency services now.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Which treatment suits me best?",
+        "When should I notice an improvement?",
+        "Who can I call if I feel worse or think about harming myself?"
+      ]
+    }
   }
 }
