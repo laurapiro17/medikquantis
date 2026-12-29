@@ -4171,5 +4171,361 @@
         }
       ]
     }
+  },
+  "euroscoreIi": {
+    "title": "EuroSCORE II",
+    "subtitle": "Predicted in-hospital mortality (%) after cardiac surgery.",
+    "fields": {
+      "age": "Age (completed years)",
+      "sex": "Sex",
+      "sex_male": "Male",
+      "sex_female": "Female",
+      "renalFunction": "Creatinine clearance (Cockcroft-Gault)",
+      "renalFunction_normal": "> 85 mL/min",
+      "renalFunction_moderate": "50–85 mL/min",
+      "renalFunction_severe": "< 50 mL/min",
+      "renalFunction_dialysis": "On dialysis",
+      "extracardiacArteriopathy": "Extracardiac arteriopathy",
+      "poorMobility": "Severe mobility impairment (musculoskeletal or neurological)",
+      "previousCardiacSurgery": "Previous cardiac surgery",
+      "chronicLungDisease": "Chronic lung disease (long-term bronchodilators or steroids)",
+      "activeEndocarditis": "Active endocarditis (still on antibiotics)",
+      "criticalPreoperativeState": "Critical preoperative state (ventricular arrhythmia, cardiac massage, ventilation, inotropes, balloon pump or acute renal failure)",
+      "insulinDiabetes": "Diabetes on insulin",
+      "nyha": "NYHA class",
+      "nyha_1": "I",
+      "nyha_2": "II",
+      "nyha_3": "III",
+      "nyha_4": "IV",
+      "ccs4Angina": "CCS class 4 angina (at rest)",
+      "lvFunction": "Left ventricular ejection fraction",
+      "lvFunction_good": "> 50%",
+      "lvFunction_moderate": "31–50%",
+      "lvFunction_poor": "21–30%",
+      "lvFunction_veryPoor": "≤ 20%",
+      "recentMi": "Myocardial infarction within 90 days",
+      "pulmonaryPressure": "Systolic pulmonary artery pressure",
+      "pulmonaryPressure_normal": "< 31 mmHg",
+      "pulmonaryPressure_moderate": "31–55 mmHg",
+      "pulmonaryPressure_severe": "> 55 mmHg",
+      "urgency": "Urgency",
+      "urgency_elective": "Elective",
+      "urgency_urgent": "Urgent: needs surgery during this admission",
+      "urgency_emergency": "Emergency: before the next working day",
+      "urgency_salvage": "Salvage: cardiac massage before anaesthesia",
+      "procedureWeight": "Weight of the procedure",
+      "procedureWeight_isolatedCabg": "Isolated coronary bypass",
+      "procedureWeight_singleNonCabg": "One procedure other than bypass",
+      "procedureWeight_two": "Two procedures",
+      "procedureWeight_three": "Three or more procedures",
+      "thoracicAorta": "Surgery on the thoracic aorta"
+    },
+    "patient": {
+      "intro": "This tool estimates the risk of heart surgery from your health and the type of operation.",
+      "result_low": "The estimated risk of dying from the operation is in the range usually called low. Your surgeon can explain what it means for you.",
+      "result_moderate": "The estimated risk of the operation is in the range usually called intermediate. The heart team will weigh the options with you.",
+      "result_high": "The estimated risk of the operation is in the range usually called high. Ask whether there are alternatives to surgery.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "What are the risks and benefits of surgery for me?",
+        "Are there less invasive options?",
+        "Can anything lower my risk before the operation?"
+      ]
+    }
+  },
+  "ipssM": {
+    "title": "IPSS-M (molecular score for myelodysplastic syndromes)",
+    "subtitle": "Risk in myelodysplastic syndromes from blood counts, cytogenetics and mutations.",
+    "fields": {
+      "hemoglobin": "Haemoglobin (g/dL)",
+      "platelets": "Platelets (×10⁹/L)",
+      "marrowBlasts": "Bone marrow blasts (%)",
+      "cytogenetics": "Cytogenetic category (IPSS-R)",
+      "cytogenetics_veryGood": "Very good: −Y or del(11q)",
+      "cytogenetics_good": "Good: normal, del(5q), del(12p), del(20q) or double including del(5q)",
+      "cytogenetics_intermediate": "Intermediate: del(7q), +8, +19, i(17q) or any other",
+      "cytogenetics_poor": "Poor: −7, inv(3)/t(3q)/del(3q), double including −7/del(7q) or complex with 3 abnormalities",
+      "cytogenetics_veryPoor": "Very poor: complex with more than 3 abnormalities",
+      "tp53": "TP53",
+      "tp53_none": "Not mutated",
+      "tp53_single": "One mutation, without loss of the other allele",
+      "tp53_multi": "Multihit: 2 or more mutations, or 1 with del(17p), loss of heterozygosity or VAF > 55%",
+      "flt3": "FLT3 (ITD or TKD)",
+      "mllPtd": "MLL (KMT2A) PTD",
+      "npm1": "NPM1",
+      "runx1": "RUNX1",
+      "nras": "NRAS",
+      "etv6": "ETV6",
+      "idh2": "IDH2",
+      "cbl": "CBL",
+      "ezh2": "EZH2",
+      "u2af1": "U2AF1",
+      "srsf2": "SRSF2",
+      "dnmt3a": "DNMT3A",
+      "asxl1": "ASXL1",
+      "kras": "KRAS",
+      "sf3b1": "SF3B1",
+      "del5qWithoutComplex": "del(5q) without −7/del(7q) or complex karyotype",
+      "stag2": "STAG2",
+      "bcor": "BCOR",
+      "bcorl1": "BCORL1",
+      "otherGenes": "How many of these are mutated? CEBPA, ETNK1, GATA2, GNB1, IDH1, NF1, PHF6, PPM1D, PRPF8, PTPN11, SETBP1, WT1",
+      "otherGenes_0": "None",
+      "otherGenes_1": "One",
+      "otherGenes_2": "Two or more"
+    },
+    "patient": {
+      "intro": "This score estimates how a myelodysplastic syndrome may evolve, using blood tests, chromosomes and gene mutations.",
+      "result_low": "Your disease is in a lower-risk group. The result depends on which genetic tests have been done.",
+      "result_moderate": "Your disease is in a moderate-risk group. The next steps also depend on your age, health and other tests.",
+      "result_high": "Your disease is in a higher-risk group. Talk with your haematologist soon about treatment options.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Which type of myelodysplastic syndrome do I have?",
+        "Do I need treatment, or regular blood tests?",
+        "Could a transplant be an option for me?"
+      ]
+    }
+  },
+  "goldAbe": {
+    "title": "GOLD ABE groups (COPD)",
+    "subtitle": "Symptoms and exacerbations to choose the initial treatment, by GOLD 2026.",
+    "fields": {
+      "symptoms": "Symptoms",
+      "symptoms_few": "mMRC 0–1 and CAT < 10",
+      "symptoms_many": "mMRC ≥ 2 or CAT ≥ 10",
+      "exacerbations": "Exacerbations in the past year",
+      "exacerbations_none": "No moderate or severe exacerbation",
+      "exacerbations_oneModerate": "One moderate, without hospital admission",
+      "exacerbations_twoOrAdmission": "Two or more moderate, or at least one hospital admission"
+    },
+    "patient": {
+      "intro": "This classification uses your breathlessness and recent flare-ups to choose the first treatment for COPD.",
+      "result_low": "You are in group A: few symptoms and no flare-ups. Treatment usually starts with one inhaled medicine.",
+      "result_moderate": "You are in group B: more symptoms and no flare-ups. Treatment usually starts with two inhaled medicines.",
+      "result_high": "You are in group E because you have had flare-ups. Treatment aims to prevent new ones.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Which inhaler is right for me, and am I using it well?",
+        "How can I prevent flare-ups?",
+        "Would respiratory rehabilitation help me?"
+      ]
+    }
+  },
+  "psi": {
+    "title": "Pneumonia Severity Index (PSI)",
+    "subtitle": "30-day mortality risk in community-acquired pneumonia.",
+    "fields": {
+      "age": "Age (years)",
+      "sex": "Sex",
+      "sex_male": "Male",
+      "sex_female": "Female",
+      "nursingHome": "Nursing home resident",
+      "neoplasticDisease": "Neoplastic disease",
+      "liverDisease": "Liver disease",
+      "heartFailure": "Congestive heart failure",
+      "cerebrovascularDisease": "Cerebrovascular disease",
+      "renalDisease": "Renal disease",
+      "alteredMentalStatus": "Altered mental status",
+      "respiratoryRate30": "Respiratory rate ≥ 30/min",
+      "systolicBelow90": "Systolic blood pressure < 90 mmHg",
+      "temperatureAbnormal": "Temperature < 35 °C or ≥ 40 °C",
+      "pulse125": "Pulse ≥ 125/min",
+      "phBelow735": "Arterial pH < 7.35",
+      "bun30": "Blood urea nitrogen ≥ 30 mg/dL (11 mmol/L)",
+      "sodiumBelow130": "Sodium < 130 mmol/L",
+      "glucose250": "Glucose ≥ 250 mg/dL",
+      "hematocritBelow30": "Haematocrit < 30%",
+      "hypoxaemia": "PaO₂ < 60 mmHg or SpO₂ < 90%",
+      "pleuralEffusion": "Pleural effusion"
+    },
+    "patient": {
+      "intro": "This index estimates how serious a pneumonia is and helps decide whether it can be treated at home.",
+      "result_low": "Your pneumonia is in the low-risk group. Treatment at home may be possible if your doctor agrees.",
+      "result_moderate": "Your pneumonia is in an intermediate group. Your doctor may suggest home treatment or a short stay in hospital.",
+      "result_high": "Your pneumonia is in a high-risk group. Hospital treatment is recommended.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Can I be treated at home?",
+        "Which warning signs should make me come back?",
+        "When will I be reassessed?"
+      ]
+    }
+  },
+  "pesi": {
+    "title": "Pulmonary Embolism Severity Index (PESI)",
+    "subtitle": "30-day mortality in confirmed acute pulmonary embolism.",
+    "fields": {
+      "age": "Age (years)",
+      "male": "Male sex",
+      "cancer": "Cancer",
+      "heartFailure": "Heart failure",
+      "chronicLungDisease": "Chronic lung disease",
+      "pulse110": "Pulse ≥ 110/min",
+      "systolicBelow100": "Systolic blood pressure < 100 mmHg",
+      "respiratoryRate30": "Respiratory rate ≥ 30/min",
+      "temperatureBelow36": "Temperature < 36 °C",
+      "alteredMentalStatus": "Altered mental status",
+      "saturationBelow90": "Oxygen saturation < 90%"
+    },
+    "patient": {
+      "intro": "This index estimates the risk after a blood clot in the lungs and helps decide where to treat you.",
+      "result_low": "Your pulmonary embolism is in a low-risk group. Your doctor may consider an early discharge or treatment at home.",
+      "result_moderate": "Your pulmonary embolism is in an intermediate group. Hospital care and some heart tests are usually needed.",
+      "result_high": "Your pulmonary embolism is in a high-risk group. You need hospital care with close monitoring.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Can I be treated at home?",
+        "How long will I need anticoagulation?",
+        "Which symptoms are an emergency?"
+      ]
+    }
+  },
+  "spesi": {
+    "title": "Simplified PESI (sPESI)",
+    "subtitle": "Quick 30-day mortality risk in acute pulmonary embolism.",
+    "fields": {
+      "ageOver80": "Age > 80 years",
+      "cancer": "Cancer",
+      "cardiopulmonaryDisease": "Heart failure or chronic lung disease",
+      "pulse110": "Pulse ≥ 110/min",
+      "systolicBelow100": "Systolic blood pressure < 100 mmHg",
+      "saturationBelow90": "Oxygen saturation < 90%"
+    },
+    "patient": {
+      "intro": "Six yes/no questions separate low-risk from higher-risk lung clots.",
+      "result_low": "Your pulmonary embolism is in the low-risk group. Your doctor may consider an early discharge or treatment at home.",
+      "result_high": "Your pulmonary embolism is not in the low-risk group. Hospital care and some heart tests are usually needed.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Can I be treated at home?",
+        "Do I need more heart tests?",
+        "Which symptoms are an emergency?"
+      ]
+    }
+  },
+  "mmrcDyspnea": {
+    "title": "mMRC dyspnoea scale",
+    "subtitle": "How much breathlessness limits daily activity, from 0 to 4.",
+    "fields": {
+      "grade": "Breathlessness",
+      "grade_0": "0: only with strenuous exercise",
+      "grade_1": "1: when hurrying on the level or walking up a slight hill",
+      "grade_2": "2: walks slower than people of the same age on the level, or has to stop at own pace",
+      "grade_3": "3: stops after about 100 metres or a few minutes on the level",
+      "grade_4": "4: too breathless to leave the house, or breathless when dressing"
+    },
+    "patient": {
+      "intro": "This scale describes how breathless you get in daily life.",
+      "result_low": "Breathlessness limits you little in daily life. Tell your doctor if this changes.",
+      "result_moderate": "Breathlessness limits your daily life. Your doctor can look for the cause and review your treatment.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Why do I get breathless?",
+        "Can my treatment be improved?",
+        "Would respiratory rehabilitation help me?"
+      ]
+    }
+  },
+  "ipssRMds": {
+    "title": "IPSS-R (myelodysplastic syndromes)",
+    "subtitle": "Prognosis of myelodysplastic syndromes from cytogenetics, blasts and blood counts.",
+    "fields": {
+      "cytogenetics": "Cytogenetic category (IPSS-R)",
+      "cytogenetics_veryGood": "Very good: −Y or del(11q)",
+      "cytogenetics_good": "Good: normal, del(5q), del(12p), del(20q) or double including del(5q)",
+      "cytogenetics_intermediate": "Intermediate: del(7q), +8, +19, i(17q) or any other",
+      "cytogenetics_poor": "Poor: −7, inv(3)/t(3q)/del(3q), double including −7/del(7q) or complex with 3 abnormalities",
+      "cytogenetics_veryPoor": "Very poor: complex with more than 3 abnormalities",
+      "marrowBlasts": "Bone marrow blasts",
+      "marrowBlasts_upTo2": "≤ 2%",
+      "marrowBlasts_from2To5": "> 2% to < 5%",
+      "marrowBlasts_from5To10": "5–10%",
+      "marrowBlasts_over10": "> 10%",
+      "hemoglobin": "Haemoglobin",
+      "hemoglobin_atLeast10": "≥ 10 g/dL",
+      "hemoglobin_from8To10": "8 to < 10 g/dL",
+      "hemoglobin_below8": "< 8 g/dL",
+      "platelets": "Platelets",
+      "platelets_atLeast100": "≥ 100 ×10⁹/L",
+      "platelets_from50To100": "50 to < 100 ×10⁹/L",
+      "platelets_below50": "< 50 ×10⁹/L",
+      "neutrophils": "Absolute neutrophil count",
+      "neutrophils_atLeast08": "≥ 0.8 ×10⁹/L",
+      "neutrophils_below08": "< 0.8 ×10⁹/L"
+    },
+    "patient": {
+      "intro": "This score estimates how a myelodysplastic syndrome may evolve, using bone marrow and blood tests.",
+      "result_low": "Your disease is in a lower-risk group. Your haematologist will explain what follow-up or treatment you need.",
+      "result_moderate": "Your disease is in the intermediate-risk group. The next steps also depend on your age, health and other tests.",
+      "result_high": "Your disease is in a higher-risk group. Talk with your haematologist soon about treatment options.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Which type of myelodysplastic syndrome do I have?",
+        "Do I need treatment, or regular blood tests?",
+        "Could a transplant be an option for me?"
+      ]
+    }
+  },
+  "killip": {
+    "title": "Killip classification",
+    "subtitle": "Heart failure severity at the bedside in acute myocardial infarction.",
+    "fields": {
+      "killipClass": "Clinical findings",
+      "killipClass_1": "I: no rales and no S3 gallop",
+      "killipClass_2": "II: rales over ≤ 50% of the lung fields, or S3",
+      "killipClass_3": "III: acute pulmonary oedema, rales over > 50% of the lung fields",
+      "killipClass_4": "IV: cardiogenic shock"
+    },
+    "patient": {
+      "intro": "This classification describes how well your heart is pumping after a heart attack.",
+      "result_low": "There are no signs that the heart is failing to pump well after the heart attack.",
+      "result_moderate": "There are mild or moderate signs of heart failure after the heart attack. You need close monitoring and treatment.",
+      "result_high": "There are signs of severe heart failure after the heart attack. Urgent hospital treatment is needed.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Has the heart attack affected how my heart pumps?",
+        "Do I need intensive care?",
+        "Which symptoms should I report at once?"
+      ]
+    }
+  },
+  "auditC": {
+    "title": "AUDIT-C alcohol screening",
+    "subtitle": "Three questions to detect hazardous drinking.",
+    "fields": {
+      "sex": "Sex",
+      "sex_male": "Male",
+      "sex_female": "Female",
+      "frequency": "How often do you have a drink containing alcohol?",
+      "frequency_0": "Never",
+      "frequency_1": "Monthly or less",
+      "frequency_2": "2–4 times a month",
+      "frequency_3": "2–3 times a week",
+      "frequency_4": "4 or more times a week",
+      "typicalDrinks": "How many drinks do you have on a typical drinking day?",
+      "typicalDrinks_0": "1–2",
+      "typicalDrinks_1": "3–4",
+      "typicalDrinks_2": "5–6",
+      "typicalDrinks_3": "7–9",
+      "typicalDrinks_4": "10 or more",
+      "sixOrMore": "How often do you have six or more drinks on one occasion?",
+      "sixOrMore_0": "Never",
+      "sixOrMore_1": "Less than monthly",
+      "sixOrMore_2": "Monthly",
+      "sixOrMore_3": "Weekly",
+      "sixOrMore_4": "Daily or almost daily"
+    },
+    "patient": {
+      "intro": "These three questions help detect whether your drinking may be putting your health at risk. They are not a diagnosis.",
+      "result_low": "Your answers are below the level that suggests risky drinking. Repeat the questions if your drinking changes.",
+      "result_high": "Your answers suggest that your drinking may be risky. This is not a diagnosis: talk about it with your doctor.",
+      "ask_doctor": "Questions for your doctor:",
+      "questions": [
+        "Is my drinking affecting my health?",
+        "Is it safe for me to stop drinking suddenly?",
+        "What help is available to drink less?"
+      ]
+    }
   }
 }
