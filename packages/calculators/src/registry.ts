@@ -84,6 +84,20 @@ import { calculator as mmrcDyspnea } from "./mmrc-dyspnea";
 import { calculator as ipssRMds } from "./ipss-r-mds";
 import { calculator as killip } from "./killip";
 import { calculator as auditC } from "./audit-c";
+import { calculator as hcmRiskScd } from "./hcm-risk-scd";
+import { calculator as dukeTreadmill } from "./duke-treadmill";
+import { calculator as sgarbossaSmith } from "./sgarbossa-smith";
+import { calculator as ankleBrachialIndex } from "./ankle-brachial-index";
+import { calculator as lightCriteria } from "./light-criteria";
+import { calculator as severeCap } from "./severe-cap";
+import { calculator as bode } from "./bode";
+import { calculator as faced } from "./faced";
+import { calculator as flipi } from "./flipi";
+import { calculator as cllIpi } from "./cll-ipi";
+import { calculator as ipsetThrombosis } from "./ipset-thrombosis";
+import { calculator as slimCrab } from "./slim-crab";
+import { calculator as audit } from "./audit";
+import { calculator as caineWernicke } from "./caine-wernicke";
 
 // `any` here is intentional: CalcDefinition is contravariant in its Schema
 // generic (the formula/interpret functions accept inputs typed by Schema),
@@ -177,6 +191,20 @@ const registry: Record<string, AnyCalc> = {
   "ipss-r-mds": ipssRMds,
   killip,
   "audit-c": auditC,
+  "hcm-risk-scd": hcmRiskScd,
+  "duke-treadmill": dukeTreadmill,
+  "sgarbossa-smith": sgarbossaSmith,
+  "ankle-brachial-index": ankleBrachialIndex,
+  "light-criteria": lightCriteria,
+  "severe-cap": severeCap,
+  bode,
+  faced,
+  flipi,
+  "cll-ipi": cllIpi,
+  "ipset-thrombosis": ipsetThrombosis,
+  "slim-crab": slimCrab,
+  audit,
+  "caine-wernicke": caineWernicke,
 };
 
 export function getCalc(id: string): AnyCalc | undefined {
