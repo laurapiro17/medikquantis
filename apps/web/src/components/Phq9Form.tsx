@@ -98,7 +98,6 @@ export function Phq9Form() {
         evidenceGrade={result.evidenceGrade}
         i18nNamespace="phq9"
         shareableInputs={inputs}
-        scoreRange={phq9.calculator.scoreRange}
       />
     </div>
   );

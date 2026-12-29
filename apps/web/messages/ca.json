@@ -2821,6 +2821,9 @@
     },
     "patient": {
       "intro": "Aquesta calculadora determina el teu Índex de Massa Corporal (IMC), Àrea de Superfície Corporal (ASC) i Pes Ideal en funció de la teva alçada i pes.",
+      "result_low": "El teu IMC és en el rang normal. Mantén una alimentació equilibrada i activitat física regular.",
+      "result_moderate": "El teu IMC és fora del rang normal: per sota de 18,5 indica pes baix i a partir de 25, sobrepès. El teu metge pot valorar-ne la causa i aconsellar-te sobre alimentació i activitat física.",
+      "result_high": "El teu IMC és en el rang d'obesitat, que pot afectar la teva salut. El teu metge pot comprovar si hi ha malalties relacionades i comentar amb tu les opcions de tractament.",
       "ask_doctor": "Preguntes per al teu equip mèdic:",
       "questions": [
         "Quin és el meu rang objectiu d'IMC?",
@@ -2866,6 +2869,9 @@
     },
     "patient": {
       "intro": "Aquesta calculadora estima el volum de líquid necessari per tractar la hipernatrèmia (nivell elevat de sodi a la sang).",
+      "result_low": "No s'ha calculat cap dèficit d'aigua: el teu sodi a la sang és a l'objectiu o per sota.",
+      "result_moderate": "Al teu cos li falta aigua i el teu sodi a la sang és per sobre de l'objectiu. El teu equip mèdic reposarà el líquid a poc a poc, perquè corregir-ho massa ràpid pot ser perjudicial.",
+      "result_high": "Al teu cos li falta una quantitat important d'aigua i el teu sodi a la sang és per sobre de l'objectiu. El teu equip mèdic reposarà el líquid a poc a poc i repetirà les anàlisis, perquè corregir-ho massa ràpid pot ser perjudicial.",
       "ask_doctor": "Preguntes per al teu equip mèdic:",
       "questions": [
         "Què ha causat l'augment de sodi a la meva sang?",
@@ -2906,6 +2912,9 @@
     },
     "patient": {
       "intro": "Aquesta calculadora mesura el grau de resistència a la insulina a partir d'anàlisis de sang en dejú.",
+      "result_low": "El teu cos respon bé a la insulina. El teu risc de resistència a la insulina és baix.",
+      "result_moderate": "El teu resultat suggereix una resistència a la insulina inicial o lleu. L'activitat física i una alimentació saludable poden ajudar, i el teu metge et pot proposar controls periòdics.",
+      "result_high": "El teu resultat suggereix una resistència a la insulina significativa, que augmenta el risc de diabetis tipus 2 i de malaltia cardiovascular. No vol dir que tinguis diabetis; comenta amb el teu metge els passos següents.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Què significa el meu resultat d'HOMA-IR per al meu risc de diabetis?",
@@ -3542,6 +3551,9 @@
     },
     "patient": {
       "intro": "Aquest índex estima el pronòstic d'un limfoma agressiu, com el limfoma B difús de cèl·lula gran, a partir de cinc dades que es valoren abans del tractament: l'edat, una anàlisi de sang anomenada LDH, quant limita la malaltia la teva activitat diària, com d'estesa està i si afecta òrgans fora dels ganglis.",
+      "result_low": "El teu limfoma és en el grup de risc baix, el de pronòstic més favorable. El teu hematòleg et pot explicar què significa per al teu tractament.",
+      "result_moderate": "El teu limfoma és en un dels dos grups de risc intermedi. El teu hematòleg combinarà aquest resultat amb altres proves per planificar el tractament.",
+      "result_high": "El teu limfoma és en el grup de risc alt. Això descriu grups de pacients i no prediu què passarà en el teu cas; comenta amb el teu hematòleg les opcions de tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quin és el meu IPI i com canvia el meu pla de tractament?",
@@ -3584,6 +3596,9 @@
     },
     "patient": {
       "intro": "Aquest estadiatge classifica la leucèmia limfàtica crònica (LLC) de l'estadi 0 al IV segons si hi ha ganglis augmentats de mida, la melsa o el fetge engrandits, anèmia o un descens de les plaquetes. Els estadis s'agrupen en risc baix, intermedi i alt.",
+      "result_low": "La teva leucèmia és en el grup de risc baix (estadi 0). El més habitual és fer controls periòdics sense començar tractament.",
+      "result_moderate": "La teva leucèmia és en el grup de risc intermedi (estadi I o II). Només es comença tractament si hi ha signes que la malaltia és activa; si no, es fa seguiment.",
+      "result_high": "La teva leucèmia és en el grup de risc alt (estadi III o IV), perquè hi ha anèmia o plaquetes baixes. Se sol recomanar tractament quan es confirma que la causa és la leucèmia.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "En quin estadi de Rai estic i a quin grup de risc correspon?",
@@ -3629,6 +3644,9 @@
     },
     "patient": {
       "intro": "Aquesta escala ajuda a valorar, en poques hores, la probabilitat que un quadre amb plaquetes baixes i destrucció de glòbuls vermells sigui una púrpura trombòtica trombocitopènica (PTT), una urgència mèdica causada per la manca de l'enzim ADAMTS13. Fa servir set resultats que normalment ja estan disponibles.",
+      "result_low": "És poc probable que sigui una PTT. El teu equip buscarà una altra causa de les plaquetes baixes i de la destrucció de glòbuls vermells.",
+      "result_moderate": "És possible que sigui una PTT. El teu equip mesurarà l'enzim ADAMTS13 i decidirà amb hematologia si necessites un recanvi plasmàtic.",
+      "result_high": "És força probable que sigui una PTT, que és una urgència mèdica. El recanvi plasmàtic se sol començar de manera urgent, sense esperar el resultat de l'ADAMTS13.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quina probabilitat hi ha que tingui una PTT?",
@@ -3669,6 +3687,9 @@
     },
     "patient": {
       "intro": "Aquest estadiatge estima el pronòstic del mieloma múltiple al diagnòstic a partir de dues anàlisis de sang: la beta-2 microglobulina, que reflecteix la quantitat de malaltia i la funció renal, i l'albúmina. Divideix els pacients en estadis I, II i III.",
+      "result_low": "El teu mieloma és en estadi I, el de pronòstic més favorable. El teu hematòleg et pot explicar què significa per al teu tractament.",
+      "result_moderate": "El teu mieloma és en estadi II, l'intermedi. El teu hematòleg combinarà aquest resultat amb altres proves per planificar el tractament.",
+      "result_high": "El teu mieloma és en estadi III, el més avançat d'aquesta escala. Els problemes de ronyó també poden elevar aquest resultat, i no prediu què passarà en el teu cas; comenta-ho amb el teu hematòleg.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "En quin estadi ISS estic i les proves genètiques en canvien el resultat?",
@@ -3711,6 +3732,9 @@
     },
     "patient": {
       "intro": "Aquest estadiatge afina l'ISS en el mieloma múltiple de nou diagnòstic afegint-hi dos resultats: alteracions genètiques de les cèl·lules del mieloma i una anàlisi de sang anomenada LDH. Divideix els pacients en estadis I, II i III.",
+      "result_low": "El teu mieloma és en estadi I, el de pronòstic més favorable. El teu hematòleg et pot explicar què significa per al teu tractament.",
+      "result_moderate": "El teu mieloma és en estadi II, l'intermedi. El teu hematòleg tindrà en compte aquest resultat en planificar el tractament.",
+      "result_high": "El teu mieloma és en estadi III, el de més risc d'aquesta escala. Això descriu grups de pacients i no prediu què passarà en el teu cas; comenta amb el teu hematòleg les opcions de tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quin és el meu estadi R-ISS i quines alteracions genètiques s'han trobat?",
@@ -3764,6 +3788,9 @@
     },
     "patient": {
       "intro": "Aquesta escala valora si la coagulació de la sang s'ha alterat de manera generalitzada com a complicació d'una altra malaltia greu.",
+      "result_low": "Aquestes anàlisis no mostren signes d'una alteració generalitzada de la coagulació. Es poden repetir si la malaltia de base continua o la teva situació canvia.",
+      "result_moderate": "Alguns resultats de la coagulació estan alterats, però no compleixen els criteris d'una alteració generalitzada establerta. El teu equip pot repetir les anàlisis en 1-2 dies.",
+      "result_high": "Els resultats són compatibles amb una alteració generalitzada de la coagulació, que és greu. El teu equip tractarà la malaltia que la causa i repetirà les anàlisis cada dia.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quina malaltia de base ha provocat aquesta alteració de la coagulació?",
@@ -3818,6 +3845,9 @@
     },
     "patient": {
       "intro": "Aquesta escala calcula quina probabilitat hi ha que l'heparina sigui la causa de la baixada de plaquetes.",
+      "result_low": "És poc probable que l'heparina sigui la causa de la baixada de plaquetes. El teu equip buscarà una altra causa; no deixis l'heparina pel teu compte.",
+      "result_moderate": "És possible que l'heparina sigui la causa de la baixada de plaquetes. El teu equip pot demanar anàlisis específiques i valorar si cal suspendre l'heparina.",
+      "result_high": "És força probable que l'heparina sigui la causa de la baixada de plaquetes. El més habitual és que el teu equip suspengui l'heparina, la canviï per un altre anticoagulant i ho confirmi amb anàlisis.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Cal que deixi l'heparina mentre espereu els resultats?",
@@ -3864,6 +3894,9 @@
     },
     "patient": {
       "intro": "Aquesta escala estima la probabilitat de desenvolupar una trombosi (un coàgul a la sang) durant el tractament de quimioteràpia, a partir del tipus de tumor i d'alguns valors de l'anàlisi de sang.",
+      "result_low": "El teu risc de trombosi durant la quimioteràpia és baix. No cal medicació preventiva, però és important que coneguis els símptomes d'una trombosi.",
+      "result_moderate": "El teu risc de trombosi durant la quimioteràpia és intermedi. La medicació preventiva no es recomana de manera sistemàtica; el teu equip ho reavaluarà si canvia la teva situació.",
+      "result_high": "El teu risc de trombosi durant la quimioteràpia és alt. Se sol recomanar medicació per prevenir-la, tret que tinguis risc de sagnat.",
       "ask_doctor": "Preguntes per al teu oncòleg:",
       "questions": [
         "El meu risc justifica començar heparina de baix pes molecular preventiva?",
@@ -3906,6 +3939,9 @@
     },
     "patient": {
       "intro": "Aquest estadiatge classifica la leucèmia limfàtica crònica (LLC) en tres grups —A, B i C— segons quantes zones amb ganglis limfàtics, la melsa o el fetge estan afectats, i segons si hi ha anèmia o un descens de les plaquetes.",
+      "result_low": "La teva leucèmia és en estadi A, el més inicial. El més habitual és fer controls periòdics sense començar tractament.",
+      "result_moderate": "La teva leucèmia és en estadi B, l'intermedi. Només es comença tractament si hi ha signes que la malaltia és activa; si no, es fa seguiment.",
+      "result_high": "La teva leucèmia és en estadi C, perquè hi ha anèmia o plaquetes baixes. Se sol recomanar tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "En quin estadi de Binet estic i què significa per al meu pronòstic?",
@@ -3952,6 +3988,9 @@
     },
     "patient": {
       "intro": "Aquest qüestionari estima la probabilitat que tinguis apnea del son, un trastorn en què la respiració s'atura breument moltes vegades durant la nit.",
+      "result_low": "El teu risc d'apnea del son és baix. Només per aquest resultat no sol caldre un estudi del son.",
+      "result_moderate": "El teu risc d'apnea del son és intermedi. El teu metge et pot proposar més proves segons els teus símptomes i altres malalties que tinguis.",
+      "result_high": "El teu risc d'apnea del son és alt. Es recomana un estudi del son per confirmar-ho. Si t'han d'operar, comenta-ho a l'anestesista.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Em cal un estudi del son per confirmar-ho?",
@@ -4004,6 +4043,9 @@
     },
     "patient": {
       "intro": "Aquest qüestionari avalua la teva tendència a quedar-te adormit o endormiscar-te en vuit situacions de la vida diària, no només si et sents cansat.",
+      "result_low": "El teu nivell de somnolència durant el dia és normal. Si tot i així notes son o cansament, comenta-ho amb el teu metge.",
+      "result_moderate": "Tens més somnolència del normal durant el dia. El teu metge pot estudiar si hi ha un trastorn del son, sobretot si persisteix o afecta la teva vida diària.",
+      "result_high": "Tens una somnolència intensa durant el dia. Consulta aviat amb el teu metge per estudiar si hi ha un trastorn del son i no condueixis si notes son.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "La meva somnolència diürna pot ser deguda a un trastorn del son?",
@@ -4072,6 +4114,9 @@
     },
     "patient": {
       "intro": "Aquest qüestionari avalua com t'han afectat 22 símptomes nasals, d'orelles, de son i d'estat d'ànim durant les darreres dues setmanes.",
+      "result_low": "Els teus símptomes de nas i sins paranasals són lleus i afecten poc la teva vida diària. Comenta'ls amb el teu metge si persisteixen o empitjoren.",
+      "result_moderate": "Els teus símptomes de nas i sins paranasals són moderats i afecten la teva qualitat de vida. Convé que el teu metge els valori i et proposi tractament.",
+      "result_high": "Els teus símptomes de nas i sins paranasals són greus i afecten molt la teva vida diària. Es recomana que et valori un especialista en otorinolaringologia.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Aquesta puntuació reflecteix una sinusitis crònica o una altra causa?",
