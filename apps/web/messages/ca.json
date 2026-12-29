@@ -2976,6 +2976,9 @@
     "result_label": "Puntuació APGAR",
     "patient": {
       "intro": "El test d'APGAR és una avaluació ràpida realitzada per pediatres i llevadores al minut i als 5 minuts del naixement per comprovar l'estat general del nadó.",
+      "result_low": "La puntuació del teu nadó és en el rang normal (de 7 a 10). Es continua amb les cures i els controls habituals del nadó.",
+      "result_moderate": "La puntuació del teu nadó és entre 4 i 6, cosa que indica que pot necessitar una mica d'ajuda per adaptar-se després del naixement. L'equip pot aclarir-li la via respiratòria, estimular-lo i donar-li oxigen si cal.",
+      "result_high": "La puntuació del teu nadó és entre 0 i 3, cosa que indica que necessita ajuda immediata amb la respiració i la circulació. La puntuació descriu com està en aquell moment i no prediu la seva salut futura.",
       "ask_doctor": "Preguntes per al teu pediatre o llevadora:",
       "questions": [
         "Quines van ser les puntuacions d'APGAR al minut i als 5 minuts del meu nadó?",
@@ -3009,6 +3012,8 @@
     "result_label": "Àrea de Superfície Corporal",
     "patient": {
       "intro": "L'Àrea de Superfície Corporal (ASC) mesura la superfície externa del cos en metres quadrats (m²). L'equip mèdic la utilitza per calcular dosis de medicaments amb precisió.",
+      "result_low": "La teva superfície corporal és dins del rang habitual en adults (fins a 2,2 m²) o per sota. Els valors més baixos són freqüents en infants i en adults de talla petita. No és una cosa bona ni dolenta: el teu equip mèdic la fa servir per calcular dosis.",
+      "result_moderate": "La teva superfície corporal és per sobre del rang habitual en adults (més de 2,2 m²). No és una malaltia en si mateixa; el teu equip mèdic ho tindrà en compte en calcular la dosi d'alguns medicaments.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Per què s'utilitza la superfície corporal per calcular la dosi del meu tractament?",
@@ -3052,6 +3057,9 @@
     "result_label": "Aclariment de Creatinina (CrCl)",
     "patient": {
       "intro": "Aquesta calculadora estima l'eficiència dels rius per filtrar la creatinina de la sang. Els farmacèutics i metges la utilitzen per ajustar les dosis dels medicaments.",
+      "result_low": "La teva funció renal estimada és normal o està lleugerament reduïda (60 mL/min o més). La majoria dels medicaments es poden fer servir a la dosi habitual, tot i que el teu metge pot revisar els teus ronyons de tant en tant.",
+      "result_moderate": "La teva funció renal estimada està moderadament reduïda (de 30 a 59 mL/min). Alguns medicaments poden necessitar una dosi més baixa o més temps entre dosis. No els canviïs pel teu compte: consulta-ho amb el teu metge o farmacèutic.",
+      "result_high": "La teva funció renal estimada està molt reduïda (per sota de 30 mL/min). Molts medicaments necessiten un ajust de dosi i alguns s'han d'evitar perquè poden danyar els ronyons. Consulta amb el teu metge o farmacèutic abans de prendre qualsevol medicament nou, també els que es venen sense recepta.",
       "ask_doctor": "Preguntes per al teu metge o farmacèutic:",
       "questions": [
         "Cal ajustar la dosi de cap dels meus medicaments segons la meva funció renal?",
@@ -3093,6 +3101,9 @@
     "result_label": "Índex de Massa Corporal (IMC)",
     "patient": {
       "intro": "L'Índex de Massa Corporal (IMC) avalua la relació entre el teu pes i la teva alçada per ajudar-te a conèixer la teva categoria de pes i risc cardiometabòlic.",
+      "result_low": "El teu IMC és en el rang normal. Mantén una alimentació equilibrada i activitat física regular.",
+      "result_moderate": "El teu IMC és fora del rang normal: per sota de 18,5 indica pes baix i a partir de 25, sobrepès. El teu metge pot valorar-ne la causa i aconsellar-te sobre alimentació i activitat física.",
+      "result_high": "El teu IMC és en el rang d'obesitat, que pot afectar la teva salut. El teu metge pot comprovar si hi ha malalties relacionades i comentar amb tu les opcions de tractament.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quin és el meu rang de pes saludable recomanat?",
@@ -3240,6 +3251,9 @@
     "result_label": "Puntuació Total GAD-7",
     "patient": {
       "intro": "El GAD-7 és un qüestionari d'autoavaluació utilitzat per avaluar sentiments d'anxietat i preocupació durant les darreres 2 setmanes.",
+      "result_low": "Les teves respostes se situen en el rang de símptomes d'ansietat mínims o lleus. No sol caldre un tractament específic. Consulta si els símptomes persisteixen o et dificulten la vida diària.",
+      "result_moderate": "Les teves respostes indiquen símptomes d'ansietat moderats. Una valoració clínica ajudarà a saber què passa i si et convé teràpia psicològica o un altre tractament.",
+      "result_high": "Les teves respostes indiquen símptomes d'ansietat greus. Demana una valoració clínica aviat: hi ha tractaments eficaços, com la teràpia psicològica, la medicació o totes dues.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "Quines passes puc fer per reduir els meus símptomes d'anxietat?",
@@ -3374,6 +3388,9 @@
     "result_label": "Puntuació Total CIWA-Ar",
     "patient": {
       "intro": "El protocol CIWA-Ar mesura els símptomes físics i sensorials associats a l'abstinència d'alcohol per guiar el tractament mèdic.",
+      "result_low": "No tens símptomes d'abstinència d'alcohol o són lleus. No sol caldre medicació, però avisa el teu equip si alguna vegada has tingut convulsions o confusió greu (delirium tremens) en deixar l'alcohol. Els símptomes poden canviar en els primers dies: demana ajuda si empitjoren.",
+      "result_moderate": "Els teus símptomes d'abstinència d'alcohol són moderats. L'habitual és que el teu equip et doni medicació per alleujar-los i et revisi sovint. No passis per això sense atenció mèdica; demana ajuda urgent si tens una convulsió, confusió o al·lucinacions.",
+      "result_high": "Els teus símptomes d'abstinència d'alcohol són greus, amb un risc alt de convulsions i confusió greu (delirium tremens). És una urgència mèdica que es pot tractar: necessites medicació i vigilància estreta en un hospital. Si no ets en un centre sanitari, truca ara al 112.",
       "ask_doctor": "Preguntes per a l'equip mèdic:",
       "questions": [
         "Quina monitorització mèdica necessitaré durant el meu període d'abstinència?",
@@ -3479,6 +3496,9 @@
     "result_label": "Puntuació Total COWS",
     "patient": {
       "intro": "L'escala COWS quantifica la intensitat de l'abstinència a opiacis per iniciar de forma segura tractaments com la buprenorfina.",
+      "result_low": "No tens símptomes d'abstinència d'opioides o són lleus. Sol ser massa aviat per començar la buprenorfina, perquè fer-ho abans d'hora pot empitjorar l'abstinència de cop. El teu equip tornarà a valorar els teus símptomes.",
+      "result_moderate": "Els teus símptomes d'abstinència d'opioides són moderats. Sol ser un moment adequat per començar la buprenorfina, que els alleuja. El teu equip ho decidirà amb tu; no la comencis pel teu compte.",
+      "result_high": "Els teus símptomes d'abstinència d'opioides són greus o gairebé greus. Necessites atenció mèdica ara per alleujar-los, i el teu equip pot valorar començar la buprenorfina. Si no ets amb un equip mèdic, ves a urgències. Hi ha tractament eficaç.",
       "ask_doctor": "Preguntes per al teu metge:",
       "questions": [
         "És la meva puntuació COWS suficient per iniciar buprenorfina de forma segura sense desencadenar abstinència precipitada?",
@@ -3521,6 +3541,9 @@
     "risk_alert": "Alerta Urgent de Seguretat: Puntuació d'alt risc de suïcidi. Es requereix avaluació psiquiàtrica immediata i mesures de supervisió 1 a 1.",
     "patient": {
       "intro": "L'escala SAD PERSONS ajuda els professionals sanitaris a valorar els factors de risc de suïcidi en triatge d'urgències.",
+      "result_low": "Aquesta escala troba pocs factors de risc, però un resultat baix no descarta que hi hagi risc. Tot i així es recomana seguiment amb un professional de salut mental. Si tens pensaments de suïcidi, demana ajuda ara, digui el que digui aquest resultat.",
+      "result_moderate": "Aquesta escala troba diversos factors de risc. Convé que et vegi aviat un professional de salut mental i que tinguis un seguiment estret, sobretot si tens poc suport al teu voltant. Si tens pensaments de suïcidi, no esperis a la cita: demana ajuda ara.",
+      "result_high": "Aquesta escala troba molts factors de risc i necessites que et valori de manera urgent, avui mateix, un professional de salut mental. Ves a urgències o truca al 112, i intenta no quedar-te a soles mentrestant. És possible que et proposin un ingrés per protegir-te. Hi ha ajuda i no has de passar per això en soledat.",
       "ask_doctor": "Recursos d'ajuda immediata:",
       "questions": [
         "Si tu o algú que coneixes està en crisi, truca al 024 o al 112 (Espanya/UE) immediatament.",
