@@ -4231,6 +4231,29 @@
         "¿Hay opciones menos invasivas?",
         "¿Se puede reducir mi riesgo antes de la operación?"
       ]
+    },
+    "content": {
+      "overview": "El EuroSCORE II estima la probabilidad de morir en el hospital tras una cirugía cardíaca mayor. Es la actualización de 2012 del modelo original, construida con 22.381 pacientes consecutivos operados en 154 hospitales de 43 países entre mayo y julio de 2010. Combina datos del paciente (edad, sexo, función renal, movilidad, diabetes con insulina, enfermedad pulmonar), del corazón (clase NYHA, angina, fracción de eyección, infarto reciente, presión pulmonar) y de la intervención (urgencia, número de procedimientos, cirugía de la aorta torácica). Se usa antes de operar, para informar al paciente y para comparar opciones en el equipo cardíaco.",
+      "interpretation": "El resultado es un porcentaje de mortalidad prevista, no una suma de puntos. Como referencia, la mortalidad global del estudio fue del 3,9%. La calculadora lo presenta en tres bandas: por debajo del 4%, riesgo bajo; del 4 al 8%, intermedio, y por encima del 8%, alto. Estas bandas son habituales en la literatura, pero no forman parte del modelo original. En la muestra de validación (5553 pacientes) la mortalidad prevista fue del 3,95% y la observada del 4,18%, con un área bajo la curva de 0,81.",
+      "cautions": "El porcentaje describe a un grupo de pacientes parecidos, no el destino de una persona concreta. El modelo se construyó con cirugía de 2010 y su ajuste puede variar según el centro y la época. No recoge la fragilidad de forma específica, más allá de la movilidad muy reducida, ni otros factores poco frecuentes que pueden cambiar la decisión. Tampoco se diseñó para procedimientos percutáneos. Para la cirugía tricuspídea aislada hay una escala propia, el TRI-SCORE, que discriminó mejor que el EuroSCORE II en su cohorte.",
+      "faq": [
+        {
+          "q": "¿Qué EuroSCORE II se considera de alto riesgo?",
+          "a": "Suele llamarse alto a una mortalidad prevista superior al 8% e intermedio a la del 4 al 8%. Es una convención posterior: el artículo original no define grupos de riesgo, solo da el porcentaje."
+        },
+        {
+          "q": "¿En qué se diferencia del EuroSCORE original?",
+          "a": "En los datos de 2010, los modelos antiguos sobrestimaban la mortalidad: el aditivo predecía un 5,8% y el logístico un 7,57%, frente al 3,9% real. El EuroSCORE II se recalculó para corregirlo y añade factores nuevos."
+        },
+        {
+          "q": "¿Cómo se mide la función renal en el EuroSCORE II?",
+          "a": "Con el aclaramiento de creatinina de Cockcroft-Gault, en tres tramos: más de 85, de 50 a 85 y menos de 50 mL/min. La diálisis es una categoría aparte, sea cual sea la creatinina."
+        },
+        {
+          "q": "¿La edad suma siempre?",
+          "a": "No. Hasta los 60 años el efecto de la edad es el mismo; a partir de ahí aumenta con cada año cumplido."
+        }
+      ]
     }
   },
   "ipssM": {
@@ -4285,6 +4308,29 @@
         "¿Necesito tratamiento o solo controles periódicos?",
         "¿Podría ser una opción el trasplante?"
       ]
+    },
+    "content": {
+      "overview": "El IPSS-M estima el pronóstico de los síndromes mielodisplásicos (SMD) y añade las mutaciones genéticas a los datos clásicos. Se publicó en 2022 a partir de 2957 pacientes, en los que se estudiaron 152 genes, y se validó en otros 754 de Japón. Combina la hemoglobina, las plaquetas, los blastos en médula ósea, el riesgo citogenético y las mutaciones de 31 genes. Las que más empeoran el pronóstico son TP53 con afectación múltiple, FLT3 y la duplicación parcial en tándem de MLL (KMT2A). SF3B1 se asocia a una evolución más favorable, según qué otras mutaciones la acompañen.",
+      "interpretation": "El resultado es un número continuo: el 0 corresponde aproximadamente a un paciente medio de la cohorte, y cada punto de más duplica el riesgo. Se agrupa en seis categorías: muy bajo (−1,5 o menos), bajo (hasta −0,5), moderado bajo (hasta 0), moderado alto (hasta 0,5), alto (hasta 1,5) y muy alto (más de 1,5). En el estudio, el 46% de los pacientes cambió de categoría respecto al IPSS-R. El grupo ayuda a decidir entre un tratamiento dirigido a las citopenias y otro que modifique la enfermedad, incluido el trasplante.",
+      "cautions": "Esta calculadora trata como no mutado cualquier gen sin marcar. Si un gen no se ha estudiado, el riesgo puede quedar infravalorado; la herramienta de los autores sí permite indicar los valores ausentes. Hay que usar datos del diagnóstico, antes del tratamiento. La categoría no sustituye la valoración de la edad, las enfermedades asociadas, la carga transfusional y las preferencias del paciente. Los resultados moleculares deben interpretarse en un centro con experiencia.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre el IPSS-M y el IPSS-R?",
+          "a": "El IPSS-R usa las citopenias, los blastos y la citogenética. El IPSS-M añade las mutaciones y discriminó mejor el pronóstico en todos los resultados clínicos estudiados."
+        },
+        {
+          "q": "¿Puedo calcularlo si no se han estudiado todos los genes?",
+          "a": "Sí, pero con cautela: aquí el gen no marcado cuenta como no mutado. Si faltan genes importantes, es preferible la herramienta de los autores."
+        },
+        {
+          "q": "¿Qué significa TP53 multihit?",
+          "a": "Que hay más de una alteración del gen, por ejemplo dos mutaciones o una mutación con pérdida del otro alelo. Es uno de los factores de peor pronóstico."
+        },
+        {
+          "q": "¿Sirve en los SMD secundarios a un tratamiento?",
+          "a": "Sí. El estudio comprobó que era aplicable tanto en los SMD primarios como en los secundarios o relacionados con tratamientos previos."
+        }
+      ]
     }
   },
   "goldAbe": {
@@ -4309,6 +4355,29 @@
         "¿Qué inhalador me conviene y lo uso bien?",
         "¿Cómo puedo prevenir las crisis?",
         "¿Me ayudaría la rehabilitación respiratoria?"
+      ]
+    },
+    "content": {
+      "overview": "Los grupos ABE de la GOLD clasifican a las personas con EPOC para elegir el tratamiento inhalado inicial. Usan dos datos: los síntomas actuales y las exacerbaciones del último año. Los síntomas se consideran pocos con mMRC 0-1 y CAT < 10, y muchos con mMRC ≥ 2 o CAT ≥ 10. El grupo A tiene pocos síntomas y ninguna exacerbación; el B, más síntomas y ninguna exacerbación, y el E, exacerbaciones, sean cuales sean los síntomas. La EPOC debe estar confirmada antes con una espirometría.",
+      "interpretation": "Tratamiento inicial según el grupo: en el A, un broncodilatador; en el B, la combinación de un beta-2 agonista y un antimuscarínico de acción prolongada (LABA + LAMA); en el E, LABA + LAMA, y se valora añadir un corticoide inhalado si los eosinófilos en sangre son 300/µL o más. Esta calculadora aplica la versión de 2026, en la que basta una exacerbación moderada para estar en el grupo E. En el informe de 2023 hacían falta dos moderadas o un ingreso, así que algunos pacientes cambian de grupo, y el resultado lo avisa.",
+      "cautions": "La clasificación sirve para empezar el tratamiento, no para seguirlo: en las revisiones se decide según el problema que persista, la disnea o las exacerbaciones. No incluye el FEV₁, que se registra aparte como grado GOLD 1 a 4. Antes de escalar conviene comprobar la técnica inhalatoria, la adherencia y otras causas de disnea, como la insuficiencia cardíaca. Dejar de fumar, la vacunación y la actividad física forman parte del tratamiento en todos los grupos.",
+      "faq": [
+        {
+          "q": "¿Qué fue de los grupos C y D?",
+          "a": "El informe de 2023 los unió en el grupo E, porque las exacerbaciones orientan el tratamiento con independencia de los síntomas."
+        },
+        {
+          "q": "¿Qué es una exacerbación moderada y qué es una grave?",
+          "a": "La moderada necesita corticoides orales, antibióticos o ambos, sin ingreso. La grave requiere hospitalización o atención en urgencias."
+        },
+        {
+          "q": "¿Uso la escala mMRC o el CAT?",
+          "a": "Cualquiera de las dos. Basta con que una supere su umbral (mMRC ≥ 2 o CAT ≥ 10) para considerar que hay muchos síntomas."
+        },
+        {
+          "q": "¿Qué cambia entre GOLD 2023 y 2026?",
+          "a": "En 2026 una sola exacerbación moderada ya sitúa al paciente en el grupo E. Con la norma de 2023 ese paciente estaría en el A o en el B."
+        }
       ]
     }
   },
@@ -4350,6 +4419,29 @@
         "¿Qué señales de alarma deben hacerme volver?",
         "¿Cuándo me volverán a valorar?"
       ]
+    },
+    "content": {
+      "overview": "El índice de gravedad de la neumonía (PSI, también llamado escala de Fine o PORT) estima el riesgo de morir en 30 días de un adulto con neumonía adquirida en la comunidad. Se publicó en 1997: se derivó con 14.199 pacientes ingresados y se validó en otros 38.039 y en 2287 pacientes ingresados y ambulatorios. Su objetivo es reconocer a quien puede tratarse en casa. Parte de la edad en años (10 menos en las mujeres) y suma puntos por vivir en una residencia, por enfermedades previas y por alteraciones de la exploración, la analítica y la radiografía.",
+      "interpretation": "Los puntos se traducen en clases: hasta 70, clase I-II; de 71 a 90, III; de 91 a 130, IV, y más de 130, V. En las cohortes originales la mortalidad fue del 0,1 al 0,4% en la clase I, del 0,6 al 0,7% en la II y del 0,9 al 2,8% en la III. Las clases I y II suelen poder tratarse de forma ambulatoria; en la III se valora el domicilio o una observación breve, y en la IV y la V se recomienda el ingreso. En la clase V hay que valorar además los cuidados intensivos.",
+      "cautions": "La edad pesa mucho: una persona joven con una neumonía grave puede quedar en una clase baja, y una mayor estable, en una alta. Por eso el PSI no debe usarse solo para decidir el ingreso, y no está pensado para indicar la UCI. No recoge la intolerancia oral, la falta de apoyo en casa ni las enfermedades poco frecuentes. No se aplica a la neumonía hospitalaria ni a niños. Aquí las clases I y II se muestran juntas, porque la I se asigna sin sumar puntos.",
+      "faq": [
+        {
+          "q": "¿PSI o CURB-65?",
+          "a": "El PSI usa 20 datos y se diseñó para detectar a los pacientes de bajo riesgo. El CURB-65 usa cinco y es más rápido. Ambos orientan y ninguno sustituye al juicio clínico."
+        },
+        {
+          "q": "¿El nitrógeno ureico es lo mismo que la urea?",
+          "a": "No. El criterio es un nitrógeno ureico (BUN) de 30 mg/dL o más. Si el laboratorio informa de urea, equivale a unos 64 mg/dL."
+        },
+        {
+          "q": "¿Con hipoxemia se puede tratar en casa a un paciente de clase I-II?",
+          "a": "No es prudente. Una saturación baja aconseja el ingreso aunque la puntuación sea baja."
+        },
+        {
+          "q": "¿Por qué se restan 10 puntos a las mujeres?",
+          "a": "Porque en la cohorte original, a igual edad, su riesgo de muerte era menor."
+        }
+      ]
     }
   },
   "pesi": {
@@ -4379,6 +4471,29 @@
         "¿Cuánto tiempo necesitaré anticoagulación?",
         "¿Qué síntomas son una urgencia?"
       ]
+    },
+    "content": {
+      "overview": "El índice de gravedad de la embolia pulmonar (PESI) estima la mortalidad a 30 días de un paciente con embolia pulmonar aguda ya confirmada. Se publicó en 2005 con 15.531 altas hospitalarias de 186 hospitales de Pensilvania y se comprobó en 221 pacientes de Suiza y Francia. Parte de la edad en años y suma puntos por diez datos: sexo masculino, cáncer, insuficiencia cardíaca, enfermedad pulmonar crónica, pulso, presión arterial, frecuencia respiratoria, temperatura, estado mental y saturación de oxígeno. No necesita analítica ni pruebas de imagen.",
+      "interpretation": "El total se agrupa en cinco clases. Clase I (≤ 65 puntos), mortalidad del 0 al 1,6%; II (66-85), del 1,7 al 3,5%; III (86-105), del 3,2 al 7,1%; IV (106-125), del 4,0 al 11,4%, y V (> 125), del 10,0 al 24,5%. En las clases I y II puede plantearse el alta precoz o el tratamiento en casa si el resto de las condiciones acompañan. De la III en adelante se ingresa al paciente y se valoran la función del ventrículo derecho y la troponina.",
+      "cautions": "No sirve para diagnosticar la embolia pulmonar: para eso están las escalas de Wells o Ginebra y la angio-TC. Tampoco decide la trombólisis, que depende de la estabilidad hemodinámica: un paciente en shock es de alto riesgo sea cual sea su puntuación. La edad pesa mucho, por lo que una persona mayor puede quedar en una clase alta sin gravedad inmediata. Antes de tratar en casa hay que comprobar el riesgo de sangrado, la función renal, el dolor, el apoyo familiar y el acceso a revisiones.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre PESI y sPESI?",
+          "a": "La versión simplificada tiene seis datos con un punto cada uno. En su estudio predijo la mortalidad igual de bien, y es más fácil de recordar."
+        },
+        {
+          "q": "¿Con qué PESI se puede dar el alta?",
+          "a": "Las clases I y II (hasta 85 puntos) son de bajo riesgo. El alta depende además de la hemorragia, la saturación, las enfermedades asociadas y el apoyo en casa."
+        },
+        {
+          "q": "¿El PESI indica trombólisis?",
+          "a": "No. La trombólisis se plantea por la inestabilidad hemodinámica, no por la puntuación."
+        },
+        {
+          "q": "¿Qué dato suma más puntos?",
+          "a": "La alteración del estado mental, con 60. Le siguen el cáncer y la presión sistólica por debajo de 100 mmHg, con 30 cada uno."
+        }
+      ]
     }
   },
   "spesi": {
@@ -4402,6 +4517,29 @@
         "¿Necesito más pruebas del corazón?",
         "¿Qué síntomas son una urgencia?"
       ]
+    },
+    "content": {
+      "overview": "La sPESI es la versión simplificada del índice PESI y estima la mortalidad a 30 días en la embolia pulmonar aguda confirmada. Se publicó en 2010 a partir de una cohorte española de 995 pacientes ambulatorios y se validó en 7106 del registro internacional RIETE. Reduce los 11 datos originales a seis, con un punto cada uno: edad > 80 años, cáncer, insuficiencia cardíaca o enfermedad pulmonar crónica, frecuencia cardíaca ≥ 110/min, presión sistólica < 100 mmHg y saturación < 90%. Se calcula en segundos al pie de la cama.",
+      "interpretation": "Solo hay dos resultados. Con 0 puntos el riesgo es bajo: la mortalidad a 30 días fue del 1,0% en la cohorte de derivación y del 1,1% en la de validación. Con 1 punto o más el riesgo es alto: 10,9% y 8,9%, respectivamente. Cerca de un tercio de los pacientes tenía 0 puntos. En ellos puede plantearse el alta precoz o el tratamiento en casa si no hay otro motivo de ingreso. Con 1 punto o más se ingresa y se valoran el ventrículo derecho y la troponina.",
+      "cautions": "Alto riesgo en la sPESI no equivale a embolia de alto riesgo en las guías, que exige inestabilidad hemodinámica. Un solo punto, por ejemplo por un cáncer estable, no obliga a cuidados intensivos ni indica trombólisis. La escala no diagnostica la embolia ni mide el riesgo de sangrado. Una puntuación de 0 no basta para el alta: también cuentan la función renal, el dolor, la dilatación del ventrículo derecho, el apoyo en casa y la posibilidad de revisión.",
+      "faq": [
+        {
+          "q": "¿Qué significa una sPESI de 0?",
+          "a": "Bajo riesgo de muerte a 30 días, en torno al 1% en los dos grupos estudiados. Permite plantear el tratamiento en casa si las demás condiciones se cumplen."
+        },
+        {
+          "q": "¿La insuficiencia cardíaca y la EPOC suman dos puntos?",
+          "a": "No. En la versión simplificada forman un solo dato, así que juntas suman un punto."
+        },
+        {
+          "q": "¿Es menos precisa que la PESI completa?",
+          "a": "En su estudio no hubo diferencias: el área bajo la curva fue de 0,75 en ambas."
+        },
+        {
+          "q": "¿Distingue grados de riesgo con 2, 3 o más puntos?",
+          "a": "No se diseñó para eso. El corte validado separa 0 de 1 o más."
+        }
+      ]
     }
   },
   "mmrcDyspnea": {
@@ -4424,6 +4562,29 @@
         "¿Por qué me falta el aire?",
         "¿Se puede mejorar mi tratamiento?",
         "¿Me ayudaría la rehabilitación respiratoria?"
+      ]
+    },
+    "content": {
+      "overview": "La escala mMRC (Medical Research Council modificada) mide cuánto limita la disnea la vida diaria. Tiene cinco grados, de 0 a 4: 0, solo con ejercicio intenso; 1, al andar deprisa o subir una pendiente ligera; 2, obliga a andar más despacio que la gente de la misma edad o a parar; 3, obliga a parar a unos 100 metros, y 4, impide salir de casa o aparece al vestirse. El paciente elige la frase que mejor lo describe. Se usa sobre todo en la EPOC, y también en otras enfermedades respiratorias.",
+      "interpretation": "En la EPOC, la GOLD considera que hay muchos síntomas a partir del grado 2, y ese umbral ayuda a elegir el tratamiento inicial. El grado también puntúa en los índices BODE y FACED. En un estudio de 1999 con 100 pacientes con EPOC, el grado de disnea se relacionó con la distancia caminada, la calidad de vida, el ánimo y la autonomía, pero no con el FEV₁: la escala aporta información que la espirometría no da. Un aumento de un grado merece buscar la causa.",
+      "cautions": "Mide la limitación, no la causa: la insuficiencia cardíaca, la anemia, la obesidad o la falta de forma física también suben el grado. Es poco sensible a cambios pequeños, porque solo tiene cinco escalones. Quien ha dejado de moverse para no ahogarse puede declarar menos disnea de la real, así que conviene preguntar qué ha dejado de hacer. No valora la disnea aguda: una falta de aire que empieza de golpe o aparece en reposo necesita atención urgente.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre la MRC y la mMRC?",
+          "a": "La numeración. La MRC original va de 1 a 5 y la modificada, de 0 a 4, con frases casi iguales. Un grado 2 en la mMRC corresponde a un 3 en la MRC."
+        },
+        {
+          "q": "¿Qué grado se considera grave?",
+          "a": "No hay un corte único. En la EPOC, desde el grado 2 se habla de muchos síntomas. Los grados 3 y 4 suponen una limitación importante."
+        },
+        {
+          "q": "¿Se usa la mMRC o el CAT?",
+          "a": "La mMRC solo mide la disnea. El CAT recoge también la tos, el esputo, el sueño y la energía. La GOLD acepta cualquiera de los dos."
+        },
+        {
+          "q": "¿Sirve para la insuficiencia cardíaca?",
+          "a": "Puede describir la disnea, pero en la insuficiencia cardíaca se usa la clase NYHA."
+        }
       ]
     }
   },
@@ -4465,6 +4626,29 @@
         "¿Necesito tratamiento o solo controles periódicos?",
         "¿Podría ser una opción el trasplante?"
       ]
+    },
+    "content": {
+      "overview": "El IPSS-R es la versión revisada del índice pronóstico internacional para los síndromes mielodisplásicos (SMD). Se publicó en 2012 con datos de 7012 pacientes de varios países. Puntúa cinco datos del diagnóstico: el grupo citogenético (0 a 4 puntos), los blastos en médula ósea (0 a 3), la hemoglobina (0 a 1,5), las plaquetas (0 a 1) y los neutrófilos (0 a 0,5). Frente al IPSS original, distingue cinco grupos citogenéticos en lugar de tres, separa mejor los porcentajes bajos de blastos y tiene en cuenta la profundidad de las citopenias.",
+      "interpretation": "El total va de 0 a 10 y define cinco categorías. Muy bajo (hasta 1,5 puntos), con una mediana de supervivencia de 8,8 años; bajo (2 a 3), de 5,3 años; intermedio (3,5 a 4,5), de 3,0 años; alto (5 a 6), de 1,6 años, y muy alto (más de 6), de 0,8 años. En los grupos de menor riesgo el tratamiento se centra en las citopenias y la calidad de vida; en los de mayor riesgo se plantean los hipometilantes y el trasplante, si el paciente es candidato.",
+      "cautions": "Las supervivencias proceden de pacientes que no habían recibido tratamiento modificador, así que no reflejan los resultados actuales. Se calcula con datos del diagnóstico; aplicarlo más tarde exige prudencia. No se diseñó para los SMD relacionados con quimioterapia o radioterapia. No incluye las mutaciones: si están disponibles, el IPSS-M es más preciso. La edad, el estado general, la ferritina y la LDH también influyeron en la supervivencia y no forman parte de la puntuación.",
+      "faq": [
+        {
+          "q": "¿IPSS-R o IPSS-M?",
+          "a": "Si hay estudio molecular, el IPSS-M discrimina mejor. El IPSS-R sigue siendo útil cuando solo se dispone de la analítica, los blastos y el cariotipo."
+        },
+        {
+          "q": "¿A partir de qué puntuación es de alto riesgo?",
+          "a": "Desde 5 puntos se habla de riesgo alto y por encima de 6, de muy alto. El intermedio, de 3,5 a 4,5, se decide según el paciente."
+        },
+        {
+          "q": "¿Qué es el grupo citogenético?",
+          "a": "La clasificación del cariotipo de la médula ósea en cinco niveles, de muy bueno a muy malo. Lo da el informe de citogenética."
+        },
+        {
+          "q": "¿La edad cuenta en el IPSS-R?",
+          "a": "No suma puntos en esta calculadora. En el estudio la edad influyó en la supervivencia, pero no en la transformación a leucemia aguda."
+        }
+      ]
     }
   },
   "killip": {
@@ -4487,6 +4671,29 @@
         "¿El infarto ha afectado a la fuerza de mi corazón?",
         "¿Necesito cuidados intensivos?",
         "¿Qué síntomas debo avisar enseguida?"
+      ]
+    },
+    "content": {
+      "overview": "La clasificación de Killip describe la gravedad de la insuficiencia cardíaca en el infarto agudo de miocardio a partir de la exploración física. La publicaron Killip y Kimball en 1967, con su experiencia de dos años y 250 pacientes en una unidad coronaria. Tiene cuatro clases: I, sin estertores ni galope por S3; II, estertores en la mitad de los campos pulmonares o menos, o S3; III, edema agudo de pulmón, con estertores en más de la mitad de los campos, y IV, shock cardiogénico. Se asigna al pie de la cama, sin pruebas complementarias.",
+      "interpretation": "Cuanto mayor es la clase, peor es el pronóstico a corto plazo. La clase I indica que no hay signos clínicos de insuficiencia cardíaca. La II obliga a vigilar de cerca y a tratar la congestión. La III y la IV son situaciones de emergencia: el edema agudo de pulmón necesita tratamiento inmediato en una unidad monitorizada, y el shock cardiogénico, cuidados intensivos y valorar la revascularización urgente. La clase de Killip también es una de las variables de la escala GRACE para el síndrome coronario agudo.",
+      "cautions": "Depende de la exploración, así que puede variar entre observadores. Los estertores no siempre se deben al corazón: una neumonía o una enfermedad pulmonar crónica pueden llevar a una clase demasiado alta. Se definió para el infarto agudo, no para la insuficiencia cardíaca crónica, en la que se usa la clase NYHA. Procede de una época anterior a la reperfusión, por lo que las cifras de mortalidad de entonces no son aplicables hoy, y esta página no las muestra. La clase puede cambiar en pocas horas: conviene reevaluarla.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre Killip II y III?",
+          "a": "La extensión de los estertores y la gravedad del cuadro. En la II ocupan la mitad de los campos pulmonares o menos, o hay un galope por S3. En la III hay edema agudo de pulmón, con estertores en más de la mitad de los campos."
+        },
+        {
+          "q": "¿Killip y NYHA son lo mismo?",
+          "a": "No. Killip clasifica los signos de insuficiencia cardíaca en la fase aguda del infarto. La NYHA gradúa la limitación funcional por síntomas en la insuficiencia cardíaca crónica."
+        },
+        {
+          "q": "¿Cuándo se valora la clase de Killip?",
+          "a": "Al atender el infarto, con la primera exploración, y de nuevo si cambia la situación clínica. Conviene anotar a qué momento corresponde."
+        },
+        {
+          "q": "¿Qué significa Killip IV?",
+          "a": "Shock cardiogénico: hipotensión con signos de mala perfusión por fallo del corazón. Es una emergencia vital."
+        }
       ]
     }
   },
@@ -4526,6 +4733,29 @@
         "¿Es seguro que deje de beber de golpe?",
         "¿Qué ayuda hay para beber menos?"
       ]
+    },
+    "content": {
+      "overview": "El AUDIT-C es la versión breve del AUDIT y detecta el consumo de riesgo de alcohol con tres preguntas: con qué frecuencia se bebe, cuántas consumiciones se toman en un día normal y con qué frecuencia se toman seis o más en una ocasión. Cada una vale de 0 a 4 puntos. Se validó en 1998 en pacientes de consultas de medicina general para veteranos en Estados Unidos, y en 2003 en mujeres atendidas en el mismo sistema. Se contesta en menos de un minuto y encaja bien en atención primaria.",
+      "interpretation": "El total va de 0 a 12. El cribado es positivo con 4 puntos o más en los hombres y con 3 o más en las mujeres. Un resultado positivo no es un diagnóstico: indica que hay que completar la valoración, por ejemplo con el AUDIT entero, y ofrecer un consejo breve. En el estudio con mujeres, la sensibilidad fue del 81% y la especificidad del 86%. En los hombres, el AUDIT-C detectó el consumo excesivo tan bien como el AUDIT completo (área bajo la curva de 0,891 y 0,881).",
+      "cautions": "Depende de lo que la persona cuenta, y es frecuente quedarse corto. Ayuda preguntar sin juzgar y aclarar qué es una consumición estándar, que varía entre países. No recoge las consecuencias del consumo ni la dependencia. Los estudios originales se hicieron con veteranos estadounidenses, con pocas mujeres en el primero. Durante el embarazo no se aplica el corte habitual: se aconseja no beber. Quien bebe mucho a diario no debe dejarlo de golpe sin ayuda médica, por el riesgo de abstinencia grave.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre AUDIT y AUDIT-C?",
+          "a": "El AUDIT-C son las tres primeras preguntas, sobre el consumo. El AUDIT completo añade siete sobre la dependencia y los problemas relacionados."
+        },
+        {
+          "q": "¿Por qué el corte es menor en las mujeres?",
+          "a": "Porque el alcohol les causa daño con cantidades menores. El sexo cambia el corte, pero no suma puntos."
+        },
+        {
+          "q": "¿Qué es una consumición estándar?",
+          "a": "En España equivale a unos 10 gramos de alcohol: una caña de cerveza o una copa pequeña de vino. Una copa de licor suele contar como dos."
+        },
+        {
+          "q": "¿Un resultado positivo significa alcoholismo?",
+          "a": "No. Señala un consumo de posible riesgo. El diagnóstico necesita una entrevista clínica."
+        }
+      ]
     }
   },
   "hcmRiskScd": {
@@ -4551,6 +4781,29 @@
         "¿Qué deportes o esfuerzos debo evitar?",
         "¿Se tienen que revisar mis familiares?"
       ]
+    },
+    "content": {
+      "overview": "El HCM Risk-SCD estima el riesgo de muerte súbita a cinco años en adultos con miocardiopatía hipertrófica. Se publicó en 2014 con 3675 pacientes de seis centros, de los que 198 (5%) murieron súbitamente o recibieron una descarga apropiada del desfibrilador durante el seguimiento. Usa siete datos: edad, grosor parietal máximo, diámetro de la aurícula izquierda, gradiente máximo del tracto de salida del ventrículo izquierdo, antecedentes familiares de muerte súbita, taquicardia ventricular no sostenida y síncope de causa no aclarada. Sirve para hablar del desfibrilador en prevención primaria.",
+      "interpretation": "El resultado es un porcentaje. La guía europea de 2014 lo agrupa en tres bandas: por debajo del 4%, el desfibrilador en general no está indicado; del 4% a menos del 6%, puede considerarse, y con un 6% o más, debería considerarse. En el estudio original, por cada 16 desfibriladores implantados en pacientes con un riesgo del 4% o más se salvaría potencialmente a un paciente a los cinco años. La capacidad de discriminación es moderada (índice C de 0,70), así que el número acompaña a la decisión, no la sustituye.",
+      "cautions": "No está validado en menores de 16 años, en deportistas de élite ni en la hipertrofia de causa metabólica o sindrómica. No se aplica a quien ya ha tenido una parada cardíaca o una taquicardia ventricular sostenida, que es prevención secundaria. El modelo pierde fiabilidad en hipertrofias extremas, por eso la calculadora admite un máximo de 35 mm. Tampoco incluye el realce tardío en la resonancia, el aneurisma apical ni la disfunción sistólica, que las guías actuales también tienen en cuenta.",
+      "faq": [
+        {
+          "q": "¿Qué porcentaje del HCM Risk-SCD indica un desfibrilador?",
+          "a": "Ninguno lo impone. Según la guía europea de 2014, con un 6% o más debería considerarse, y del 4% a menos del 6% puede considerarse. La decisión se toma con el paciente y una unidad experta."
+        },
+        {
+          "q": "¿La edad aumenta el riesgo?",
+          "a": "Al contrario: en este modelo el riesgo a cinco años baja con la edad, a igualdad de los demás datos."
+        },
+        {
+          "q": "¿Qué gradiente hay que introducir?",
+          "a": "El gradiente máximo del tracto de salida, en reposo o con Valsalva, medido con Doppler. Si se usa el del ejercicio, el modelo no se aplica como se diseñó."
+        },
+        {
+          "q": "¿Hay que repetir el cálculo?",
+          "a": "Sí. Los datos cambian con el tiempo, por lo que se recalcula en las revisiones y cuando aparece un síncope, una taquicardia no sostenida o un cambio en el ecocardiograma."
+        }
+      ]
     }
   },
   "dukeTreadmill": {
@@ -4575,6 +4828,29 @@
         "¿Necesito más pruebas del corazón?",
         "¿Cuánto ejercicio puedo hacer con seguridad?"
       ]
+    },
+    "content": {
+      "overview": "La puntuación de Duke resume el pronóstico de una prueba de esfuerzo en cinta en personas con sospecha de enfermedad coronaria. Combina tres datos: los minutos de ejercicio con protocolo de Bruce, la desviación máxima del segmento ST en milímetros y la angina durante la prueba (0, ninguna; 1, no limitante; 2, obliga a parar). La fórmula es: minutos − 5 × desviación del ST − 4 × índice de angina. El estudio de 1991 la comprobó en 613 pacientes ambulatorios consecutivos, después de haberse creado con pacientes ingresados.",
+      "interpretation": "Una puntuación alta es buena señal. Con +5 o más el riesgo es bajo: cerca de dos tercios de los pacientes estaban en este grupo y el 99% seguía vivo a los cuatro años. Por debajo de −10 el riesgo es alto: era el 4% de los pacientes, con una supervivencia del 79% a los cuatro años. Entre ambos valores el riesgo es intermedio y suele hacer falta otra prueba según la clínica. En el estudio, las puntuaciones iban de −25 a +15 y predecían mejor el pronóstico que los datos clínicos.",
+      "cautions": "Hace falta un ECG basal interpretable: con bloqueo de rama izquierda, marcapasos, preexcitación o descenso previo del ST, la desviación del ST no es fiable. Los minutos corresponden al protocolo de Bruce; con otro protocolo hay que convertirlos. La puntuación estima el pronóstico, no confirma ni descarta lesiones coronarias. Se desarrolló antes de los tratamientos actuales y puede funcionar de otra manera en personas mayores o con poca capacidad para caminar por otros motivos.",
+      "faq": [
+        {
+          "q": "¿Qué puntuación de Duke es normal?",
+          "a": "Con +5 o más se considera de bajo riesgo. Se consigue con un ejercicio prolongado, sin angina y con poca o ninguna desviación del ST."
+        },
+        {
+          "q": "¿Se cuenta el ascenso o el descenso del ST?",
+          "a": "La fórmula usa la desviación máxima durante el ejercicio o la recuperación, en milímetros y en valor positivo."
+        },
+        {
+          "q": "¿Qué hago con una puntuación intermedia?",
+          "a": "Entre −10 y menos de +5 la prueba no basta para decidir. Lo habitual es completar el estudio con una prueba de imagen, según los síntomas y el riesgo del paciente."
+        },
+        {
+          "q": "¿Sirve con la bicicleta?",
+          "a": "La puntuación se diseñó con cinta y protocolo de Bruce. Los minutos en bicicleta no son equivalentes, así que no debe aplicarse directamente."
+        }
+      ]
     }
   },
   "sgarbossaSmith": {
@@ -4595,6 +4871,29 @@
         "¿Necesito un cateterismo urgente?",
         "¿Se repetirá el ECG?"
       ]
+    },
+    "content": {
+      "overview": "Los criterios de Sgarbossa modificados por Smith ayudan a reconocer una oclusión coronaria aguda cuando el ECG muestra un bloqueo de rama izquierda, que por sí mismo altera el segmento ST. Se publicaron en 2012 y conservan los dos primeros criterios originales: elevación concordante del ST de 1 mm o más, y descenso del ST de 1 mm o más en V1, V2 o V3. Cambian el tercero: en lugar de exigir 5 mm de elevación discordante, comparan esa elevación con la profundidad de la onda S (cociente ST/S de −0,25 o más negativo).",
+      "interpretation": "La regla no pondera los criterios: basta uno para considerarla positiva, y entonces debe valorarse la reperfusión urgente. En el estudio (33 ECG con oclusión y 129 controles) la sensibilidad fue del 91% y la especificidad del 90%, con un cociente de probabilidad positivo de 9,0 y negativo de 0,1. La regla original ponderada tuvo una sensibilidad del 52% y una especificidad del 98%. La versión de Smith detecta más oclusiones a cambio de algunos falsos positivos más.",
+      "cautions": "El número de oclusiones estudiadas fue pequeño, por lo que los intervalos de confianza son amplios. Un resultado negativo no descarta el infarto: hay que repetir el ECG y valorarlo junto con los síntomas y la troponina. La medición es delicada: el ST se mide respecto al segmento PR, y el cociente solo se calcula si la elevación discordante es de al menos 1 mm. Si el paciente está inestable o el dolor persiste con sospecha alta, la decisión no debe esperar a que se cumplan los criterios.",
+      "faq": [
+        {
+          "q": "¿Cómo se calcula el cociente ST/S?",
+          "a": "Se divide la elevación del ST entre la profundidad de la onda S en la misma derivación. Con 3 mm de elevación y una S de 10 mm, el cociente es −0,30 y el criterio se cumple."
+        },
+        {
+          "q": "¿Qué significa concordante y discordante?",
+          "a": "Concordante es que el ST se desvía en la misma dirección que el QRS; discordante, en la contraria. En el bloqueo de rama izquierda lo esperable es una discordancia moderada."
+        },
+        {
+          "q": "¿Es mejor que la regla original de Sgarbossa?",
+          "a": "En su estudio fue más sensible (91% frente a 52%) y globalmente más exacta, pero menos específica que la versión ponderada (90% frente a 98%)."
+        },
+        {
+          "q": "¿Un bloqueo de rama izquierda nuevo equivale a un infarto?",
+          "a": "No por sí solo. Por eso se usan estos criterios, junto con la clínica, para decidir quién necesita una coronariografía urgente."
+        }
+      ]
     }
   },
   "ankleBrachialIndex": {
@@ -4614,6 +4913,29 @@
         "¿Tengo un problema de circulación en las piernas?",
         "¿Necesito otra prueba, como una ecografía?",
         "¿Qué puedo hacer para mejorar la circulación?"
+      ]
+    },
+    "content": {
+      "overview": "El índice tobillo-brazo (ITB) compara la presión sistólica del tobillo con la del brazo para detectar enfermedad arterial periférica en las piernas. Se calcula por separado en cada pierna: la presión más alta del tobillo (arteria pedia o tibial posterior) dividida por la presión braquial más alta de los dos brazos. Es una prueba sencilla y no invasiva, que se hace en reposo con un manguito y un Doppler. Está indicada cuando hay claudicación, úlceras que no curan, pulsos débiles o un riesgo cardiovascular que lo aconseje.",
+      "interpretation": "Un ITB de 0,90 o menos es compatible con enfermedad arterial periférica en esa pierna. De 0,91 a 0,99 es limítrofe; de 1,00 a 1,40, normal, y por encima de 1,40 indica arterias no compresibles. Este último resultado no es tranquilizador: la rigidez de la pared eleva artificialmente la presión del tobillo y puede ocultar una obstrucción, por lo que se recurre al índice dedo-brazo. Si el ITB es normal o limítrofe pero los síntomas encajan, puede repetirse tras el ejercicio.",
+      "cautions": "Las arterias calcificadas son frecuentes en la diabetes, la enfermedad renal crónica y la edad avanzada, y limitan la fiabilidad del ITB. El resultado depende de la técnica: el paciente debe estar tumbado y en reposo, con un manguito del tamaño adecuado. No localiza la lesión ni indica por sí solo una intervención. Ante dolor en reposo, frialdad, palidez o pérdida súbita de sensibilidad o fuerza en la pierna, hay que descartar una isquemia aguda sin esperar a esta prueba.",
+      "faq": [
+        {
+          "q": "¿Cuál es el valor normal del índice tobillo-brazo?",
+          "a": "De 1,00 a 1,40. Entre 0,91 y 0,99 es limítrofe, y con 0,90 o menos es anormal."
+        },
+        {
+          "q": "¿Qué significa un ITB mayor de 1,40?",
+          "a": "Que las arterias del tobillo no se dejan comprimir, casi siempre por calcificación. No descarta la enfermedad arterial; el índice dedo-brazo suele dar la respuesta."
+        },
+        {
+          "q": "¿Qué brazo y qué arteria del tobillo se usan?",
+          "a": "El brazo con la presión sistólica más alta y, en cada tobillo, la más alta entre la pedia y la tibial posterior."
+        },
+        {
+          "q": "¿Un ITB bajo indica solo un problema de las piernas?",
+          "a": "No. La enfermedad arterial periférica es una forma de aterosclerosis y suele acompañarse de más riesgo de infarto e ictus, así que obliga a revisar todos los factores de riesgo."
+        }
       ]
     }
   },
@@ -4636,6 +4958,29 @@
         "¿Qué está causando el líquido?",
         "¿Necesito más pruebas?",
         "¿Hay que drenar el líquido?"
+      ]
+    },
+    "content": {
+      "overview": "Los criterios de Light distinguen si un derrame pleural es un exudado o un trasudado. Los publicaron Light y colaboradores en 1972 y siguen siendo el primer paso al analizar el líquido de una toracocentesis. Comparan el líquido con una muestra de sangre obtenida casi a la vez. Son tres: cociente de proteínas pleura/suero > 0,5; cociente de LDH pleura/suero > 0,6, y LDH pleural por encima de dos tercios del límite superior normal de la LDH sérica del laboratorio.",
+      "interpretation": "Basta con que se cumpla uno para considerarlo exudado; si no se cumple ninguno, es un trasudado. El trasudado orienta a un problema de presiones, como la insuficiencia cardíaca, la cirrosis o el síndrome nefrótico, y se trata la enfermedad de base. El exudado indica una pleura inflamada o infiltrada y obliga a buscar la causa: infección, cáncer, tuberculosis, embolia pulmonar o enfermedad autoinmune, entre otras. Entonces se completan el pH, la glucosa, el recuento celular, los cultivos y la citología.",
+      "cautions": "Son muy sensibles para el exudado, a costa de clasificar mal algunos trasudados, sobre todo en pacientes con insuficiencia cardíaca que toman diuréticos. Si la clínica apunta a insuficiencia cardíaca y los criterios se cumplen por poco, ayudan el gradiente de albúmina entre suero y líquido o el NT-proBNP. La punción traumática o la hemólisis pueden elevar la LDH. Los criterios no dicen la causa ni descartan un cáncer, y no sustituyen al resto del estudio del líquido.",
+      "faq": [
+        {
+          "q": "¿Cuántos criterios de Light hacen falta para un exudado?",
+          "a": "Uno de los tres. Para hablar de trasudado no debe cumplirse ninguno."
+        },
+        {
+          "q": "¿Qué hago si solo se cumple un criterio por poco?",
+          "a": "Contrastarlo con la clínica. En un paciente con insuficiencia cardíaca y diuréticos puede ser un falso exudado; el gradiente de albúmina ayuda a aclararlo."
+        },
+        {
+          "q": "¿Por qué pide el límite superior de la LDH?",
+          "a": "Porque cada laboratorio tiene su rango. El tercer criterio compara la LDH del líquido con dos tercios de ese límite, no con un número fijo."
+        },
+        {
+          "q": "¿Hay que extraer sangre el mismo día?",
+          "a": "Sí. Dos de los tres criterios comparan el líquido con el suero, así que las dos muestras deben ser prácticamente simultáneas."
+        }
       ]
     }
   },
@@ -4664,6 +5009,29 @@
         "¿Necesito cuidados intensivos?",
         "¿Qué pruebas buscarán la causa?",
         "¿Cómo me controlarán?"
+      ]
+    },
+    "content": {
+      "overview": "Los criterios de la ATS y la IDSA definen cuándo una neumonía adquirida en la comunidad es grave en un adulto. Proceden de la guía de 2007 y la de 2019 los mantiene. Hay dos criterios mayores: el choque séptico que necesita vasopresores y la insuficiencia respiratoria con ventilación mecánica. Los menores son nueve: frecuencia respiratoria ≥ 30/min, PaO₂/FiO₂ ≤ 250, infiltrados multilobares, confusión, nitrógeno ureico ≥ 20 mg/dL, leucopenia, trombocitopenia, hipotermia e hipotensión que requiere fluidoterapia intensiva.",
+      "interpretation": "La neumonía es grave con un criterio mayor o con tres o más menores. Un criterio mayor obliga a cuidados intensivos. Con tres menores hay que valorar seriamente una unidad de intensivos o de semicríticos, aunque el paciente parezca estable. La clasificación influye también en el tratamiento: en la neumonía grave se amplían los estudios microbiológicos y la pauta antibiótica inicial. El número que muestra la calculadora cuenta solo los criterios menores; un criterio mayor basta por sí mismo y el resultado lo indica.",
+      "cautions": "No es una escala de mortalidad: para decidir entre el domicilio y el ingreso se usan el PSI o el CURB-65. Los criterios menores pesan todos igual, aunque en la práctica no todos anuncian el mismo deterioro. La leucopenia solo cuenta si se debe a la infección, no a la quimioterapia. Se diseñaron para adultos inmunocompetentes. No cumplirlos al llegar no garantiza una buena evolución: conviene reevaluar al paciente en las primeras horas.",
+      "faq": [
+        {
+          "q": "¿Cuántos criterios definen una neumonía grave?",
+          "a": "Uno mayor o tres menores."
+        },
+        {
+          "q": "¿Qué diferencia hay con el CURB-65?",
+          "a": "El CURB-65 estima la mortalidad y ayuda a decidir el ingreso. Los criterios ATS/IDSA identifican a quien puede necesitar cuidados intensivos."
+        },
+        {
+          "q": "¿El nitrógeno ureico de 20 mg/dL a cuánta urea equivale?",
+          "a": "A unos 43 mg/dL de urea. Hay que comprobar cuál de los dos valores informa el laboratorio."
+        },
+        {
+          "q": "¿Cuenta la ventilación no invasiva?",
+          "a": "El criterio mayor se refiere a la ventilación mecánica. En la guía de 2007, la necesidad de ventilación no invasiva puede sustituir al criterio menor de frecuencia respiratoria o de PaO₂/FiO₂."
+        }
       ]
     }
   },
@@ -4701,6 +5069,29 @@
         "¿Cómo puedo frenar la enfermedad?",
         "¿Cuándo hay que repetirlo?"
       ]
+    },
+    "content": {
+      "overview": "El índice BODE estima el pronóstico de la EPOC combinando cuatro aspectos: el índice de masa corporal (B), la obstrucción medida por el FEV₁ (O), la disnea en la escala mMRC (D) y la capacidad de ejercicio en la prueba de marcha de seis minutos (E). Se publicó en 2004: se construyó con 207 pacientes y se validó en otros 625. Nació porque el FEV₁ por sí solo no refleja las consecuencias de la EPOC fuera del pulmón. El IMC suma hasta 1 punto y los otros tres, hasta 3 cada uno.",
+      "interpretation": "El total va de 0 a 10, y cuanto más alto, mayor es el riesgo de muerte. Se agrupa en cuartiles: 0-2, 3-4, 5-6 y 7-10. En la validación, cada punto de más aumentó un 34% el riesgo de morir por cualquier causa (razón de riesgos de 1,34) y un 62% el de morir por causa respiratoria (1,62). Predijo la mortalidad mejor que el FEV₁ (estadístico C de 0,74 frente a 0,65). Los valores altos aconsejan rehabilitación, revisión por neumología y, si procede, valorar el trasplante.",
+      "cautions": "Necesita una prueba de marcha de seis minutos bien hecha, que no siempre está disponible. Debe calcularse con el paciente estable, no durante una exacerbación. La disnea y la marcha pueden empeorar por otras causas, como la insuficiencia cardíaca o la artrosis. En la cohorte original predominaban los hombres. No incluye las exacerbaciones, que hoy se sabe que pesan en el pronóstico, y no sirve para elegir el inhalador: para eso se usan los grupos ABE de la GOLD.",
+      "faq": [
+        {
+          "q": "¿Qué significa un BODE de 7 o más?",
+          "a": "Es el cuartil de mayor riesgo de muerte. Obliga a optimizar el tratamiento y, si el paciente es candidato, a plantear la derivación para trasplante pulmonar."
+        },
+        {
+          "q": "¿Por qué un IMC bajo suma puntos?",
+          "a": "Porque la pérdida de peso y de músculo en la EPOC se asocia a peor pronóstico. Con 21 kg/m² o menos se suma 1 punto."
+        },
+        {
+          "q": "¿Puede mejorar el BODE?",
+          "a": "Sí. La disnea y la distancia caminada pueden mejorar con la rehabilitación respiratoria, y con ellas la puntuación."
+        },
+        {
+          "q": "¿Hay alternativa si no puedo hacer la prueba de marcha?",
+          "a": "Existen variantes que la sustituyen, por ejemplo por las exacerbaciones (BODEx). Tienen sus propios puntos y esta calculadora no las aplica."
+        }
+      ]
     }
   },
   "faced": {
@@ -4723,6 +5114,29 @@
         "¿Tengo una infección crónica?",
         "¿Cómo puedo eliminar mejor el moco?",
         "¿Cuándo debo repetir las pruebas?"
+      ]
+    },
+    "content": {
+      "overview": "La escala FACED mide la gravedad de las bronquiectasias no debidas a fibrosis quística según su pronóstico. Se publicó en 2014 a partir de un estudio multicéntrico con 819 pacientes: 397 para construirla y 422 para validarla, con la mortalidad a cinco años como referencia. El nombre recoge sus cinco datos en inglés: FEV₁ < 50% (2 puntos), edad ≥ 70 años (2 puntos), colonización crónica por Pseudomonas aeruginosa (1 punto), extensión a tres o más lóbulos (1 punto) y disnea de grado 3-4 (1 punto).",
+      "interpretation": "El total va de 0 a 7. De 0 a 2 puntos las bronquiectasias son leves; de 3 a 4, moderadas, y de 5 a 7, graves, el grupo con mayor mortalidad a cinco años. Con un resultado moderado conviene revisar el drenaje de las secreciones, la microbiología del esputo y las agudizaciones. Con uno grave se recomienda el seguimiento en una consulta especializada. La puntuación se usa junto con los síntomas, porque dos pacientes con los mismos puntos pueden tener necesidades muy distintas.",
+      "cautions": "Se diseñó para predecir la mortalidad, no las agudizaciones ni los ingresos, que no forman parte de sus datos. Un paciente joven con infecciones frecuentes puede tener una puntuación baja y una enfermedad muy molesta; para eso es más completo el índice BSI. Necesita una TC de alta resolución, una espirometría y cultivos de esputo. No se aplica a la fibrosis quística. La puntuación baja no justifica espaciar las revisiones si hay síntomas o agudizaciones.",
+      "faq": [
+        {
+          "q": "¿FACED o BSI?",
+          "a": "La FACED es más corta y predice la mortalidad. El BSI incluye los ingresos y las agudizaciones previas, y predice también las hospitalizaciones."
+        },
+        {
+          "q": "¿Qué es la colonización crónica por Pseudomonas?",
+          "a": "El aislamiento repetido de la bacteria en el esputo con el paciente estable, no un cultivo positivo aislado durante una infección."
+        },
+        {
+          "q": "¿La língula cuenta como un lóbulo?",
+          "a": "En radiología suele contarse como un lóbulo aparte. Lo importante es usar siempre el mismo criterio y seguir el informe de la TC."
+        },
+        {
+          "q": "¿Qué puntuación es grave?",
+          "a": "De 5 a 7 puntos."
+        }
       ]
     }
   },
@@ -4747,6 +5161,29 @@
         "¿Qué significa mi grupo de riesgo en mi caso?",
         "¿Qué síntomas debo comunicar entre visitas?"
       ]
+    },
+    "content": {
+      "overview": "El FLIPI es el índice pronóstico internacional del linfoma folicular. Se publicó en 2004 con 4167 pacientes diagnosticados entre 1985 y 1992 y se comprobó en otros 919. Suma un punto por cada uno de estos cinco factores al diagnóstico: edad > 60 años, estadio III o IV de Ann Arbor, hemoglobina < 12 g/dL, más de cuatro áreas ganglionares afectadas y LDH por encima de lo normal. Se creó porque el índice de los linfomas agresivos (IPI) separaba peor a los pacientes con linfoma folicular.",
+      "interpretation": "Con 0 o 1 factor el riesgo es bajo (36% de los pacientes del estudio); con 2, intermedio (37%), con un riesgo de muerte 2,3 veces mayor que el grupo bajo, y con 3 o más, alto (27%), con un riesgo 4,3 veces mayor. El FLIPI sitúa el pronóstico, no indica cuándo tratar. En el linfoma folicular se puede vigilar sin tratamiento a un paciente asintomático con poca masa tumoral, aunque su índice sea alto. La decisión depende de los síntomas, las citopenias y el volumen de la enfermedad.",
+      "cautions": "Se construyó antes de que se generalizara el rituximab, por lo que las supervivencias actuales son mejores, aunque el orden de los grupos se mantiene. Hay que contar las áreas ganglionares con el mapa propio del FLIPI, que no coincide con las regiones de Ann Arbor. No sirve para otros linfomas ni cuando hay transformación a un linfoma agresivo. Existen índices posteriores, como el FLIPI-2 o el m7-FLIPI, con datos distintos que no son intercambiables.",
+      "faq": [
+        {
+          "q": "¿Un FLIPI alto obliga a tratar?",
+          "a": "No. Indica peor pronóstico, pero el tratamiento se inicia por los síntomas o la carga tumoral."
+        },
+        {
+          "q": "¿Cómo se cuentan las áreas ganglionares?",
+          "a": "Con el esquema del FLIPI, que define áreas cervicales, axilares, mediastínicas, mesentéricas, paraaórticas e inguinales, entre otras. Suma si hay más de cuatro."
+        },
+        {
+          "q": "¿Qué diferencia hay con el IPI?",
+          "a": "El IPI se diseñó para linfomas agresivos. El FLIPI cambia el estado general y la afectación extraganglionar por la hemoglobina y el número de áreas ganglionares."
+        },
+        {
+          "q": "¿Se puede calcular en una recaída?",
+          "a": "Se diseñó para el momento del diagnóstico. En la recaída pesan más el tiempo desde el tratamiento anterior y la respuesta obtenida."
+        }
+      ]
     }
   },
   "cllIpi": {
@@ -4770,6 +5207,29 @@
         "¿Qué significan mis pruebas genéticas para el tratamiento?",
         "¿Qué síntomas debo comunicar entre visitas?"
       ]
+    },
+    "content": {
+      "overview": "El CLL-IPI es el índice pronóstico internacional de la leucemia linfocítica crónica (LLC). Se publicó en 2016 con los datos individuales de 3472 pacientes sin tratamiento previo, procedentes de ocho ensayos de fase 3, y se validó en dos cohortes externas de 838 y 416 pacientes. Combina cinco factores con distinto peso: alteración de TP53, por del(17p) o mutación (4 puntos); IGHV no mutado (2); beta-2 microglobulina > 3,5 mg/L (2); estadio Binet B-C o Rai I-IV (1), y edad > 65 años (1).",
+      "interpretation": "El total va de 0 a 10. Riesgo bajo (0-1), con una supervivencia a los cinco años del 93,2%; intermedio (2-3), del 79,3%; alto (4-6), del 63,3%, y muy alto (7-10), del 23,3%. El índice no indica cuándo empezar el tratamiento: un paciente asintomático en estadio inicial se vigila, aunque su riesgo sea alto. Cuando hay que tratar, TP53 e IGHV sí condicionan la elección, porque la quimioinmunoterapia funciona mal si TP53 está alterado.",
+      "cautions": "Las supervivencias proceden de ensayos anteriores a los inhibidores de BTK y de BCL-2. Con esos fármacos el pronóstico ha mejorado, sobre todo en los grupos de mayor riesgo, y las cifras no deben trasladarse a un paciente actual. El estado de TP53 puede cambiar con el tiempo, por lo que se repite antes de cada línea de tratamiento. El IGHV, en cambio, no varía. Si falta alguno de los dos resultados, la puntuación no es fiable.",
+      "faq": [
+        {
+          "q": "¿Un CLL-IPI alto obliga a tratar?",
+          "a": "No. Se trata cuando hay enfermedad activa: síntomas, citopenias por infiltración o crecimiento rápido, entre otros criterios."
+        },
+        {
+          "q": "¿IGHV no mutado es bueno o malo?",
+          "a": "Es un factor desfavorable y suma 2 puntos. El IGHV mutado se asocia a una enfermedad más lenta."
+        },
+        {
+          "q": "¿Basta con la FISH para valorar TP53?",
+          "a": "No. La FISH detecta la del(17p), pero hay mutaciones de TP53 sin deleción. Hace falta también la secuenciación."
+        },
+        {
+          "q": "¿Sigue siendo útil con los tratamientos dirigidos?",
+          "a": "Sirve para ordenar el riesgo y comparar pacientes, pero las supervivencias publicadas son anteriores a esos fármacos."
+        }
+      ]
     }
   },
   "ipsetThrombosis": {
@@ -4790,6 +5250,29 @@
         "¿Necesito aspirina o un fármaco para bajar las plaquetas?",
         "¿Qué factores de riesgo cardiovascular debo controlar?",
         "¿Qué síntomas de trombosis requieren atención urgente?"
+      ]
+    },
+    "content": {
+      "overview": "El IPSET-thrombosis revisado estima el riesgo de trombosis en la trombocitemia esencial, la complicación que más condiciona su tratamiento. La revisión se publicó en 2015 con 1019 pacientes diagnosticados según la OMS. Usa tres datos: trombosis previa, edad > 60 años y mutación de JAK2 (V617F). No suma puntos, sino que ordena a los pacientes en cuatro grupos. Se calcula al diagnóstico y de nuevo cuando cambia alguno de los datos, por ejemplo al cumplir los 60 años.",
+      "interpretation": "Riesgo muy bajo: sin trombosis previa, 60 años o menos y JAK2 no mutado. Bajo: lo mismo, pero con JAK2 mutado. Intermedio: más de 60 años, sin trombosis y con JAK2 no mutado. Alto: trombosis previa, o más de 60 años con JAK2 mutado. En el riesgo muy bajo los autores no insisten en la aspirina si no hay factores cardiovasculares. En el bajo suele considerarse a dosis bajas. En el alto se plantea el tratamiento citorreductor junto con el antitrombótico, con hematología.",
+      "cautions": "El grupo no tiene en cuenta el recuento de plaquetas: una trombocitosis extrema aumenta sobre todo el riesgo de sangrado, porque puede acompañarse de un síndrome de Von Willebrand adquirido, que conviene descartar antes de dar aspirina. Los factores cardiovasculares (tabaco, hipertensión, diabetes, colesterol) no cambian el grupo, pero sí la decisión, y hay que tratarlos. No se aplica a la policitemia vera ni a la mielofibrosis, y no estima el riesgo de progresión.",
+      "faq": [
+        {
+          "q": "¿Qué cambia respecto al IPSET original?",
+          "a": "El original sumaba puntos e incluía los factores cardiovasculares. La revisión usa solo trombosis, edad y JAK2, y separa un grupo de riesgo muy bajo."
+        },
+        {
+          "q": "¿Todos los pacientes necesitan aspirina?",
+          "a": "No. En el riesgo muy bajo sin factores cardiovasculares puede no ser necesaria. En los demás grupos se valora según el sangrado y los otros riesgos."
+        },
+        {
+          "q": "¿Y si hay mutación de CALR en lugar de JAK2?",
+          "a": "Se marca JAK2 como no mutado. La mutación de CALR no suma en este índice."
+        },
+        {
+          "q": "¿Un número muy alto de plaquetas significa más trombosis?",
+          "a": "No de forma directa. Por encima de cifras extremas preocupa más el sangrado, y es otro motivo para valorar el tratamiento."
+        }
       ]
     }
   },
@@ -4816,6 +5299,29 @@
         "¿Tengo un mieloma o una fase previa?",
         "¿Necesito tratamiento ahora?",
         "¿De qué síntomas debo avisar enseguida?"
+      ]
+    },
+    "content": {
+      "overview": "Los criterios SLiM-CRAB del International Myeloma Working Group definen el mieloma múltiple. La versión de 2014 exige un requisito, células plasmáticas clonales en médula ósea ≥ 10% o un plasmocitoma demostrado por biopsia, y al menos un evento definitorio. CRAB reúne el daño de órganos: calcio alto, insuficiencia renal, anemia y lesiones óseas. SLiM añade tres biomarcadores: células plasmáticas ≥ 60%, cociente de cadenas ligeras libres afectada/no afectada ≥ 100 y más de una lesión focal en la resonancia.",
+      "interpretation": "Si se cumplen el requisito y un evento, el diagnóstico es mieloma múltiple y está indicado valorar el tratamiento, aunque el paciente no tenga síntomas. Los biomarcadores SLiM se incorporaron porque anuncian un daño de órganos casi inevitable, y esperar podía ser perjudicial. Si se cumple el requisito sin ningún evento, hay que pensar en un mieloma quiescente o en un plasmocitoma solitario. El número que muestra la calculadora cuenta los eventos; no mide la gravedad, para la que se usan el ISS o el R-ISS.",
+      "cautions": "Los datos CRAB solo cuentan si se deben a la enfermedad de células plasmáticas. En una persona mayor, la anemia o la insuficiencia renal pueden tener otra causa, y hay que buscarla. El cociente de cadenas ligeras exige además que la cadena afectada alcance 100 mg/L. Las lesiones óseas se buscan con TC, PET-TC o resonancia, porque la radiografía simple deja escapar muchas. Los criterios no se aplican a la amiloidosis AL ni a la macroglobulinemia de Waldenström.",
+      "faq": [
+        {
+          "q": "¿Qué significan las siglas SLiM-CRAB?",
+          "a": "SLiM: células plasmáticas ≥ 60% (sixty), cadenas ligeras (light chains) y resonancia (MRI). CRAB: calcio, riñón (renal), anemia y hueso (bone)."
+        },
+        {
+          "q": "¿Se puede tener mieloma sin síntomas?",
+          "a": "Sí. Desde 2014 basta un biomarcador SLiM, además del requisito, para el diagnóstico."
+        },
+        {
+          "q": "¿Qué diferencia hay con el mieloma quiescente?",
+          "a": "En el quiescente hay células plasmáticas clonales o componente monoclonal suficientes, pero ningún evento definitorio. Se vigila de cerca."
+        },
+        {
+          "q": "¿Y si las células plasmáticas son menos del 10%?",
+          "a": "Sin plasmocitoma, no se cumple el requisito. Hay que considerar una gammapatía monoclonal de significado incierto u otra causa de las alteraciones."
+        }
       ]
     }
   },
@@ -4891,6 +5397,29 @@
         "¿Es seguro que deje de beber de golpe?",
         "¿Qué ayuda hay para beber menos?"
       ]
+    },
+    "content": {
+      "overview": "El AUDIT es el cuestionario de la OMS para detectar el consumo de alcohol de riesgo o perjudicial. Se publicó en 1993 a partir de un proyecto en seis países con 1888 personas atendidas en centros de atención primaria. Tiene diez preguntas: tres sobre el consumo, tres sobre la dependencia y cuatro sobre las consecuencias. Cada una vale de 0 a 4 puntos, con un máximo de 40. Lo puede rellenar la propia persona o el profesional en la entrevista, y se responde en pocos minutos.",
+      "interpretation": "Con 8 puntos o más se considera que hay un consumo de riesgo. En el estudio original, el 92% de las personas con consumo de riesgo o perjudicial tenía 8 o más, y el 94% de las que no lo tenían, menos de 8. La OMS propone cuatro zonas: 0-7, educación sobre el alcohol; 8-15, consejo simple para reducirlo; 16-19, consejo más terapia breve y seguimiento, y 20-40, derivación a un especialista para valorar una posible dependencia.",
+      "cautions": "Es un cribado, no un diagnóstico: la dependencia se confirma con una entrevista clínica. Las respuestas pueden quedarse cortas, por vergüenza o por no saber qué es una consumición estándar. En mujeres y en personas mayores de 65 años suelen usarse cortes algo más bajos. Pregunta por el último año, así que puede no reflejar un cambio reciente. Si hay temblor, sudoración o convulsiones al dejar de beber, se necesita atención médica: la abstinencia puede ser grave.",
+      "faq": [
+        {
+          "q": "¿Qué puntuación del AUDIT es preocupante?",
+          "a": "Desde 8 puntos hay un consumo de riesgo. Con 20 o más hay que descartar una dependencia."
+        },
+        {
+          "q": "¿AUDIT, AUDIT-C o CAGE?",
+          "a": "El AUDIT-C es el más rápido para empezar. El AUDIT da la valoración más completa. El CAGE detecta problemas ya establecidos, pero no el consumo de riesgo."
+        },
+        {
+          "q": "¿Lo puedo hacer yo mismo?",
+          "a": "Sí. Está pensado también para rellenarlo uno mismo. Si el resultado es de 8 o más, vale la pena comentarlo con un profesional."
+        },
+        {
+          "q": "¿Por qué las preguntas 9 y 10 solo puntúan 0, 2 o 4?",
+          "a": "Porque tienen tres respuestas: no; sí, pero no en el último año, y sí, en el último año."
+        }
+      ]
     }
   },
   "caineWernicke": {
@@ -4911,6 +5440,29 @@
         "¿Necesito tiamina y por qué vía?",
         "¿Puede influir mi alimentación en estos síntomas?",
         "¿Qué ayuda hay para reducir mi consumo de alcohol?"
+      ]
+    },
+    "content": {
+      "overview": "Los criterios de Caine ayudan a reconocer la encefalopatía de Wernicke en personas con consumo crónico de alcohol. Es una urgencia causada por la falta de tiamina (vitamina B1). La tríada clásica, con alteración de los movimientos oculares, ataxia y confusión, aparece completa en una minoría de los pacientes. Por eso Caine y colaboradores propusieron en 1997 exigir solo dos de cuatro signos: déficit nutricional, alteraciones oculomotoras, disfunción cerebelosa, y alteración del estado mental o de la memoria.",
+      "interpretation": "Con dos signos o más se trata como una encefalopatía de Wernicke, sin esperar a ninguna prueba: la tiamina se da de inmediato por vía parenteral. Con menos de dos los criterios no se cumplen, pero la enfermedad no queda descartada, y ante la duda se trata igualmente, porque la tiamina es segura y el retraso puede dejar secuelas permanentes de memoria (síndrome de Korsakoff). Los criterios se definieron con 28 pacientes con diagnóstico por autopsia y se comprobaron en otros 106.",
+      "cautions": "Se estudiaron en personas con alcoholismo crónico. La encefalopatía de Wernicke aparece también con vómitos del embarazo, cirugía bariátrica, cáncer o desnutrición, y ahí los criterios están menos probados. Si hay a la vez una encefalopatía hepática, la sensibilidad bajó al 50%. La intoxicación aguda y la abstinencia pueden imitar los signos. La resonancia y los niveles de tiamina apoyan el diagnóstico, pero su normalidad no lo excluye. La tiamina debe administrarse antes o a la vez que la glucosa.",
+      "faq": [
+        {
+          "q": "¿Hay que esperar a la resonancia para tratar?",
+          "a": "No. El tratamiento con tiamina es inmediato ante la sospecha. Una resonancia normal no descarta la enfermedad."
+        },
+        {
+          "q": "¿Por qué no basta con la tríada clásica?",
+          "a": "Porque la mayoría de los pacientes no presenta los tres signos, y esperar a que aparezcan retrasa el tratamiento."
+        },
+        {
+          "q": "¿La tiamina oral es suficiente?",
+          "a": "No cuando se sospecha la encefalopatía: por boca se absorbe mal, sobre todo en personas con alcoholismo. Se usa la vía intravenosa o intramuscular."
+        },
+        {
+          "q": "¿Qué diferencia hay entre Wernicke y Korsakoff?",
+          "a": "La encefalopatía de Wernicke es la fase aguda y tratable. El síndrome de Korsakoff es la secuela, con pérdida grave de la memoria reciente."
+        }
       ]
     }
   },
@@ -4938,6 +5490,29 @@
         "¿Hay una opción por catéter para mí?",
         "¿Qué pasa si esperamos?"
       ]
+    },
+    "content": {
+      "overview": "El TRI-SCORE estima la mortalidad hospitalaria de la cirugía aislada de la válvula tricúspide en adultos con insuficiencia tricuspídea grave no congénita. Se publicó en 2022 con 466 pacientes operados en 12 centros franceses entre 2007 y 2017, con una mortalidad hospitalaria del 10%. Suma ocho datos. Valen 2 puntos los signos de insuficiencia cardíaca derecha, la furosemida ≥ 125 mg al día, el filtrado < 30 mL/min y la bilirrubina elevada. Vale 1 punto la edad ≥ 70 años, la clase NYHA III-IV, la fracción de eyección < 60% y la disfunción moderada o grave del ventrículo derecho.",
+      "interpretation": "El total va de 0 a 12. De 0 a 3 puntos el riesgo es bajo, con una mortalidad prevista del 1 al 5%; con 4 o 5, intermedio, del 8 al 14%, y con 6 o más, alto, del 22% o superior. En el estudio, la mortalidad prevista llegaba al 65% con 9 puntos o más. La escala discriminó mejor (área bajo la curva de 0,81, y 0,75 tras corregir el sesgo) que el EuroSCORE II (0,63) en estos pacientes. Ayuda a no llegar tarde: muchos de los puntos reflejan daño ya establecido del ventrículo derecho, el hígado o el riñón.",
+      "cautions": "Se derivó en una cohorte de un solo país, de tamaño moderado y con validación interna. No se aplica si la cirugía tricuspídea se combina con otra intervención valvular o coronaria, ni a la enfermedad congénita. Se diseñó para la cirugía, así que no predice el resultado de un tratamiento percutáneo. No recoge la fragilidad, las cirugías previas ni la anatomía de la válvula, que también pesan en la decisión del equipo cardíaco. Una puntuación alta no contraindica por sí sola el tratamiento.",
+      "faq": [
+        {
+          "q": "¿Qué TRI-SCORE se considera de alto riesgo?",
+          "a": "Seis puntos o más, con una mortalidad hospitalaria prevista del 22% o superior. De 4 a 5 es intermedio y de 0 a 3, bajo."
+        },
+        {
+          "q": "¿Por qué no usar el EuroSCORE II?",
+          "a": "Porque no está pensado para la cirugía tricuspídea aislada. En esta cohorte su área bajo la curva fue de 0,63, frente a 0,75-0,81 del TRI-SCORE."
+        },
+        {
+          "q": "¿Por qué cuenta la dosis de furosemida?",
+          "a": "Porque refleja la gravedad de la congestión. Necesitar 125 mg al día o más se asoció de forma independiente a la mortalidad."
+        },
+        {
+          "q": "¿Importa la causa de la insuficiencia tricuspídea?",
+          "a": "En este estudio, el mecanismo de la insuficiencia no fue un predictor independiente de mortalidad hospitalaria."
+        }
+      ]
     }
   },
   "sgarbossa": {
@@ -4957,6 +5532,29 @@
         "¿Qué ha mostrado mi ECG?",
         "¿Necesito un cateterismo urgente?",
         "¿Se repetirá el ECG?"
+      ]
+    },
+    "content": {
+      "overview": "Los criterios de Sgarbossa permiten diagnosticar un infarto agudo de miocardio en un ECG con bloqueo de rama izquierda. Se publicaron en 1996 a partir del ensayo GUSTO-1: de 26.003 pacientes norteamericanos, 131 (0,5%) tenían infarto y bloqueo de rama izquierda. Son tres criterios con distinto peso: elevación concordante del ST de 1 mm o más (5 puntos), descenso del ST de 1 mm o más en V1, V2 o V3 (3 puntos) y elevación discordante del ST de 5 mm o más (2 puntos). El total va de 0 a 10.",
+      "interpretation": "Con 3 puntos o más la regla es positiva y muy específica de infarto agudo, así que debe valorarse la reperfusión urgente. El tercer criterio, por sí solo, suma 2 puntos y no basta. En un estudio posterior con coronariografía como referencia, la regla ponderada tuvo una especificidad del 98% y una sensibilidad del 52%: si es positiva pesa mucho, pero deja escapar cerca de la mitad de las oclusiones.",
+      "cautions": "Un resultado negativo no descarta el infarto. En ese caso hay que repetir el ECG, valorar la troponina y los síntomas, y considerar los criterios modificados por Smith, más sensibles. El límite fijo de 5 mm es el punto débil: con ondas S muy profundas puede superarse sin infarto, y con complejos pequeños puede no alcanzarse aunque haya oclusión. La regla se estudió en bloqueo de rama izquierda; su uso con marcapasos ventricular es una extrapolación.",
+      "faq": [
+        {
+          "q": "¿Cuántos puntos hacen falta?",
+          "a": "Tres o más. Se alcanzan con el primer criterio (5 puntos) o con el segundo (3 puntos). La elevación discordante aislada suma solo 2."
+        },
+        {
+          "q": "¿Uso la regla original o la de Smith?",
+          "a": "La original es más específica y la de Smith, más sensible. Si la original es negativa y la sospecha se mantiene, tiene sentido aplicar la de Smith."
+        },
+        {
+          "q": "¿Qué derivaciones se miran?",
+          "a": "La elevación concordante y la discordante, en cualquier derivación. El descenso del ST solo cuenta en V1, V2 o V3."
+        },
+        {
+          "q": "¿Por qué el bloqueo de rama izquierda dificulta el diagnóstico?",
+          "a": "Porque altera la repolarización: el ST y la onda T ya se desvían en sentido contrario al QRS sin que haya isquemia, y eso puede ocultar o imitar un infarto."
+        }
       ]
     }
   },
@@ -4980,6 +5578,29 @@
         "¿Se puede ajustar mi tratamiento para que pueda hacer más cosas?",
         "¿Necesito más pruebas del corazón?",
         "¿Cuándo debo ir a urgencias?"
+      ]
+    },
+    "content": {
+      "overview": "La clasificación de la Canadian Cardiovascular Society (CCS) gradúa la angina de esfuerzo según la actividad que la desencadena. La propuso Lucien Campeau en 1976 y sigue siendo el lenguaje común para describir la limitación de un paciente con angina. Tiene cuatro clases: I, solo con esfuerzos intensos, rápidos o prolongados; II, con más de dos manzanas en llano o más de un piso, o al caminar deprisa o con frío; III, con una o dos manzanas o un piso a paso normal, y IV, con cualquier actividad, y puede aparecer en reposo.",
+      "interpretation": "Las clases I y II indican una limitación nula o ligera; la III, marcada, y la IV, incapacidad para cualquier actividad sin molestias. Una clase alta a pesar del tratamiento invita a revisar la medicación y a valorar la revascularización. Lo más importante es el cambio: una angina de inicio reciente ya en clase III, o que empeora deprisa, debe tratarse como un posible síndrome coronario agudo, igual que la angina en reposo. La CCS 4 es además una de las variables del EuroSCORE II.",
+      "cautions": "Es una valoración subjetiva: depende de cómo lo cuente el paciente y de cuánto se mueva. Quien camina poco por artrosis o por enfermedad pulmonar puede parecer menos sintomático de lo que es. No mide la extensión de la enfermedad coronaria ni predice por sí sola el pronóstico. No sirve para la disnea, que se gradúa con la NYHA, ni para el dolor torácico que no es una angina. Si el dolor dura, aparece en reposo o es distinto del habitual, hay que buscar atención urgente.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre la CCS y la NYHA?",
+          "a": "La CCS gradúa la angina y la NYHA, los síntomas de insuficiencia cardíaca, como la disnea y el cansancio. Un mismo paciente puede tener una clase distinta en cada una."
+        },
+        {
+          "q": "¿La angina CCS III es inestable?",
+          "a": "No necesariamente. Si es estable desde hace tiempo, es una angina de esfuerzo limitante. Si acaba de empezar o ha empeorado deprisa hasta la clase III, se considera inestable."
+        },
+        {
+          "q": "¿Qué es una manzana en metros?",
+          "a": "Depende de la ciudad; la definición original usa manzanas urbanas (blocks). Para el seguimiento, lo útil es preguntar siempre por el mismo recorrido."
+        },
+        {
+          "q": "¿Puede bajar la clase con tratamiento?",
+          "a": "Sí. Por eso se registra en cada visita: permite ver si los fármacos o la revascularización han mejorado los síntomas."
+        }
       ]
     }
   },
@@ -5021,6 +5642,29 @@
         "¿Tengo una infección crónica?",
         "¿Cada cuánto deben revisarme?"
       ]
+    },
+    "content": {
+      "overview": "El índice de gravedad de las bronquiectasias (BSI) estima el riesgo de muerte, ingreso y agudizaciones en adultos con bronquiectasias. Se publicó en 2014: se derivó en 608 pacientes de Edimburgo seguidos hasta cuatro años y se validó en cohortes de Dundee, Lovaina, Monza y Newcastle. Combina la edad, el IMC < 18,5 kg/m², el FEV₁, los ingresos en los dos años previos, tener tres o más agudizaciones en el año previo, la disnea, la colonización bacteriana y la extensión en la TC. El dato que más pesa, tras la edad avanzada, es el ingreso previo (5 puntos).",
+      "interpretation": "El total va de 0 a 25. De 0 a 4 puntos la enfermedad es leve; de 5 a 8, moderada, y con 9 o más, grave. En la cohorte de derivación el área bajo la curva fue de 0,80 para la mortalidad y de 0,88 para la hospitalización; en las de validación, de 0,81 a 0,84 y de 0,80 a 0,88. También separó a los pacientes según las agudizaciones y la calidad de vida. En la enfermedad leve bastan el drenaje de secreciones y el control habitual; en la grave se recomienda el seguimiento especializado.",
+      "cautions": "La disnea se puntúa con la escala MRC original, de 1 a 5, no con la mMRC, de 0 a 4: confundirlas cambia el resultado. La edad pesa mucho, así que una persona de 80 años o más parte de 6 puntos. Necesita una TC, una espirometría y cultivos de esputo con el paciente estable. No se aplica a la fibrosis quística. La puntuación refleja el riesgo, pero el tratamiento se decide por los síntomas, las agudizaciones y la microbiología.",
+      "faq": [
+        {
+          "q": "¿Qué puntuación del BSI es grave?",
+          "a": "Nueve puntos o más."
+        },
+        {
+          "q": "¿Cómo paso de la mMRC a la MRC?",
+          "a": "Sumando uno. Un grado 3 en la mMRC corresponde a un 4 en la MRC."
+        },
+        {
+          "q": "¿Si hay Pseudomonas y otra bacteria se suman los puntos?",
+          "a": "No. Se elige una sola opción y Pseudomonas aeruginosa, con 3 puntos, prevalece sobre los otros microorganismos, con 1."
+        },
+        {
+          "q": "¿En qué se diferencia de la FACED?",
+          "a": "El BSI incluye las agudizaciones y los ingresos, por lo que predice también las hospitalizaciones. La FACED es más corta y se centra en la mortalidad."
+        }
+      ]
     }
   },
   "mipi": {
@@ -5042,6 +5686,29 @@
         "¿Qué significa mi grupo de riesgo para mi tratamiento?",
         "¿Qué otras pruebas, como el Ki-67, completan el pronóstico?",
         "¿Hay ensayos clínicos adecuados para mí?"
+      ]
+    },
+    "content": {
+      "overview": "El MIPI es el índice pronóstico internacional del linfoma de células del manto. Se publicó en 2008 con 455 pacientes en estadio avanzado tratados en tres ensayos clínicos, porque los índices de otros linfomas (IPI y FLIPI) separaban mal a estos enfermos. Combina cuatro datos: la edad, el estado general (ECOG), la LDH respecto al límite normal del laboratorio y la cifra de leucocitos. La fórmula usa logaritmos, por lo que necesita una calculadora. Se aplica al diagnóstico.",
+      "interpretation": "Con un valor inferior a 5,7 el riesgo es bajo (44% de los pacientes): la mediana de supervivencia no se había alcanzado. De 5,7 a menos de 6,2 es intermedio (35%), con una mediana de 51 meses, y con 6,2 o más es alto (21%), con 29 meses. El índice orienta la conversación sobre la intensidad del tratamiento, pero la decisión depende también de la edad, las enfermedades asociadas y los síntomas. Algunos pacientes con enfermedad indolente pueden vigilarse sin tratar.",
+      "cautions": "Las supervivencias son anteriores a los inhibidores de BTK y a otros tratamientos actuales. Se desarrolló en estadios avanzados, así que aporta menos en la enfermedad localizada. No incluye la proliferación (Ki-67), que en el mismo estudio mostró un valor pronóstico adicional importante, ni las alteraciones de TP53 o la variante blastoide, que empeoran la evolución. Existe una versión simplificada por puntos (s-MIPI) y otra con el Ki-67 (MIPI-c); sus cortes no son los mismos.",
+      "faq": [
+        {
+          "q": "¿Qué valor del MIPI es de alto riesgo?",
+          "a": "6,2 o más."
+        },
+        {
+          "q": "¿En qué unidades se introducen los leucocitos?",
+          "a": "En 10⁹/L (equivale a miles por microlitro). La calculadora hace la conversión que exige la fórmula."
+        },
+        {
+          "q": "¿Cómo se introduce la LDH?",
+          "a": "Como cociente entre el valor del paciente y el límite superior normal de su laboratorio. Una LDH de 300 con un límite de 250 es 1,2."
+        },
+        {
+          "q": "¿El MIPI incluye el Ki-67?",
+          "a": "No. El MIPI-c lo combina con el Ki-67, pero esta página calcula el MIPI original."
+        }
       ]
     }
   },
@@ -5071,6 +5738,29 @@
         "¿Conviene plantear un trasplante en mi caso?",
         "¿Qué significan mis mutaciones?",
         "¿Qué tratamientos pueden aliviar mis síntomas?"
+      ]
+    },
+    "content": {
+      "overview": "El MIPSS70 estima la supervivencia en la mielofibrosis primaria en pacientes de hasta 70 años, la edad en la que se plantea un trasplante. Se publicó en 2018 con 805 pacientes de centros italianos y de la Clínica Mayo. Suma datos clínicos y genéticos. Valen 2 puntos los leucocitos > 25 × 10⁹/L, las plaquetas < 100 × 10⁹/L y tener dos o más mutaciones de alto riesgo. Vale 1 punto la hemoglobina < 10 g/dL, los blastos en sangre ≥ 2%, la fibrosis de grado ≥ 2, los síntomas constitucionales, la ausencia de CALR tipo 1 y una sola mutación de alto riesgo.",
+      "interpretation": "Con 0 o 1 punto el riesgo es bajo: supervivencia del 95% a los cinco años y mediana de 27,7 años. De 2 a 4, intermedio: 70% y 7,1 años. Con 5 o más, alto: 29% y 2,3 años. El resultado ayuda a decidir si los riesgos del trasplante de progenitores, el único tratamiento con intención curativa, compensan. En el riesgo alto conviene derivar pronto a un centro de trasplante. En el bajo suelen bastar la vigilancia o el tratamiento de los síntomas.",
+      "cautions": "Esta es la versión sin citogenética. Si se conoce el cariotipo, el MIPSS70-plus lo incorpora y distingue también un grupo de riesgo muy alto. Los genes de alto riesgo son ASXL1, EZH2, SRSF2 e IDH1/2, y se cuentan los genes mutados, no el número de mutaciones en cada uno. Para la mielofibrosis secundaria a policitemia vera o trombocitemia esencial hay un modelo propio, el MYSEC-PM. Sin estudio molecular se usan el DIPSS o el DIPSS-plus.",
+      "faq": [
+        {
+          "q": "¿Por qué la ausencia de CALR tipo 1 suma un punto?",
+          "a": "Porque la mutación de CALR tipo 1 se asocia a mejor supervivencia. Quien no la tiene, sea por JAK2, MPL, CALR tipo 2 o ninguna, tiene más riesgo."
+        },
+        {
+          "q": "¿MIPSS70 o DIPSS?",
+          "a": "El DIPSS solo usa datos clínicos y puede aplicarse en cualquier momento. El MIPSS70 añade las mutaciones y se diseñó para candidatos a trasplante."
+        },
+        {
+          "q": "¿Se puede usar por encima de los 70 años?",
+          "a": "Se construyó con pacientes de hasta 70 años. En el estudio, los modelos siguieron siendo eficaces al incluir a pacientes mayores."
+        },
+        {
+          "q": "¿Una puntuación alta significa trasplante?",
+          "a": "Significa que hay que valorarlo. La decisión depende de la edad, las enfermedades asociadas, el donante y las preferencias del paciente."
+        }
       ]
     }
   },
@@ -5111,6 +5801,29 @@
         "¿Qué signos de alarma debe vigilar mi familia?",
         "¿Durante cuánto tiempo me harán estas pruebas?"
       ]
+    },
+    "content": {
+      "overview": "La escala ICE explora en un par de minutos la función cognitiva de los pacientes que han recibido células CAR-T u otras terapias con células inmunes. La propuso el consenso de la ASTCT publicado en 2019 para detectar y graduar la neurotoxicidad, llamada ICANS. Suma 10 puntos: orientación en año, mes, ciudad y hospital (4), nombrar tres objetos (3), obedecer una orden (1), escribir una frase (1) y contar hacia atrás de 10 en 10 desde 100 (1). Se repite de forma programada durante los días de riesgo.",
+      "interpretation": "Diez puntos es lo normal. De 7 a 9 corresponde a una ICANS de grado 1; de 3 a 6, de grado 2, y de 0 a 2, de grado 3. Si el paciente no puede despertarse, el grado es 4. El grado definitivo no depende solo de esta escala: también cuentan el nivel de conciencia, las crisis epilépticas, los signos motores y el edema cerebral, y manda el dominio más grave. Una caída de la puntuación obliga a avisar al equipo de terapia celular de inmediato.",
+      "cautions": "Hace falta una puntuación basal antes de la infusión, porque el idioma, la baja escolarización, un déficit previo o la sordera pueden bajarla sin que haya neurotoxicidad. La ICANS puede empeorar en horas. Otras causas de confusión, como la infección, los fármacos, las alteraciones metabólicas o una hemorragia, deben descartarse a la vez. La escala se diseñó para adultos; en niños menores de 12 años el consenso recomienda otra prueba, la CAPD. No gradúa el síndrome de liberación de citocinas.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre ICE e ICANS?",
+          "a": "La ICE es la prueba cognitiva. La ICANS es el síndrome de neurotoxicidad, y su grado combina la ICE con otros cuatro dominios."
+        },
+        {
+          "q": "¿Cada cuánto se repite?",
+          "a": "Lo fija el protocolo de cada centro; lo habitual es al menos una vez por turno en los días de mayor riesgo, y siempre que cambie el estado del paciente."
+        },
+        {
+          "q": "¿Por qué se pide escribir una frase?",
+          "a": "Porque la alteración de la escritura puede ser un signo temprano de neurotoxicidad. Conviene que la frase sea siempre la misma y compararla con la basal."
+        },
+        {
+          "q": "¿Qué puntuación se da si el paciente está intubado?",
+          "a": "Si no puede evaluarse por la sedación, la ICE no es válida; hay que graduar con los otros dominios y anotarlo."
+        }
+      ]
     }
   },
   "chrs": {
@@ -5140,6 +5853,29 @@
         "¿Afecta esto a mi riesgo cardiovascular?",
         "¿De qué síntomas debo avisar?"
       ]
+    },
+    "content": {
+      "overview": "El CHRS estima el riesgo de que una hematopoyesis clonal progrese a una neoplasia mieloide. Se aplica a la hematopoyesis clonal de potencial indeterminado (CHIP) y a la citopenia clonal de significado incierto (CCUS), definidas por mutaciones con una fracción alélica (VAF) del 2% o más. Se publicó en 2023 con datos de 438.890 participantes sanos del UK Biobank y se comprobó en cohortes de pacientes. Combina el perfil de mutaciones, la VAF ≥ 20%, el RDW, el VCM, la presencia de citopenia y la edad ≥ 65 años.",
+      "interpretation": "Hasta 9,5 puntos el riesgo es bajo, con una incidencia de neoplasia mieloide a los 10 años del 0,67%. De 10 a 12 es intermedio, del 7,8%, y con 12,5 o más es alto, del 52,2%. El 88,4% de las personas del estudio tenía riesgo bajo y solo el 1,1%, alto. Por eso el CHRS sirve sobre todo para tranquilizar a la mayoría y concentrar el seguimiento en una minoría. En el riesgo alto se recomienda control en hematología, con hemogramas periódicos.",
+      "cautions": "El UK Biobank reúne a voluntarios relativamente sanos, por lo que el riesgo puede ser distinto en quien se estudia por una citopenia o tras una quimioterapia. En la cohorte de derivación no se pudieron valorar las mutaciones de U2AF1. El CHRS no estima el riesgo cardiovascular, que también aumenta en la hematopoyesis clonal y que conviene tratar aparte. No existe un tratamiento preventivo establecido: la puntuación orienta la vigilancia, no la medicación.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre CHIP y CCUS?",
+          "a": "En ambas hay una mutación clonal. En la CHIP el hemograma no muestra citopenias; en la CCUS sí, sin criterios de otra enfermedad hematológica, y el riesgo es mayor."
+        },
+        {
+          "q": "¿Por qué una mutación aislada de DNMT3A resta riesgo?",
+          "a": "Porque en el estudio la mutación única de DNMT3A se asoció a menos progresión que las demás, y recibe menos puntos."
+        },
+        {
+          "q": "¿Qué es la VAF?",
+          "a": "La proporción de lecturas de ADN que llevan la mutación. Una VAF del 20% o más indica un clon mayor y suma más puntos."
+        },
+        {
+          "q": "¿Puede salir una puntuación de cero?",
+          "a": "No. Cada dato parte de un valor mínimo, así que la puntuación más baja posible es 7,5."
+        }
+      ]
     }
   },
   "aplasticAnemiaSeverity": {
@@ -5163,6 +5899,29 @@
         "¿Necesito un trasplante o medicación?",
         "¿Qué debo hacer si tengo fiebre?",
         "¿Deben estudiarse mis hermanos como donantes?"
+      ]
+    },
+    "content": {
+      "overview": "Los criterios de Camitta clasifican la gravedad de la aplasia medular, una insuficiencia de la médula ósea que reduce todas las células de la sangre. Se usan desde los años setenta y se completaron en 1988 con el grupo muy grave. Requieren una médula ósea hipocelular y al menos dos de tres criterios en sangre: neutrófilos < 0,5 × 10⁹/L, plaquetas < 20 × 10⁹/L y reticulocitos bajos. La forma muy grave cumple lo mismo con neutrófilos < 0,2 × 10⁹/L. Si no se cumplen, la aplasia medular se considera no grave.",
+      "interpretation": "La gravedad marca la urgencia y el tratamiento. La forma grave y la muy grave necesitan un centro especializado sin demora: las opciones son el trasplante de un donante compatible, sobre todo en jóvenes, y la inmunosupresión. En una serie europea de 509 pacientes, la cifra de neutrófilos y la edad fueron los únicos datos previos al tratamiento con valor pronóstico; por eso se separó el grupo muy grave. En la forma no grave se controlan los hemogramas, porque puede progresar.",
+      "cautions": "Los criterios gradúan la gravedad, no hacen el diagnóstico. Antes hay que descartar otras causas de pancitopenia con médula pobre, como un síndrome mielodisplásico hipocelular, una hemoglobinuria paroxística nocturna, una anemia de Fanconi u otra insuficiencia medular hereditaria, o un fármaco. El recuento de reticulocitos depende del método: el automático da valores más altos que el manual. La fiebre con neutrófilos bajos es una urgencia, sea cual sea el grupo.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre grave y muy grave?",
+          "a": "La cifra de neutrófilos: por debajo de 0,2 × 10⁹/L es muy grave. El riesgo de infección es entonces mucho mayor."
+        },
+        {
+          "q": "¿Hace falta biopsia de médula ósea?",
+          "a": "Sí. Sin una médula hipocelular demostrada no se puede clasificar como grave, aunque los recuentos en sangre sean muy bajos."
+        },
+        {
+          "q": "¿Una aplasia medular no grave necesita tratamiento?",
+          "a": "Depende de la necesidad de transfusiones, los síntomas y la evolución. Lo decide hematología, con controles periódicos."
+        },
+        {
+          "q": "¿Cuentan los valores tras una transfusión?",
+          "a": "Las plaquetas y la hemoglobina deben valorarse sin el efecto de una transfusión reciente, porque puede ocultar la gravedad."
+        }
       ]
     }
   },
@@ -5188,6 +5947,29 @@
         "¿Hay que repetir los análisis?",
         "¿Qué debo saber si quiero quedarme embarazada?"
       ]
+    },
+    "content": {
+      "overview": "Los criterios de Sídney, o criterios de Sapporo revisados, clasifican el síndrome antifosfolípido. Se publicaron en 2006 y exigen al menos un criterio clínico y uno de laboratorio. Los clínicos son la trombosis vascular y las complicaciones del embarazo: una muerte fetal inexplicada a partir de la semana 10, un parto prematuro antes de la 34 por eclampsia, preeclampsia grave o insuficiencia placentaria, o tres o más abortos seguidos inexplicados antes de la 10. Los de laboratorio son el anticoagulante lúpico, los anticuerpos anticardiolipina y los anti-beta-2-glicoproteína I.",
+      "interpretation": "Los criterios se cumplen con un dato de cada grupo, siempre que los anticuerpos sean positivos en dos ocasiones separadas al menos 12 semanas y que no pasen más de cinco años entre la analítica y el episodio clínico. Que se cumplan apoya el diagnóstico y obliga a decidir el tratamiento antitrombótico con un especialista. Que no se cumplan no lo descarta. El riesgo no es igual en todos los casos: el anticoagulante lúpico y la positividad para los tres anticuerpos son los perfiles más preocupantes.",
+      "cautions": "Son criterios de clasificación, pensados para la investigación. En la consulta puede haber un síndrome antifosfolípido sin cumplirlos, por ejemplo con trombocitopenia, livedo o afectación valvular. Los anticuerpos pueden aparecer de forma pasajera con infecciones, y los anticoagulantes alteran la prueba del anticoagulante lúpico. En 2023 se publicaron los criterios ACR/EULAR, más específicos (99% frente a 86%) pero menos sensibles (84% frente a 99%) que los de Sídney.",
+      "faq": [
+        {
+          "q": "¿Por qué hay que repetir los anticuerpos a las 12 semanas?",
+          "a": "Porque pueden ser transitorios, por ejemplo tras una infección. Solo cuentan si persisten."
+        },
+        {
+          "q": "¿Criterios de Sídney o ACR/EULAR 2023?",
+          "a": "Los de 2023 son más específicos y se prefieren en investigación. Los de Sídney son más sensibles y siguen siendo útiles como guía."
+        },
+        {
+          "q": "¿Un anticuerpo positivo sin trombosis es un síndrome antifosfolípido?",
+          "a": "No. Hace falta un criterio clínico. Aun así, conviene valorar el riesgo y controlar los demás factores de trombosis."
+        },
+        {
+          "q": "¿Qué valor de anticardiolipina cuenta?",
+          "a": "Un título medio o alto de IgG o IgM: más de 40 unidades GPL o MPL, o por encima del percentil 99."
+        }
+      ]
     }
   },
   "cage": {
@@ -5208,6 +5990,29 @@
         "¿Mi consumo de alcohol está afectando a mi salud?",
         "¿Es seguro que deje de beber de golpe?",
         "¿Qué ayuda hay para beber menos?"
+      ]
+    },
+    "content": {
+      "overview": "El CAGE es un cuestionario de cuatro preguntas para detectar problemas con el alcohol. Lo describió Ewing en 1984 y su nombre resume las preguntas en inglés: si se ha pensado en beber menos (Cut down), si molestan las críticas de los demás (Annoyed), si se ha sentido culpa (Guilty) y si se bebe nada más levantarse para calmar los nervios o la resaca (Eye-opener). Cada respuesta afirmativa vale un punto. Es fácil de recordar y se integra en una entrevista clínica sin papel.",
+      "interpretation": "Con 2 o más respuestas afirmativas el cribado es positivo e indica un posible problema con el alcohol, que hay que valorar a fondo. Con 0 o 1 es negativo, pero no lo descarta. Una sola respuesta afirmativa merece seguir preguntando, sobre todo si es la última: beber al levantarse sugiere síntomas de abstinencia. El siguiente paso es conocer la cantidad y la frecuencia, con el AUDIT o el AUDIT-C, y explorar las consecuencias en la salud, la familia y el trabajo.",
+      "cautions": "Pregunta por toda la vida, no por el momento actual, así que puede ser positivo en alguien que dejó de beber hace años. Detecta mejor la dependencia que el consumo de riesgo: quien bebe mucho sin sentirse mal por ello puede puntuar 0. No recoge la cantidad ni los atracones. Suele funcionar peor en mujeres y en jóvenes. Las preguntas deben hacerse con un tono neutro y antes de preguntar cuánto se bebe, porque el orden influye en las respuestas.",
+      "faq": [
+        {
+          "q": "¿Qué puntuación del CAGE es positiva?",
+          "a": "Dos o más respuestas afirmativas."
+        },
+        {
+          "q": "¿Es mejor el CAGE o el AUDIT?",
+          "a": "Para detectar un consumo de riesgo, el AUDIT o el AUDIT-C. El CAGE es más corto y se centra en problemas ya establecidos."
+        },
+        {
+          "q": "¿Un CAGE de 0 significa que no hay problema?",
+          "a": "No. Conviene preguntar cuánto y con qué frecuencia se bebe, porque el cuestionario no lo recoge."
+        },
+        {
+          "q": "¿Sirve para otras drogas?",
+          "a": "Existe una versión adaptada, el CAGE-AID, que incluye otras sustancias. Esta página aplica el original, solo para alcohol."
+        }
       ]
     }
   },
@@ -5312,6 +6117,29 @@
         "¿Qué tratamiento me conviene más?",
         "¿Cuándo debería notar mejoría?",
         "¿A quién puedo llamar si empeoro o pienso en hacerme daño?"
+      ]
+    },
+    "content": {
+      "overview": "La escala de Hamilton para la depresión (HAM-D o HDRS) mide la intensidad de los síntomas en una persona con depresión ya diagnosticada. La publicó Max Hamilton en 1960 y sigue siendo una de las más usadas en los ensayos clínicos. Esta versión tiene 17 ítems: estado de ánimo, culpa, suicidio, tres de insomnio, trabajo, inhibición, agitación, ansiedad psíquica y somática, síntomas digestivos y generales, síntomas genitales, hipocondría, pérdida de peso y conciencia de enfermedad. La puntúa un profesional tras una entrevista.",
+      "interpretation": "El total va de 0 a 52. Las bandas que usa la calculadora son las habituales: 0-7, sin depresión o en remisión; 8-13, leve; 14-18, moderada; 19-22, grave, y 23 o más, muy grave. Hamilton no fijó puntos de corte, y las publicaciones usan bandas algo distintas. Lo más útil es comparar puntuaciones del mismo paciente: en los estudios se suele llamar respuesta a una reducción del 50% o más y remisión a un total de 7 o menos.",
+      "cautions": "No sirve para diagnosticar la depresión ni como cribado. El ítem de suicidio debe leerse aparte: una puntuación total baja no excluye el riesgo, y cualquier respuesta positiva obliga a explorarlo. Da mucho peso al sueño, la ansiedad y los síntomas físicos, así que una enfermedad médica o los efectos de un fármaco pueden elevarla. Recoge mal los síntomas atípicos, como dormir o comer en exceso. El resultado depende de la formación de quien entrevista.",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre la HAM-D y el PHQ-9?",
+          "a": "La HAM-D la puntúa un profesional y mide la gravedad. El PHQ-9 lo rellena el paciente y sirve también como cribado."
+        },
+        {
+          "q": "¿Puedo contestarla yo mismo?",
+          "a": "No está pensada para eso. Necesita una entrevista clínica. Si te preocupa tu estado de ánimo, el PHQ-9 es más adecuado para empezar, y conviene hablarlo con un profesional."
+        },
+        {
+          "q": "¿Por qué hay versiones de 17, 21 y 24 ítems?",
+          "a": "Porque se añadieron ítems con el tiempo. La de 17 es la más usada para la gravedad. Los totales de versiones distintas no son comparables."
+        },
+        {
+          "q": "¿Qué hago si el ítem de suicidio es positivo?",
+          "a": "Valorar el riesgo en ese momento, sea cual sea el total. Si hay peligro inmediato, hay que llamar a emergencias; en España, el 024 atiende la conducta suicida las 24 horas."
+        }
       ]
     }
   }

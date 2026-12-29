@@ -4231,6 +4231,29 @@
         "Hi ha opcions menys invasives?",
         "Es pot reduir el meu risc abans de l'operació?"
       ]
+    },
+    "content": {
+      "overview": "L'EuroSCORE II estima la probabilitat de morir a l'hospital després d'una cirurgia cardíaca major. És l'actualització del 2012 del model original, construïda amb 22.381 pacients consecutius operats en 154 hospitals de 43 països entre el maig i el juliol del 2010. Combina dades del pacient (edat, sexe, funció renal, mobilitat, diabetis amb insulina, malaltia pulmonar), del cor (classe NYHA, angina, fracció d'ejecció, infart recent, pressió pulmonar) i de la intervenció (urgència, nombre de procediments, cirurgia de l'aorta toràcica). S'utilitza abans d'operar, per informar el pacient i per comparar opcions a l'equip cardíac.",
+      "interpretation": "El resultat és un percentatge de mortalitat prevista, no una suma de punts. Com a referència, la mortalitat global de l'estudi va ser del 3,9%. La calculadora el presenta en tres franges: per sota del 4%, risc baix; del 4 al 8%, intermedi, i per sobre del 8%, alt. Aquestes franges són habituals a la literatura, però no formen part del model original. A la mostra de validació (5553 pacients) la mortalitat prevista va ser del 3,95% i l'observada del 4,18%, amb una àrea sota la corba de 0,81.",
+      "cautions": "El percentatge descriu un grup de pacients semblants, no el destí d'una persona concreta. El model es va construir amb cirurgia del 2010 i el seu ajust pot variar segons el centre i l'època. No recull la fragilitat de manera específica, més enllà de la mobilitat molt reduïda, ni altres factors poc freqüents que poden canviar la decisió. Tampoc no es va dissenyar per a procediments percutanis. Per a la cirurgia tricuspídia aïllada hi ha una escala pròpia, el TRI-SCORE, que va discriminar millor que l'EuroSCORE II a la seva cohort.",
+      "faq": [
+        {
+          "q": "Quin EuroSCORE II es considera d'alt risc?",
+          "a": "Se sol anomenar alta una mortalitat prevista superior al 8% i intermèdia la del 4 al 8%. És una convenció posterior: l'article original no defineix grups de risc, només dona el percentatge."
+        },
+        {
+          "q": "En què es diferencia de l'EuroSCORE original?",
+          "a": "Amb les dades del 2010, els models antics sobreestimaven la mortalitat: l'additiu predeia un 5,8% i el logístic un 7,57%, davant del 3,9% real. L'EuroSCORE II es va recalcular per corregir-ho i afegeix factors nous."
+        },
+        {
+          "q": "Com es mesura la funció renal a l'EuroSCORE II?",
+          "a": "Amb l'aclariment de creatinina de Cockcroft-Gault, en tres trams: més de 85, de 50 a 85 i menys de 50 mL/min. La diàlisi és una categoria a part, sigui quina sigui la creatinina."
+        },
+        {
+          "q": "L'edat suma sempre?",
+          "a": "No. Fins als 60 anys l'efecte de l'edat és el mateix; a partir d'aquí augmenta amb cada any complert."
+        }
+      ]
     }
   },
   "ipssM": {
@@ -4285,6 +4308,29 @@
         "Necessito tractament o només controls periòdics?",
         "Podria ser una opció el trasplantament?"
       ]
+    },
+    "content": {
+      "overview": "L'IPSS-M estima el pronòstic de les síndromes mielodisplàstiques (SMD) i afegeix les mutacions genètiques a les dades clàssiques. Es va publicar el 2022 a partir de 2957 pacients, en què es van estudiar 152 gens, i es va validar en 754 més del Japó. Combina l'hemoglobina, les plaquetes, els blastos a la medul·la òssia, el risc citogenètic i les mutacions de 31 gens. Les que més empitjoren el pronòstic són TP53 amb afectació múltiple, FLT3 i la duplicació parcial en tàndem de MLL (KMT2A). SF3B1 s'associa a una evolució més favorable, segons quines altres mutacions l'acompanyin.",
+      "interpretation": "El resultat és un número continu: el 0 correspon aproximadament a un pacient mitjà de la cohort, i cada punt de més duplica el risc. S'agrupa en sis categories: molt baix (−1,5 o menys), baix (fins a −0,5), moderat baix (fins a 0), moderat alt (fins a 0,5), alt (fins a 1,5) i molt alt (més d'1,5). A l'estudi, el 46% dels pacients va canviar de categoria respecte de l'IPSS-R. El grup ajuda a decidir entre un tractament dirigit a les citopènies i un altre que modifiqui la malaltia, inclòs el trasplantament.",
+      "cautions": "Aquesta calculadora tracta com a no mutat qualsevol gen sense marcar. Si un gen no s'ha estudiat, el risc pot quedar infravalorat; l'eina dels autors sí que permet indicar els valors absents. Cal fer servir dades del diagnòstic, abans del tractament. La categoria no substitueix la valoració de l'edat, les malalties associades, la càrrega transfusional i les preferències del pacient. Els resultats moleculars s'han d'interpretar en un centre amb experiència.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre l'IPSS-M i l'IPSS-R?",
+          "a": "L'IPSS-R fa servir les citopènies, els blastos i la citogenètica. L'IPSS-M hi afegeix les mutacions i va discriminar millor el pronòstic en tots els resultats clínics estudiats."
+        },
+        {
+          "q": "Puc calcular-lo si no s'han estudiat tots els gens?",
+          "a": "Sí, però amb cautela: aquí el gen no marcat compta com a no mutat. Si falten gens importants, és preferible l'eina dels autors."
+        },
+        {
+          "q": "Què vol dir TP53 multihit?",
+          "a": "Que hi ha més d'una alteració del gen, per exemple dues mutacions o una mutació amb pèrdua de l'altre al·lel. És un dels factors de pitjor pronòstic."
+        },
+        {
+          "q": "Serveix en les SMD secundàries a un tractament?",
+          "a": "Sí. L'estudi va comprovar que era aplicable tant en les SMD primàries com en les secundàries o relacionades amb tractaments previs."
+        }
+      ]
     }
   },
   "goldAbe": {
@@ -4309,6 +4355,29 @@
         "Quin inhalador em convé i el faig servir bé?",
         "Com puc prevenir les crisis?",
         "M'ajudaria la rehabilitació respiratòria?"
+      ]
+    },
+    "content": {
+      "overview": "Els grups ABE de la GOLD classifiquen les persones amb MPOC per triar el tractament inhalat inicial. Fan servir dues dades: els símptomes actuals i les exacerbacions de l'últim any. Els símptomes es consideren pocs amb mMRC 0-1 i CAT < 10, i molts amb mMRC ≥ 2 o CAT ≥ 10. El grup A té pocs símptomes i cap exacerbació; el B, més símptomes i cap exacerbació, i l'E, exacerbacions, siguin quins siguin els símptomes. La MPOC ha d'estar confirmada abans amb una espirometria.",
+      "interpretation": "Tractament inicial segons el grup: a l'A, un broncodilatador; al B, la combinació d'un beta-2 agonista i un antimuscarínic d'acció prolongada (LABA + LAMA); a l'E, LABA + LAMA, i es valora afegir un corticoide inhalat si els eosinòfils en sang són 300/µL o més. Aquesta calculadora aplica la versió del 2026, en què n'hi ha prou amb una exacerbació moderada per ser al grup E. A l'informe del 2023 en calien dues de moderades o un ingrés, de manera que alguns pacients canvien de grup, i el resultat ho avisa.",
+      "cautions": "La classificació serveix per començar el tractament, no per seguir-lo: a les revisions es decideix segons el problema que persisteixi, la dispnea o les exacerbacions. No inclou el FEV₁, que es registra a part com a grau GOLD 1 a 4. Abans d'escalar convé comprovar la tècnica inhalatòria, l'adherència i altres causes de dispnea, com la insuficiència cardíaca. Deixar de fumar, la vacunació i l'activitat física formen part del tractament en tots els grups.",
+      "faq": [
+        {
+          "q": "Què se n'ha fet, dels grups C i D?",
+          "a": "L'informe del 2023 els va unir en el grup E, perquè les exacerbacions orienten el tractament amb independència dels símptomes."
+        },
+        {
+          "q": "Què és una exacerbació moderada i què és una de greu?",
+          "a": "La moderada necessita corticoides orals, antibiòtics o tots dos, sense ingrés. La greu requereix hospitalització o atenció a urgències."
+        },
+        {
+          "q": "Faig servir l'escala mMRC o el CAT?",
+          "a": "Qualsevol de les dues. N'hi ha prou que una superi el seu llindar (mMRC ≥ 2 o CAT ≥ 10) per considerar que hi ha molts símptomes."
+        },
+        {
+          "q": "Què canvia entre GOLD 2023 i 2026?",
+          "a": "El 2026 una sola exacerbació moderada ja situa el pacient al grup E. Amb la norma del 2023 aquest pacient seria a l'A o al B."
+        }
       ]
     }
   },
@@ -4350,6 +4419,29 @@
         "Quins senyals d'alarma m'han de fer tornar?",
         "Quan em tornaran a valorar?"
       ]
+    },
+    "content": {
+      "overview": "L'índex de gravetat de la pneumònia (PSI, també anomenat escala de Fine o PORT) estima el risc de morir en 30 dies d'un adult amb pneumònia adquirida a la comunitat. Es va publicar el 1997: es va derivar amb 14.199 pacients ingressats i es va validar en 38.039 més i en 2287 pacients ingressats i ambulatoris. L'objectiu és reconèixer qui es pot tractar a casa. Parteix de l'edat en anys (10 menys en les dones) i suma punts per viure en una residència, per malalties prèvies i per alteracions de l'exploració, l'analítica i la radiografia.",
+      "interpretation": "Els punts es tradueixen en classes: fins a 70, classe I-II; de 71 a 90, III; de 91 a 130, IV, i més de 130, V. A les cohorts originals la mortalitat va ser del 0,1 al 0,4% a la classe I, del 0,6 al 0,7% a la II i del 0,9 al 2,8% a la III. Les classes I i II se solen poder tractar de manera ambulatòria; a la III es valora el domicili o una observació breu, i a la IV i la V es recomana l'ingrés. A la classe V cal valorar a més les cures intensives.",
+      "cautions": "L'edat pesa molt: una persona jove amb una pneumònia greu pot quedar en una classe baixa, i una de gran i estable, en una d'alta. Per això el PSI no s'ha de fer servir sol per decidir l'ingrés, i no està pensat per indicar l'UCI. No recull la intolerància oral, la manca de suport a casa ni les malalties poc freqüents. No s'aplica a la pneumònia hospitalària ni a infants. Aquí les classes I i II es mostren juntes, perquè la I s'assigna sense sumar punts.",
+      "faq": [
+        {
+          "q": "PSI o CURB-65?",
+          "a": "El PSI fa servir 20 dades i es va dissenyar per detectar els pacients de baix risc. El CURB-65 en fa servir cinc i és més ràpid. Tots dos orienten i cap no substitueix el judici clínic."
+        },
+        {
+          "q": "El nitrogen ureic és el mateix que la urea?",
+          "a": "No. El criteri és un nitrogen ureic (BUN) de 30 mg/dL o més. Si el laboratori informa d'urea, equival a uns 64 mg/dL."
+        },
+        {
+          "q": "Amb hipoxèmia es pot tractar a casa un pacient de classe I-II?",
+          "a": "No és prudent. Una saturació baixa aconsella l'ingrés encara que la puntuació sigui baixa."
+        },
+        {
+          "q": "Per què es resten 10 punts a les dones?",
+          "a": "Perquè a la cohort original, a la mateixa edat, el seu risc de mort era menor."
+        }
+      ]
     }
   },
   "pesi": {
@@ -4379,6 +4471,29 @@
         "Quant de temps necessitaré anticoagulació?",
         "Quins símptomes són una urgència?"
       ]
+    },
+    "content": {
+      "overview": "L'índex de gravetat de l'embòlia pulmonar (PESI) estima la mortalitat a 30 dies d'un pacient amb embòlia pulmonar aguda ja confirmada. Es va publicar el 2005 amb 15.531 altes hospitalàries de 186 hospitals de Pennsilvània i es va comprovar en 221 pacients de Suïssa i França. Parteix de l'edat en anys i suma punts per deu dades: sexe masculí, càncer, insuficiència cardíaca, malaltia pulmonar crònica, pols, pressió arterial, freqüència respiratòria, temperatura, estat mental i saturació d'oxigen. No necessita analítica ni proves d'imatge.",
+      "interpretation": "El total s'agrupa en cinc classes. Classe I (≤ 65 punts), mortalitat del 0 a l'1,6%; II (66-85), de l'1,7 al 3,5%; III (86-105), del 3,2 al 7,1%; IV (106-125), del 4,0 a l'11,4%, i V (> 125), del 10,0 al 24,5%. A les classes I i II es pot plantejar l'alta precoç o el tractament a casa si la resta de condicions hi acompanyen. De la III en endavant s'ingressa el pacient i es valoren la funció del ventricle dret i la troponina.",
+      "cautions": "No serveix per diagnosticar l'embòlia pulmonar: per a això hi ha les escales de Wells o Ginebra i l'angio-TC. Tampoc no decideix la trombòlisi, que depèn de l'estabilitat hemodinàmica: un pacient en xoc és d'alt risc sigui quina sigui la seva puntuació. L'edat pesa molt, i per això una persona gran pot quedar en una classe alta sense gravetat immediata. Abans de tractar a casa cal comprovar el risc de sagnat, la funció renal, el dolor, el suport familiar i l'accés a revisions.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre PESI i sPESI?",
+          "a": "La versió simplificada té sis dades amb un punt cadascuna. Al seu estudi va predir la mortalitat igual de bé, i és més fàcil de recordar."
+        },
+        {
+          "q": "Amb quin PESI es pot donar l'alta?",
+          "a": "Les classes I i II (fins a 85 punts) són de baix risc. L'alta depèn a més de l'hemorràgia, la saturació, les malalties associades i el suport a casa."
+        },
+        {
+          "q": "El PESI indica trombòlisi?",
+          "a": "No. La trombòlisi es planteja per la inestabilitat hemodinàmica, no per la puntuació."
+        },
+        {
+          "q": "Quina dada suma més punts?",
+          "a": "L'alteració de l'estat mental, amb 60. La segueixen el càncer i la pressió sistòlica per sota de 100 mmHg, amb 30 cadascun."
+        }
+      ]
     }
   },
   "spesi": {
@@ -4402,6 +4517,29 @@
         "Necessito més proves del cor?",
         "Quins símptomes són una urgència?"
       ]
+    },
+    "content": {
+      "overview": "La sPESI és la versió simplificada de l'índex PESI i estima la mortalitat a 30 dies en l'embòlia pulmonar aguda confirmada. Es va publicar el 2010 a partir d'una cohort espanyola de 995 pacients ambulatoris i es va validar en 7106 del registre internacional RIETE. Redueix les 11 dades originals a sis, amb un punt cadascuna: edat > 80 anys, càncer, insuficiència cardíaca o malaltia pulmonar crònica, freqüència cardíaca ≥ 110/min, pressió sistòlica < 100 mmHg i saturació < 90%. Es calcula en segons al peu del llit.",
+      "interpretation": "Només hi ha dos resultats. Amb 0 punts el risc és baix: la mortalitat a 30 dies va ser de l'1,0% a la cohort de derivació i de l'1,1% a la de validació. Amb 1 punt o més el risc és alt: 10,9% i 8,9%, respectivament. Prop d'un terç dels pacients tenia 0 punts. En aquests es pot plantejar l'alta precoç o el tractament a casa si no hi ha cap altre motiu d'ingrés. Amb 1 punt o més s'ingressa i es valoren el ventricle dret i la troponina.",
+      "cautions": "Alt risc a la sPESI no equival a embòlia d'alt risc a les guies, que exigeix inestabilitat hemodinàmica. Un sol punt, per exemple per un càncer estable, no obliga a cures intensives ni indica trombòlisi. L'escala no diagnostica l'embòlia ni mesura el risc de sagnat. Una puntuació de 0 no és suficient per a l'alta: també compten la funció renal, el dolor, la dilatació del ventricle dret, el suport a casa i la possibilitat de revisió.",
+      "faq": [
+        {
+          "q": "Què vol dir una sPESI de 0?",
+          "a": "Baix risc de mort a 30 dies, al voltant de l'1% en els dos grups estudiats. Permet plantejar el tractament a casa si es compleixen les altres condicions."
+        },
+        {
+          "q": "La insuficiència cardíaca i la MPOC sumen dos punts?",
+          "a": "No. A la versió simplificada formen una sola dada, així que juntes sumen un punt."
+        },
+        {
+          "q": "És menys precisa que la PESI completa?",
+          "a": "Al seu estudi no hi va haver diferències: l'àrea sota la corba va ser de 0,75 en totes dues."
+        },
+        {
+          "q": "Distingeix graus de risc amb 2, 3 o més punts?",
+          "a": "No es va dissenyar per a això. El tall validat separa 0 d'1 o més."
+        }
+      ]
     }
   },
   "mmrcDyspnea": {
@@ -4424,6 +4562,29 @@
         "Per què em falta l'aire?",
         "Es pot millorar el meu tractament?",
         "M'ajudaria la rehabilitació respiratòria?"
+      ]
+    },
+    "content": {
+      "overview": "L'escala mMRC (Medical Research Council modificada) mesura quant limita la dispnea la vida diària. Té cinc graus, de 0 a 4: 0, només amb exercici intens; 1, en caminar de pressa o pujar un pendent lleuger; 2, obliga a caminar més a poc a poc que la gent de la mateixa edat o a parar; 3, obliga a parar al cap d'uns 100 metres, i 4, impedeix sortir de casa o apareix en vestir-se. El pacient tria la frase que el descriu millor. S'utilitza sobretot en la MPOC, i també en altres malalties respiratòries.",
+      "interpretation": "En la MPOC, la GOLD considera que hi ha molts símptomes a partir del grau 2, i aquest llindar ajuda a triar el tractament inicial. El grau també puntua als índexs BODE i FACED. En un estudi del 1999 amb 100 pacients amb MPOC, el grau de dispnea es va relacionar amb la distància caminada, la qualitat de vida, l'ànim i l'autonomia, però no amb el FEV₁: l'escala aporta informació que l'espirometria no dona. Un augment d'un grau mereix buscar-ne la causa.",
+      "cautions": "Mesura la limitació, no la causa: la insuficiència cardíaca, l'anèmia, l'obesitat o la manca de forma física també fan pujar el grau. És poc sensible a canvis petits, perquè només té cinc esglaons. Qui ha deixat de moure's per no ofegar-se pot declarar menys dispnea de la real, així que convé preguntar què ha deixat de fer. No valora la dispnea aguda: una falta d'aire que comença de cop o apareix en repòs necessita atenció urgent.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre la MRC i la mMRC?",
+          "a": "La numeració. La MRC original va de l'1 al 5 i la modificada, del 0 al 4, amb frases gairebé iguals. Un grau 2 a la mMRC correspon a un 3 a la MRC."
+        },
+        {
+          "q": "Quin grau es considera greu?",
+          "a": "No hi ha un tall únic. En la MPOC, des del grau 2 es parla de molts símptomes. Els graus 3 i 4 suposen una limitació important."
+        },
+        {
+          "q": "Es fa servir la mMRC o el CAT?",
+          "a": "La mMRC només mesura la dispnea. El CAT recull també la tos, l'esput, el son i l'energia. La GOLD accepta qualsevol dels dos."
+        },
+        {
+          "q": "Serveix per a la insuficiència cardíaca?",
+          "a": "Pot descriure la dispnea, però en la insuficiència cardíaca s'utilitza la classe NYHA."
+        }
       ]
     }
   },
@@ -4465,6 +4626,29 @@
         "Necessito tractament o només controls periòdics?",
         "Podria ser una opció el trasplantament?"
       ]
+    },
+    "content": {
+      "overview": "L'IPSS-R és la versió revisada de l'índex pronòstic internacional per a les síndromes mielodisplàstiques (SMD). Es va publicar el 2012 amb dades de 7012 pacients de diversos països. Puntua cinc dades del diagnòstic: el grup citogenètic (0 a 4 punts), els blastos a la medul·la òssia (0 a 3), l'hemoglobina (0 a 1,5), les plaquetes (0 a 1) i els neutròfils (0 a 0,5). Respecte de l'IPSS original, distingeix cinc grups citogenètics en lloc de tres, separa millor els percentatges baixos de blastos i té en compte la profunditat de les citopènies.",
+      "interpretation": "El total va de 0 a 10 i defineix cinc categories. Molt baix (fins a 1,5 punts), amb una mediana de supervivència de 8,8 anys; baix (2 a 3), de 5,3 anys; intermedi (3,5 a 4,5), de 3,0 anys; alt (5 a 6), d'1,6 anys, i molt alt (més de 6), de 0,8 anys. En els grups de menys risc el tractament se centra en les citopènies i la qualitat de vida; en els de més risc es plantegen els hipometilants i el trasplantament, si el pacient n'és candidat.",
+      "cautions": "Les supervivències provenen de pacients que no havien rebut tractament modificador, de manera que no reflecteixen els resultats actuals. Es calcula amb dades del diagnòstic; aplicar-lo més tard exigeix prudència. No es va dissenyar per a les SMD relacionades amb quimioteràpia o radioteràpia. No inclou les mutacions: si estan disponibles, l'IPSS-M és més precís. L'edat, l'estat general, la ferritina i la LDH també van influir en la supervivència i no formen part de la puntuació.",
+      "faq": [
+        {
+          "q": "IPSS-R o IPSS-M?",
+          "a": "Si hi ha estudi molecular, l'IPSS-M discrimina millor. L'IPSS-R continua sent útil quan només es disposa de l'analítica, els blastos i el cariotip."
+        },
+        {
+          "q": "A partir de quina puntuació és d'alt risc?",
+          "a": "Des de 5 punts es parla de risc alt i per sobre de 6, de molt alt. L'intermedi, de 3,5 a 4,5, es decideix segons el pacient."
+        },
+        {
+          "q": "Què és el grup citogenètic?",
+          "a": "La classificació del cariotip de la medul·la òssia en cinc nivells, de molt bo a molt dolent. El dona l'informe de citogenètica."
+        },
+        {
+          "q": "L'edat compta a l'IPSS-R?",
+          "a": "No suma punts en aquesta calculadora. A l'estudi l'edat va influir en la supervivència, però no en la transformació a leucèmia aguda."
+        }
+      ]
     }
   },
   "killip": {
@@ -4487,6 +4671,29 @@
         "L'infart ha afectat la força del meu cor?",
         "Necessito cures intensives?",
         "De quins símptomes he d'avisar de seguida?"
+      ]
+    },
+    "content": {
+      "overview": "La classificació de Killip descriu la gravetat de la insuficiència cardíaca en l'infart agut de miocardi a partir de l'exploració física. La van publicar Killip i Kimball el 1967, amb la seva experiència de dos anys i 250 pacients en una unitat coronària. Té quatre classes: I, sense estertors ni galop per S3; II, estertors a la meitat dels camps pulmonars o menys, o S3; III, edema agut de pulmó, amb estertors a més de la meitat dels camps, i IV, xoc cardiogènic. S'assigna al peu del llit, sense proves complementàries.",
+      "interpretation": "Com més alta és la classe, pitjor és el pronòstic a curt termini. La classe I indica que no hi ha signes clínics d'insuficiència cardíaca. La II obliga a vigilar de prop i a tractar la congestió. La III i la IV són situacions d'emergència: l'edema agut de pulmó necessita tractament immediat en una unitat monitorada, i el xoc cardiogènic, cures intensives i valorar la revascularització urgent. La classe de Killip també és una de les variables de l'escala GRACE per a la síndrome coronària aguda.",
+      "cautions": "Depèn de l'exploració, de manera que pot variar entre observadors. Els estertors no sempre són d'origen cardíac: una pneumònia o una malaltia pulmonar crònica poden portar a una classe massa alta. Es va definir per a l'infart agut, no per a la insuficiència cardíaca crònica, en què s'utilitza la classe NYHA. Prové d'una època anterior a la reperfusió, i per això les xifres de mortalitat d'aleshores no són aplicables avui i aquesta pàgina no les mostra. La classe pot canviar en poques hores: convé reavaluar-la.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre Killip II i III?",
+          "a": "L'extensió dels estertors i la gravetat del quadre. A la II ocupen la meitat dels camps pulmonars o menys, o hi ha un galop per S3. A la III hi ha edema agut de pulmó, amb estertors a més de la meitat dels camps."
+        },
+        {
+          "q": "Killip i NYHA són el mateix?",
+          "a": "No. Killip classifica els signes d'insuficiència cardíaca en la fase aguda de l'infart. La NYHA gradua la limitació funcional per símptomes en la insuficiència cardíaca crònica."
+        },
+        {
+          "q": "Quan es valora la classe de Killip?",
+          "a": "En atendre l'infart, amb la primera exploració, i de nou si canvia la situació clínica. Convé anotar a quin moment correspon."
+        },
+        {
+          "q": "Què vol dir Killip IV?",
+          "a": "Xoc cardiogènic: hipotensió amb signes de mala perfusió per fallada del cor. És una emergència vital."
+        }
       ]
     }
   },
@@ -4526,6 +4733,29 @@
         "És segur que deixi de beure de cop?",
         "Quina ajuda hi ha per beure menys?"
       ]
+    },
+    "content": {
+      "overview": "L'AUDIT-C és la versió breu de l'AUDIT i detecta el consum de risc d'alcohol amb tres preguntes: amb quina freqüència es beu, quantes consumicions es prenen en un dia normal i amb quina freqüència se'n prenen sis o més en una ocasió. Cadascuna val de 0 a 4 punts. Es va validar el 1998 en pacients de consultes de medicina general per a veterans als Estats Units, i el 2003 en dones ateses en el mateix sistema. Es contesta en menys d'un minut i encaixa bé a l'atenció primària.",
+      "interpretation": "El total va de 0 a 12. El cribratge és positiu amb 4 punts o més en els homes i amb 3 o més en les dones. Un resultat positiu no és un diagnòstic: indica que cal completar la valoració, per exemple amb l'AUDIT sencer, i oferir un consell breu. A l'estudi amb dones, la sensibilitat va ser del 81% i l'especificitat del 86%. En els homes, l'AUDIT-C va detectar el consum excessiu tan bé com l'AUDIT complet (àrea sota la corba de 0,891 i 0,881).",
+      "cautions": "Depèn del que la persona explica, i és freqüent quedar-se curt. Ajuda preguntar sense jutjar i aclarir què és una consumició estàndard, que varia entre països. No recull les conseqüències del consum ni la dependència. Els estudis originals es van fer amb veterans nord-americans, amb poques dones en el primer. Durant l'embaràs no s'aplica el tall habitual: s'aconsella no beure. Qui beu molt cada dia no ho ha de deixar de cop sense ajuda mèdica, pel risc d'abstinència greu.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre AUDIT i AUDIT-C?",
+          "a": "L'AUDIT-C són les tres primeres preguntes, sobre el consum. L'AUDIT complet n'afegeix set sobre la dependència i els problemes relacionats."
+        },
+        {
+          "q": "Per què el tall és més baix en les dones?",
+          "a": "Perquè l'alcohol els causa dany amb quantitats més petites. El sexe canvia el tall, però no suma punts."
+        },
+        {
+          "q": "Què és una consumició estàndard?",
+          "a": "A Espanya equival a uns 10 grams d'alcohol: una canya de cervesa o una copa petita de vi. Una copa de licor sol comptar com a dues."
+        },
+        {
+          "q": "Un resultat positiu vol dir alcoholisme?",
+          "a": "No. Assenyala un consum de possible risc. El diagnòstic necessita una entrevista clínica."
+        }
+      ]
     }
   },
   "hcmRiskScd": {
@@ -4551,6 +4781,29 @@
         "Quins esports o esforços he d'evitar?",
         "S'han de revisar els meus familiars?"
       ]
+    },
+    "content": {
+      "overview": "L'HCM Risk-SCD estima el risc de mort sobtada a cinc anys en adults amb miocardiopatia hipertròfica. Es va publicar el 2014 amb 3675 pacients de sis centres, dels quals 198 (5%) van morir sobtadament o van rebre una descàrrega apropiada del desfibril·lador durant el seguiment. Fa servir set dades: edat, gruix parietal màxim, diàmetre de l'aurícula esquerra, gradient màxim del tracte de sortida del ventricle esquerre, antecedents familiars de mort sobtada, taquicàrdia ventricular no sostinguda i síncope de causa no aclarida. Serveix per parlar del desfibril·lador en prevenció primària.",
+      "interpretation": "El resultat és un percentatge. La guia europea del 2014 l'agrupa en tres franges: per sota del 4%, el desfibril·lador en general no està indicat; del 4% a menys del 6%, es pot considerar, i amb un 6% o més, s'hauria de considerar. A l'estudi original, per cada 16 desfibril·ladors implantats en pacients amb un risc del 4% o més se salvaria potencialment un pacient als cinc anys. La capacitat de discriminació és moderada (índex C de 0,70), de manera que el número acompanya la decisió, no la substitueix.",
+      "cautions": "No està validat en menors de 16 anys, en esportistes d'elit ni en la hipertròfia de causa metabòlica o sindròmica. No s'aplica a qui ja ha tingut una aturada cardíaca o una taquicàrdia ventricular sostinguda, que és prevenció secundària. El model perd fiabilitat en hipertròfies extremes, i per això la calculadora admet un màxim de 35 mm. Tampoc no inclou el realçament tardà a la ressonància, l'aneurisma apical ni la disfunció sistòlica, que les guies actuals també tenen en compte.",
+      "faq": [
+        {
+          "q": "Quin percentatge de l'HCM Risk-SCD indica un desfibril·lador?",
+          "a": "Cap no l'imposa. Segons la guia europea del 2014, amb un 6% o més s'hauria de considerar, i del 4% a menys del 6% es pot considerar. La decisió es pren amb el pacient i una unitat experta."
+        },
+        {
+          "q": "L'edat augmenta el risc?",
+          "a": "Al contrari: en aquest model el risc a cinc anys baixa amb l'edat, a igualtat de les altres dades."
+        },
+        {
+          "q": "Quin gradient s'ha d'introduir?",
+          "a": "El gradient màxim del tracte de sortida, en repòs o amb Valsalva, mesurat amb Doppler. Si es fa servir el de l'exercici, el model no s'aplica tal com es va dissenyar."
+        },
+        {
+          "q": "Cal repetir el càlcul?",
+          "a": "Sí. Les dades canvien amb el temps, i per això es recalcula a les revisions i quan apareix una síncope, una taquicàrdia no sostinguda o un canvi a l'ecocardiograma."
+        }
+      ]
     }
   },
   "dukeTreadmill": {
@@ -4575,6 +4828,29 @@
         "Necessito més proves del cor?",
         "Quant exercici puc fer amb seguretat?"
       ]
+    },
+    "content": {
+      "overview": "La puntuació de Duke resumeix el pronòstic d'una prova d'esforç en cinta en persones amb sospita de malaltia coronària. Combina tres dades: els minuts d'exercici amb protocol de Bruce, la desviació màxima del segment ST en mil·límetres i l'angina durant la prova (0, cap; 1, no limitant; 2, obliga a parar). La fórmula és: minuts − 5 × desviació de l'ST − 4 × índex d'angina. L'estudi del 1991 la va comprovar en 613 pacients ambulatoris consecutius, després d'haver-se creat amb pacients ingressats.",
+      "interpretation": "Una puntuació alta és bon senyal. Amb +5 o més el risc és baix: prop de dos terços dels pacients eren en aquest grup i el 99% continuava viu als quatre anys. Per sota de −10 el risc és alt: era el 4% dels pacients, amb una supervivència del 79% als quatre anys. Entre tots dos valors el risc és intermedi i sol caldre una altra prova segons la clínica. A l'estudi, les puntuacions anaven de −25 a +15 i predeien millor el pronòstic que les dades clíniques.",
+      "cautions": "Cal un ECG basal interpretable: amb bloqueig de branca esquerra, marcapassos, preexcitació o descens previ de l'ST, la desviació de l'ST no és fiable. Els minuts corresponen al protocol de Bruce; amb un altre protocol s'han de convertir. La puntuació estima el pronòstic, no confirma ni descarta lesions coronàries. Es va desenvolupar abans dels tractaments actuals i pot funcionar d'una altra manera en persones grans o amb poca capacitat per caminar per altres motius.",
+      "faq": [
+        {
+          "q": "Quina puntuació de Duke és normal?",
+          "a": "Amb +5 o més es considera de baix risc. S'aconsegueix amb un exercici prolongat, sense angina i amb poca o cap desviació de l'ST."
+        },
+        {
+          "q": "Es compta l'ascens o el descens de l'ST?",
+          "a": "La fórmula fa servir la desviació màxima durant l'exercici o la recuperació, en mil·límetres i en valor positiu."
+        },
+        {
+          "q": "Què faig amb una puntuació intermèdia?",
+          "a": "Entre −10 i menys de +5 la prova no és suficient per decidir. L'habitual és completar l'estudi amb una prova d'imatge, segons els símptomes i el risc del pacient."
+        },
+        {
+          "q": "Serveix amb la bicicleta?",
+          "a": "La puntuació es va dissenyar amb cinta i protocol de Bruce. Els minuts en bicicleta no són equivalents, així que no s'ha d'aplicar directament."
+        }
+      ]
     }
   },
   "sgarbossaSmith": {
@@ -4595,6 +4871,29 @@
         "Necessito un cateterisme urgent?",
         "Es repetirà l'ECG?"
       ]
+    },
+    "content": {
+      "overview": "Els criteris de Sgarbossa modificats per Smith ajuden a reconèixer una oclusió coronària aguda quan l'ECG mostra un bloqueig de branca esquerra, que per si mateix altera el segment ST. Es van publicar el 2012 i conserven els dos primers criteris originals: elevació concordant de l'ST d'1 mm o més, i descens de l'ST d'1 mm o més a V1, V2 o V3. Canvien el tercer: en lloc d'exigir 5 mm d'elevació discordant, comparen aquesta elevació amb la profunditat de l'ona S (quocient ST/S de −0,25 o més negatiu).",
+      "interpretation": "La regla no pondera els criteris: n'hi ha prou amb un per considerar-la positiva, i aleshores s'ha de valorar la reperfusió urgent. A l'estudi (33 ECG amb oclusió i 129 controls) la sensibilitat va ser del 91% i l'especificitat del 90%, amb un quocient de probabilitat positiu de 9,0 i negatiu de 0,1. La regla original ponderada va tenir una sensibilitat del 52% i una especificitat del 98%. La versió de Smith detecta més oclusions a canvi d'alguns falsos positius més.",
+      "cautions": "El nombre d'oclusions estudiades va ser petit, i per això els intervals de confiança són amplis. Un resultat negatiu no descarta l'infart: cal repetir l'ECG i valorar-lo juntament amb els símptomes i la troponina. La mesura és delicada: l'ST es mesura respecte del segment PR, i el quocient només es calcula si l'elevació discordant és d'almenys 1 mm. Si el pacient està inestable o el dolor persisteix amb sospita alta, la decisió no ha d'esperar que es compleixin els criteris.",
+      "faq": [
+        {
+          "q": "Com es calcula el quocient ST/S?",
+          "a": "Es divideix l'elevació de l'ST per la profunditat de l'ona S a la mateixa derivació. Amb 3 mm d'elevació i una S de 10 mm, el quocient és −0,30 i el criteri es compleix."
+        },
+        {
+          "q": "Què vol dir concordant i discordant?",
+          "a": "Concordant és que l'ST es desvia en la mateixa direcció que el QRS; discordant, en la contrària. En el bloqueig de branca esquerra el que s'espera és una discordança moderada."
+        },
+        {
+          "q": "És millor que la regla original de Sgarbossa?",
+          "a": "Al seu estudi va ser més sensible (91% davant del 52%) i globalment més exacta, però menys específica que la versió ponderada (90% davant del 98%)."
+        },
+        {
+          "q": "Un bloqueig de branca esquerra nou equival a un infart?",
+          "a": "No per si sol. Per això s'utilitzen aquests criteris, juntament amb la clínica, per decidir qui necessita una coronariografia urgent."
+        }
+      ]
     }
   },
   "ankleBrachialIndex": {
@@ -4614,6 +4913,29 @@
         "Tinc un problema de circulació a les cames?",
         "Necessito una altra prova, com una ecografia?",
         "Què puc fer per millorar la circulació?"
+      ]
+    },
+    "content": {
+      "overview": "L'índex turmell-braç (ITB) compara la pressió sistòlica del turmell amb la del braç per detectar malaltia arterial perifèrica a les cames. Es calcula per separat a cada cama: la pressió més alta del turmell (artèria pèdia o tibial posterior) dividida per la pressió braquial més alta dels dos braços. És una prova senzilla i no invasiva, que es fa en repòs amb un maneguet i un Doppler. Està indicada quan hi ha claudicació, úlceres que no curen, polsos febles o un risc cardiovascular que ho aconselli.",
+      "interpretation": "Un ITB de 0,90 o menys és compatible amb malaltia arterial perifèrica en aquella cama. De 0,91 a 0,99 és limítrof; d'1,00 a 1,40, normal, i per sobre d'1,40 indica artèries no compressibles. Aquest darrer resultat no és tranquil·litzador: la rigidesa de la paret eleva artificialment la pressió del turmell i pot amagar una obstrucció, i per això es recorre a l'índex dit-braç. Si l'ITB és normal o limítrof però els símptomes hi encaixen, es pot repetir després de l'exercici.",
+      "cautions": "Les artèries calcificades són freqüents en la diabetis, la malaltia renal crònica i l'edat avançada, i limiten la fiabilitat de l'ITB. El resultat depèn de la tècnica: el pacient ha d'estar estirat i en repòs, amb un maneguet de la mida adequada. No localitza la lesió ni indica per si sol una intervenció. Davant de dolor en repòs, fredor, pal·lidesa o pèrdua sobtada de sensibilitat o força a la cama, cal descartar una isquèmia aguda sense esperar aquesta prova.",
+      "faq": [
+        {
+          "q": "Quin és el valor normal de l'índex turmell-braç?",
+          "a": "D'1,00 a 1,40. Entre 0,91 i 0,99 és limítrof, i amb 0,90 o menys és anormal."
+        },
+        {
+          "q": "Què vol dir un ITB superior a 1,40?",
+          "a": "Que les artèries del turmell no es deixen comprimir, gairebé sempre per calcificació. No descarta la malaltia arterial; l'índex dit-braç sol donar la resposta."
+        },
+        {
+          "q": "Quin braç i quina artèria del turmell es fan servir?",
+          "a": "El braç amb la pressió sistòlica més alta i, a cada turmell, la més alta entre la pèdia i la tibial posterior."
+        },
+        {
+          "q": "Un ITB baix indica només un problema de les cames?",
+          "a": "No. La malaltia arterial perifèrica és una forma d'aterosclerosi i sol anar acompanyada de més risc d'infart i ictus, de manera que obliga a revisar tots els factors de risc."
+        }
       ]
     }
   },
@@ -4636,6 +4958,29 @@
         "Què està causant el líquid?",
         "Necessito més proves?",
         "Cal drenar el líquid?"
+      ]
+    },
+    "content": {
+      "overview": "Els criteris de Light distingeixen si un vessament pleural és un exsudat o un transsudat. Els van publicar Light i col·laboradors el 1972 i continuen sent el primer pas en analitzar el líquid d'una toracocentesi. Comparen el líquid amb una mostra de sang obtinguda gairebé alhora. Són tres: quocient de proteïnes pleura/sèrum > 0,5; quocient de LDH pleura/sèrum > 0,6, i LDH pleural per sobre de dos terços del límit superior normal de la LDH sèrica del laboratori.",
+      "interpretation": "N'hi ha prou que se'n compleixi un per considerar-lo exsudat; si no se'n compleix cap, és un transsudat. El transsudat orienta cap a un problema de pressions, com la insuficiència cardíaca, la cirrosi o la síndrome nefròtica, i es tracta la malaltia de base. L'exsudat indica una pleura inflamada o infiltrada i obliga a buscar-ne la causa: infecció, càncer, tuberculosi, embòlia pulmonar o malaltia autoimmunitària, entre d'altres. Aleshores es completen el pH, la glucosa, el recompte cel·lular, els cultius i la citologia.",
+      "cautions": "Són molt sensibles per a l'exsudat, a costa de classificar malament alguns transsudats, sobretot en pacients amb insuficiència cardíaca que prenen diürètics. Si la clínica apunta a insuficiència cardíaca i els criteris es compleixen per poc, ajuden el gradient d'albúmina entre sèrum i líquid o el NT-proBNP. La punció traumàtica o l'hemòlisi poden elevar la LDH. Els criteris no diuen la causa ni descarten un càncer, i no substitueixen la resta de l'estudi del líquid.",
+      "faq": [
+        {
+          "q": "Quants criteris de Light calen per a un exsudat?",
+          "a": "Un dels tres. Per parlar de transsudat no se n'ha de complir cap."
+        },
+        {
+          "q": "Què faig si només es compleix un criteri per poc?",
+          "a": "Contrastar-lo amb la clínica. En un pacient amb insuficiència cardíaca i diürètics pot ser un fals exsudat; el gradient d'albúmina ajuda a aclarir-ho."
+        },
+        {
+          "q": "Per què demana el límit superior de la LDH?",
+          "a": "Perquè cada laboratori té el seu rang. El tercer criteri compara la LDH del líquid amb dos terços d'aquest límit, no amb un número fix."
+        },
+        {
+          "q": "Cal extreure sang el mateix dia?",
+          "a": "Sí. Dos dels tres criteris comparen el líquid amb el sèrum, així que les dues mostres han de ser pràcticament simultànies."
+        }
       ]
     }
   },
@@ -4664,6 +5009,29 @@
         "Necessito cures intensives?",
         "Quines proves buscaran la causa?",
         "Com em controlaran?"
+      ]
+    },
+    "content": {
+      "overview": "Els criteris de l'ATS i la IDSA defineixen quan una pneumònia adquirida a la comunitat és greu en un adult. Provenen de la guia del 2007 i la del 2019 els manté. Hi ha dos criteris majors: el xoc sèptic que necessita vasopressors i la insuficiència respiratòria amb ventilació mecànica. Els menors són nou: freqüència respiratòria ≥ 30/min, PaO₂/FiO₂ ≤ 250, infiltrats multilobars, confusió, nitrogen ureic ≥ 20 mg/dL, leucopènia, trombocitopènia, hipotèrmia i hipotensió que requereix fluïdoteràpia intensiva.",
+      "interpretation": "La pneumònia és greu amb un criteri major o amb tres o més de menors. Un criteri major obliga a cures intensives. Amb tres de menors cal valorar seriosament una unitat d'intensius o de semicrítics, encara que el pacient sembli estable. La classificació influeix també en el tractament: en la pneumònia greu s'amplien els estudis microbiològics i la pauta antibiòtica inicial. El número que mostra la calculadora compta només els criteris menors; un criteri major és suficient per si mateix i el resultat ho indica.",
+      "cautions": "No és una escala de mortalitat: per decidir entre el domicili i l'ingrés s'utilitzen el PSI o el CURB-65. Els criteris menors pesen tots igual, encara que a la pràctica no tots anuncien el mateix deteriorament. La leucopènia només compta si es deu a la infecció, no a la quimioteràpia. Es van dissenyar per a adults immunocompetents. No complir-los en arribar no garanteix una bona evolució: convé reavaluar el pacient en les primeres hores.",
+      "faq": [
+        {
+          "q": "Quants criteris defineixen una pneumònia greu?",
+          "a": "Un de major o tres de menors."
+        },
+        {
+          "q": "Quina diferència hi ha amb el CURB-65?",
+          "a": "El CURB-65 estima la mortalitat i ajuda a decidir l'ingrés. Els criteris ATS/IDSA identifiquen qui pot necessitar cures intensives."
+        },
+        {
+          "q": "El nitrogen ureic de 20 mg/dL a quanta urea equival?",
+          "a": "A uns 43 mg/dL d'urea. Cal comprovar quin dels dos valors informa el laboratori."
+        },
+        {
+          "q": "Compta la ventilació no invasiva?",
+          "a": "El criteri major es refereix a la ventilació mecànica. A la guia del 2007, la necessitat de ventilació no invasiva pot substituir el criteri menor de freqüència respiratòria o de PaO₂/FiO₂."
+        }
       ]
     }
   },
@@ -4701,6 +5069,29 @@
         "Com puc frenar la malaltia?",
         "Quan s'ha de repetir?"
       ]
+    },
+    "content": {
+      "overview": "L'índex BODE estima el pronòstic de la MPOC combinant quatre aspectes: l'índex de massa corporal (B), l'obstrucció mesurada pel FEV₁ (O), la dispnea a l'escala mMRC (D) i la capacitat d'exercici a la prova de marxa de sis minuts (E). Es va publicar el 2004: es va construir amb 207 pacients i es va validar en 625 més. Va néixer perquè el FEV₁ per si sol no reflecteix les conseqüències de la MPOC fora del pulmó. L'IMC suma fins a 1 punt i els altres tres, fins a 3 cadascun.",
+      "interpretation": "El total va de 0 a 10, i com més alt, més gran és el risc de mort. S'agrupa en quartils: 0-2, 3-4, 5-6 i 7-10. A la validació, cada punt de més va augmentar un 34% el risc de morir per qualsevol causa (raó de riscos d'1,34) i un 62% el de morir per causa respiratòria (1,62). Va predir la mortalitat millor que el FEV₁ (estadístic C de 0,74 davant de 0,65). Els valors alts aconsellen rehabilitació, revisió per pneumologia i, si escau, valorar el trasplantament.",
+      "cautions": "Necessita una prova de marxa de sis minuts ben feta, que no sempre està disponible. S'ha de calcular amb el pacient estable, no durant una exacerbació. La dispnea i la marxa poden empitjorar per altres causes, com la insuficiència cardíaca o l'artrosi. A la cohort original predominaven els homes. No inclou les exacerbacions, que avui se sap que pesen en el pronòstic, i no serveix per triar l'inhalador: per a això s'utilitzen els grups ABE de la GOLD.",
+      "faq": [
+        {
+          "q": "Què vol dir un BODE de 7 o més?",
+          "a": "És el quartil de més risc de mort. Obliga a optimitzar el tractament i, si el pacient n'és candidat, a plantejar la derivació per a trasplantament pulmonar."
+        },
+        {
+          "q": "Per què un IMC baix suma punts?",
+          "a": "Perquè la pèrdua de pes i de múscul en la MPOC s'associa a pitjor pronòstic. Amb 21 kg/m² o menys se suma 1 punt."
+        },
+        {
+          "q": "Pot millorar el BODE?",
+          "a": "Sí. La dispnea i la distància caminada poden millorar amb la rehabilitació respiratòria, i amb elles la puntuació."
+        },
+        {
+          "q": "Hi ha alternativa si no puc fer la prova de marxa?",
+          "a": "Hi ha variants que la substitueixen, per exemple per les exacerbacions (BODEx). Tenen els seus propis punts i aquesta calculadora no les aplica."
+        }
+      ]
     }
   },
   "faced": {
@@ -4723,6 +5114,29 @@
         "Tinc una infecció crònica?",
         "Com puc eliminar millor el moc?",
         "Quan he de repetir les proves?"
+      ]
+    },
+    "content": {
+      "overview": "L'escala FACED mesura la gravetat de les bronquièctasis no degudes a fibrosi quística segons el pronòstic. Es va publicar el 2014 a partir d'un estudi multicèntric amb 819 pacients: 397 per construir-la i 422 per validar-la, amb la mortalitat a cinc anys com a referència. El nom recull les cinc dades en anglès: FEV₁ < 50% (2 punts), edat ≥ 70 anys (2 punts), colonització crònica per Pseudomonas aeruginosa (1 punt), extensió a tres o més lòbuls (1 punt) i dispnea de grau 3-4 (1 punt).",
+      "interpretation": "El total va de 0 a 7. De 0 a 2 punts les bronquièctasis són lleus; de 3 a 4, moderades, i de 5 a 7, greus, el grup amb més mortalitat a cinc anys. Amb un resultat moderat convé revisar el drenatge de les secrecions, la microbiologia de l'esput i les aguditzacions. Amb un de greu es recomana el seguiment en una consulta especialitzada. La puntuació es fa servir juntament amb els símptomes, perquè dos pacients amb els mateixos punts poden tenir necessitats molt diferents.",
+      "cautions": "Es va dissenyar per predir la mortalitat, no les aguditzacions ni els ingressos, que no formen part de les seves dades. Un pacient jove amb infeccions freqüents pot tenir una puntuació baixa i una malaltia molt molesta; per a això és més complet l'índex BSI. Necessita una TC d'alta resolució, una espirometria i cultius d'esput. No s'aplica a la fibrosi quística. La puntuació baixa no justifica espaiar les revisions si hi ha símptomes o aguditzacions.",
+      "faq": [
+        {
+          "q": "FACED o BSI?",
+          "a": "La FACED és més curta i prediu la mortalitat. El BSI inclou els ingressos i les aguditzacions prèvies, i prediu també les hospitalitzacions."
+        },
+        {
+          "q": "Què és la colonització crònica per Pseudomonas?",
+          "a": "L'aïllament repetit del bacteri a l'esput amb el pacient estable, no un cultiu positiu aïllat durant una infecció."
+        },
+        {
+          "q": "La língula compta com un lòbul?",
+          "a": "En radiologia se sol comptar com un lòbul a part. L'important és fer servir sempre el mateix criteri i seguir l'informe de la TC."
+        },
+        {
+          "q": "Quina puntuació és greu?",
+          "a": "De 5 a 7 punts."
+        }
       ]
     }
   },
@@ -4747,6 +5161,29 @@
         "Què significa el meu grup de risc en el meu cas?",
         "Quins símptomes he de comunicar entre visites?"
       ]
+    },
+    "content": {
+      "overview": "El FLIPI és l'índex pronòstic internacional del limfoma fol·licular. Es va publicar el 2004 amb 4167 pacients diagnosticats entre el 1985 i el 1992 i es va comprovar en 919 més. Suma un punt per cadascun d'aquests cinc factors al diagnòstic: edat > 60 anys, estadi III o IV d'Ann Arbor, hemoglobina < 12 g/dL, més de quatre àrees ganglionars afectades i LDH per sobre del normal. Es va crear perquè l'índex dels limfomes agressius (IPI) separava pitjor els pacients amb limfoma fol·licular.",
+      "interpretation": "Amb 0 o 1 factor el risc és baix (36% dels pacients de l'estudi); amb 2, intermedi (37%), amb un risc de mort 2,3 vegades més gran que el grup baix, i amb 3 o més, alt (27%), amb un risc 4,3 vegades més gran. El FLIPI situa el pronòstic, no indica quan tractar. En el limfoma fol·licular es pot vigilar sense tractament un pacient asimptomàtic amb poca massa tumoral, encara que el seu índex sigui alt. La decisió depèn dels símptomes, les citopènies i el volum de la malaltia.",
+      "cautions": "Es va construir abans que es generalitzés el rituximab, i per això les supervivències actuals són millors, tot i que l'ordre dels grups es manté. Cal comptar les àrees ganglionars amb el mapa propi del FLIPI, que no coincideix amb les regions d'Ann Arbor. No serveix per a altres limfomes ni quan hi ha transformació a un limfoma agressiu. Hi ha índexs posteriors, com el FLIPI-2 o l'm7-FLIPI, amb dades diferents que no són intercanviables.",
+      "faq": [
+        {
+          "q": "Un FLIPI alt obliga a tractar?",
+          "a": "No. Indica pitjor pronòstic, però el tractament s'inicia pels símptomes o la càrrega tumoral."
+        },
+        {
+          "q": "Com es compten les àrees ganglionars?",
+          "a": "Amb l'esquema del FLIPI, que defineix àrees cervicals, axil·lars, mediastíniques, mesentèriques, paraaòrtiques i inguinals, entre d'altres. Suma si n'hi ha més de quatre."
+        },
+        {
+          "q": "Quina diferència hi ha amb l'IPI?",
+          "a": "L'IPI es va dissenyar per a limfomes agressius. El FLIPI canvia l'estat general i l'afectació extraganglionar per l'hemoglobina i el nombre d'àrees ganglionars."
+        },
+        {
+          "q": "Es pot calcular en una recaiguda?",
+          "a": "Es va dissenyar per al moment del diagnòstic. En la recaiguda pesen més el temps des del tractament anterior i la resposta obtinguda."
+        }
+      ]
     }
   },
   "cllIpi": {
@@ -4770,6 +5207,29 @@
         "Què signifiquen les meves proves genètiques per al tractament?",
         "Quins símptomes he de comunicar entre visites?"
       ]
+    },
+    "content": {
+      "overview": "El CLL-IPI és l'índex pronòstic internacional de la leucèmia limfocítica crònica (LLC). Es va publicar el 2016 amb les dades individuals de 3472 pacients sense tractament previ, procedents de vuit assajos de fase 3, i es va validar en dues cohorts externes de 838 i 416 pacients. Combina cinc factors amb pes diferent: alteració de TP53, per del(17p) o mutació (4 punts); IGHV no mutat (2); beta-2 microglobulina > 3,5 mg/L (2); estadi Binet B-C o Rai I-IV (1), i edat > 65 anys (1).",
+      "interpretation": "El total va de 0 a 10. Risc baix (0-1), amb una supervivència als cinc anys del 93,2%; intermedi (2-3), del 79,3%; alt (4-6), del 63,3%, i molt alt (7-10), del 23,3%. L'índex no indica quan començar el tractament: un pacient asimptomàtic en estadi inicial es vigila, encara que el seu risc sigui alt. Quan s'ha de tractar, TP53 i IGHV sí que condicionen l'elecció, perquè la quimioimmunoteràpia funciona malament si TP53 està alterat.",
+      "cautions": "Les supervivències provenen d'assajos anteriors als inhibidors de BTK i de BCL-2. Amb aquests fàrmacs el pronòstic ha millorat, sobretot en els grups de més risc, i les xifres no s'han de traslladar a un pacient actual. L'estat de TP53 pot canviar amb el temps, i per això es repeteix abans de cada línia de tractament. L'IGHV, en canvi, no varia. Si falta algun dels dos resultats, la puntuació no és fiable.",
+      "faq": [
+        {
+          "q": "Un CLL-IPI alt obliga a tractar?",
+          "a": "No. Es tracta quan hi ha malaltia activa: símptomes, citopènies per infiltració o creixement ràpid, entre altres criteris."
+        },
+        {
+          "q": "L'IGHV no mutat és bo o dolent?",
+          "a": "És un factor desfavorable i suma 2 punts. L'IGHV mutat s'associa a una malaltia més lenta."
+        },
+        {
+          "q": "N'hi ha prou amb la FISH per valorar TP53?",
+          "a": "No. La FISH detecta la del(17p), però hi ha mutacions de TP53 sense deleció. Cal també la seqüenciació."
+        },
+        {
+          "q": "Continua sent útil amb els tractaments dirigits?",
+          "a": "Serveix per ordenar el risc i comparar pacients, però les supervivències publicades són anteriors a aquests fàrmacs."
+        }
+      ]
     }
   },
   "ipsetThrombosis": {
@@ -4790,6 +5250,29 @@
         "Necessito aspirina o un fàrmac per abaixar les plaquetes?",
         "Quins factors de risc cardiovascular he de controlar?",
         "Quins símptomes de trombosi requereixen atenció urgent?"
+      ]
+    },
+    "content": {
+      "overview": "L'IPSET-thrombosis revisat estima el risc de trombosi en la trombocitèmia essencial, la complicació que més en condiciona el tractament. La revisió es va publicar el 2015 amb 1019 pacients diagnosticats segons l'OMS. Fa servir tres dades: trombosi prèvia, edat > 60 anys i mutació de JAK2 (V617F). No suma punts, sinó que ordena els pacients en quatre grups. Es calcula al diagnòstic i de nou quan canvia alguna de les dades, per exemple en complir els 60 anys.",
+      "interpretation": "Risc molt baix: sense trombosi prèvia, 60 anys o menys i JAK2 no mutat. Baix: el mateix, però amb JAK2 mutat. Intermedi: més de 60 anys, sense trombosi i amb JAK2 no mutat. Alt: trombosi prèvia, o més de 60 anys amb JAK2 mutat. En el risc molt baix els autors no insisteixen en l'aspirina si no hi ha factors cardiovasculars. En el baix se sol considerar a dosis baixes. En l'alt es planteja el tractament citoreductor juntament amb l'antitrombòtic, amb hematologia.",
+      "cautions": "El grup no té en compte el recompte de plaquetes: una trombocitosi extrema augmenta sobretot el risc de sagnat, perquè pot anar acompanyada d'una síndrome de Von Willebrand adquirida, que convé descartar abans de donar aspirina. Els factors cardiovasculars (tabac, hipertensió, diabetis, colesterol) no canvien el grup, però sí la decisió, i cal tractar-los. No s'aplica a la policitèmia vera ni a la mielofibrosi, i no estima el risc de progressió.",
+      "faq": [
+        {
+          "q": "Què canvia respecte de l'IPSET original?",
+          "a": "L'original sumava punts i incloïa els factors cardiovasculars. La revisió fa servir només trombosi, edat i JAK2, i separa un grup de risc molt baix."
+        },
+        {
+          "q": "Tots els pacients necessiten aspirina?",
+          "a": "No. En el risc molt baix sense factors cardiovasculars pot no ser necessària. En la resta de grups es valora segons el sagnat i els altres riscos."
+        },
+        {
+          "q": "I si hi ha mutació de CALR en lloc de JAK2?",
+          "a": "Es marca JAK2 com a no mutat. La mutació de CALR no suma en aquest índex."
+        },
+        {
+          "q": "Un nombre molt alt de plaquetes vol dir més trombosi?",
+          "a": "No de manera directa. Per sobre de xifres extremes preocupa més el sagnat, i és un altre motiu per valorar el tractament."
+        }
       ]
     }
   },
@@ -4816,6 +5299,29 @@
         "Tinc un mieloma o una fase prèvia?",
         "Necessito tractament ara?",
         "De quins símptomes he d'avisar de seguida?"
+      ]
+    },
+    "content": {
+      "overview": "Els criteris SLiM-CRAB de l'International Myeloma Working Group defineixen el mieloma múltiple. La versió del 2014 exigeix un requisit, cèl·lules plasmàtiques clonals a la medul·la òssia ≥ 10% o un plasmocitoma demostrat per biòpsia, i almenys un esdeveniment definitori. CRAB reuneix el dany d'òrgans: calci alt, insuficiència renal, anèmia i lesions òssies. SLiM hi afegeix tres biomarcadors: cèl·lules plasmàtiques ≥ 60%, quocient de cadenes lleugeres lliures afectada/no afectada ≥ 100 i més d'una lesió focal a la ressonància.",
+      "interpretation": "Si es compleixen el requisit i un esdeveniment, el diagnòstic és mieloma múltiple i està indicat valorar el tractament, encara que el pacient no tingui símptomes. Els biomarcadors SLiM es van incorporar perquè anuncien un dany d'òrgans gairebé inevitable, i esperar podia ser perjudicial. Si es compleix el requisit sense cap esdeveniment, cal pensar en un mieloma quiescent o en un plasmocitoma solitari. El número que mostra la calculadora compta els esdeveniments; no mesura la gravetat, per a la qual es fan servir l'ISS o l'R-ISS.",
+      "cautions": "Les dades CRAB només compten si es deuen a la malaltia de cèl·lules plasmàtiques. En una persona gran, l'anèmia o la insuficiència renal poden tenir una altra causa, i cal buscar-la. El quocient de cadenes lleugeres exigeix a més que la cadena afectada arribi a 100 mg/L. Les lesions òssies es busquen amb TC, PET-TC o ressonància, perquè la radiografia simple en deixa escapar moltes. Els criteris no s'apliquen a l'amiloïdosi AL ni a la macroglobulinèmia de Waldenström.",
+      "faq": [
+        {
+          "q": "Què volen dir les sigles SLiM-CRAB?",
+          "a": "SLiM: cèl·lules plasmàtiques ≥ 60% (sixty), cadenes lleugeres (light chains) i ressonància (MRI). CRAB: calci, ronyó (renal), anèmia i os (bone)."
+        },
+        {
+          "q": "Es pot tenir mieloma sense símptomes?",
+          "a": "Sí. Des del 2014 n'hi ha prou amb un biomarcador SLiM, a més del requisit, per al diagnòstic."
+        },
+        {
+          "q": "Quina diferència hi ha amb el mieloma quiescent?",
+          "a": "En el quiescent hi ha prou cèl·lules plasmàtiques clonals o component monoclonal, però cap esdeveniment definitori. Es vigila de prop."
+        },
+        {
+          "q": "I si les cèl·lules plasmàtiques són menys del 10%?",
+          "a": "Sense plasmocitoma, no es compleix el requisit. Cal considerar una gammapatia monoclonal de significat incert o una altra causa de les alteracions."
+        }
       ]
     }
   },
@@ -4891,6 +5397,29 @@
         "És segur que deixi de beure de cop?",
         "Quina ajuda hi ha per beure menys?"
       ]
+    },
+    "content": {
+      "overview": "L'AUDIT és el qüestionari de l'OMS per detectar el consum d'alcohol de risc o perjudicial. Es va publicar el 1993 a partir d'un projecte en sis països amb 1888 persones ateses en centres d'atenció primària. Té deu preguntes: tres sobre el consum, tres sobre la dependència i quatre sobre les conseqüències. Cadascuna val de 0 a 4 punts, amb un màxim de 40. El pot omplir la mateixa persona o el professional a l'entrevista, i es respon en pocs minuts.",
+      "interpretation": "Amb 8 punts o més es considera que hi ha un consum de risc. A l'estudi original, el 92% de les persones amb consum de risc o perjudicial tenia 8 o més, i el 94% de les que no en tenien, menys de 8. L'OMS proposa quatre zones: 0-7, educació sobre l'alcohol; 8-15, consell simple per reduir-lo; 16-19, consell més teràpia breu i seguiment, i 20-40, derivació a un especialista per valorar una possible dependència.",
+      "cautions": "És un cribratge, no un diagnòstic: la dependència es confirma amb una entrevista clínica. Les respostes poden quedar-se curtes, per vergonya o per no saber què és una consumició estàndard. En dones i en persones de més de 65 anys se solen fer servir talls una mica més baixos. Pregunta per l'últim any, així que pot no reflectir un canvi recent. Si hi ha tremolor, sudoració o convulsions en deixar de beure, cal atenció mèdica: l'abstinència pot ser greu.",
+      "faq": [
+        {
+          "q": "Quina puntuació de l'AUDIT és preocupant?",
+          "a": "Des de 8 punts hi ha un consum de risc. Amb 20 o més cal descartar una dependència."
+        },
+        {
+          "q": "AUDIT, AUDIT-C o CAGE?",
+          "a": "L'AUDIT-C és el més ràpid per començar. L'AUDIT dona la valoració més completa. El CAGE detecta problemes ja establerts, però no el consum de risc."
+        },
+        {
+          "q": "El puc fer jo mateix?",
+          "a": "Sí. Està pensat també per omplir-lo un mateix. Si el resultat és de 8 o més, val la pena comentar-lo amb un professional."
+        },
+        {
+          "q": "Per què les preguntes 9 i 10 només puntuen 0, 2 o 4?",
+          "a": "Perquè tenen tres respostes: no; sí, però no en l'últim any, i sí, en l'últim any."
+        }
+      ]
     }
   },
   "caineWernicke": {
@@ -4911,6 +5440,29 @@
         "Necessito tiamina i per quina via?",
         "Pot influir la meva alimentació en aquests símptomes?",
         "Quina ajuda hi ha per reduir el meu consum d'alcohol?"
+      ]
+    },
+    "content": {
+      "overview": "Els criteris de Caine ajuden a reconèixer l'encefalopatia de Wernicke en persones amb consum crònic d'alcohol. És una urgència causada per la manca de tiamina (vitamina B1). La tríada clàssica, amb alteració dels moviments oculars, atàxia i confusió, apareix completa en una minoria dels pacients. Per això Caine i col·laboradors van proposar el 1997 exigir només dos de quatre signes: dèficit nutricional, alteracions oculomotores, disfunció cerebel·losa, i alteració de l'estat mental o de la memòria.",
+      "interpretation": "Amb dos signes o més es tracta com una encefalopatia de Wernicke, sense esperar cap prova: la tiamina es dona immediatament per via parenteral. Amb menys de dos els criteris no es compleixen, però la malaltia no queda descartada, i davant del dubte es tracta igualment, perquè la tiamina és segura i el retard pot deixar seqüeles permanents de memòria (síndrome de Korsakoff). Els criteris es van definir amb 28 pacients amb diagnòstic per autòpsia i es van comprovar en 106 més.",
+      "cautions": "Es van estudiar en persones amb alcoholisme crònic. L'encefalopatia de Wernicke apareix també amb vòmits de l'embaràs, cirurgia bariàtrica, càncer o desnutrició, i aquí els criteris estan menys provats. Si hi ha alhora una encefalopatia hepàtica, la sensibilitat va baixar al 50%. La intoxicació aguda i l'abstinència poden imitar els signes. La ressonància i els nivells de tiamina donen suport al diagnòstic, però la seva normalitat no l'exclou. La tiamina s'ha d'administrar abans o alhora que la glucosa.",
+      "faq": [
+        {
+          "q": "Cal esperar la ressonància per tractar?",
+          "a": "No. El tractament amb tiamina és immediat davant la sospita. Una ressonància normal no descarta la malaltia."
+        },
+        {
+          "q": "Per què no n'hi ha prou amb la tríada clàssica?",
+          "a": "Perquè la majoria dels pacients no presenta els tres signes, i esperar que apareguin retarda el tractament."
+        },
+        {
+          "q": "La tiamina oral és suficient?",
+          "a": "No quan se sospita l'encefalopatia: per boca s'absorbeix malament, sobretot en persones amb alcoholisme. Es fa servir la via intravenosa o intramuscular."
+        },
+        {
+          "q": "Quina diferència hi ha entre Wernicke i Korsakoff?",
+          "a": "L'encefalopatia de Wernicke és la fase aguda i tractable. La síndrome de Korsakoff és la seqüela, amb pèrdua greu de la memòria recent."
+        }
       ]
     }
   },
@@ -4938,6 +5490,29 @@
         "Hi ha una opció per catèter per a mi?",
         "Què passa si esperem?"
       ]
+    },
+    "content": {
+      "overview": "El TRI-SCORE estima la mortalitat hospitalària de la cirurgia aïllada de la vàlvula tricúspide en adults amb insuficiència tricuspídia greu no congènita. Es va publicar el 2022 amb 466 pacients operats en 12 centres francesos entre el 2007 i el 2017, amb una mortalitat hospitalària del 10%. Suma vuit dades. Valen 2 punts els signes d'insuficiència cardíaca dreta, la furosemida ≥ 125 mg al dia, el filtrat < 30 mL/min i la bilirubina elevada. Val 1 punt l'edat ≥ 70 anys, la classe NYHA III-IV, la fracció d'ejecció < 60% i la disfunció moderada o greu del ventricle dret.",
+      "interpretation": "El total va de 0 a 12. De 0 a 3 punts el risc és baix, amb una mortalitat prevista de l'1 al 5%; amb 4 o 5, intermedi, del 8 al 14%, i amb 6 o més, alt, del 22% o superior. A l'estudi, la mortalitat prevista arribava al 65% amb 9 punts o més. L'escala va discriminar millor (àrea sota la corba de 0,81, i 0,75 després de corregir el biaix) que l'EuroSCORE II (0,63) en aquests pacients. Ajuda a no fer tard: molts dels punts reflecteixen un dany ja establert del ventricle dret, el fetge o el ronyó.",
+      "cautions": "Es va derivar en una cohort d'un sol país, de mida moderada i amb validació interna. No s'aplica si la cirurgia tricuspídia es combina amb una altra intervenció valvular o coronària, ni a la malaltia congènita. Es va dissenyar per a la cirurgia, de manera que no prediu el resultat d'un tractament percutani. No recull la fragilitat, les cirurgies prèvies ni l'anatomia de la vàlvula, que també pesen en la decisió de l'equip cardíac. Una puntuació alta no contraindica per si sola el tractament.",
+      "faq": [
+        {
+          "q": "Quin TRI-SCORE es considera d'alt risc?",
+          "a": "Sis punts o més, amb una mortalitat hospitalària prevista del 22% o superior. De 4 a 5 és intermedi i de 0 a 3, baix."
+        },
+        {
+          "q": "Per què no fer servir l'EuroSCORE II?",
+          "a": "Perquè no està pensat per a la cirurgia tricuspídia aïllada. En aquesta cohort la seva àrea sota la corba va ser de 0,63, davant de 0,75-0,81 del TRI-SCORE."
+        },
+        {
+          "q": "Per què compta la dosi de furosemida?",
+          "a": "Perquè reflecteix la gravetat de la congestió. Necessitar 125 mg al dia o més es va associar de manera independent a la mortalitat."
+        },
+        {
+          "q": "Importa la causa de la insuficiència tricuspídia?",
+          "a": "En aquest estudi, el mecanisme de la insuficiència no va ser un predictor independent de mortalitat hospitalària."
+        }
+      ]
     }
   },
   "sgarbossa": {
@@ -4957,6 +5532,29 @@
         "Què ha mostrat el meu ECG?",
         "Necessito un cateterisme urgent?",
         "Es repetirà l'ECG?"
+      ]
+    },
+    "content": {
+      "overview": "Els criteris de Sgarbossa permeten diagnosticar un infart agut de miocardi en un ECG amb bloqueig de branca esquerra. Es van publicar el 1996 a partir de l'assaig GUSTO-1: de 26.003 pacients nord-americans, 131 (0,5%) tenien infart i bloqueig de branca esquerra. Són tres criteris amb pes diferent: elevació concordant de l'ST d'1 mm o més (5 punts), descens de l'ST d'1 mm o més a V1, V2 o V3 (3 punts) i elevació discordant de l'ST de 5 mm o més (2 punts). El total va de 0 a 10.",
+      "interpretation": "Amb 3 punts o més la regla és positiva i molt específica d'infart agut, de manera que s'ha de valorar la reperfusió urgent. El tercer criteri, per si sol, suma 2 punts i no és suficient. En un estudi posterior amb coronariografia com a referència, la regla ponderada va tenir una especificitat del 98% i una sensibilitat del 52%: si és positiva pesa molt, però deixa escapar prop de la meitat de les oclusions.",
+      "cautions": "Un resultat negatiu no descarta l'infart. En aquest cas cal repetir l'ECG, valorar la troponina i els símptomes, i considerar els criteris modificats per Smith, més sensibles. El límit fix de 5 mm és el punt feble: amb ones S molt profundes es pot superar sense infart, i amb complexos petits pot no assolir-se encara que hi hagi oclusió. La regla es va estudiar en bloqueig de branca esquerra; el seu ús amb marcapassos ventricular és una extrapolació.",
+      "faq": [
+        {
+          "q": "Quants punts calen?",
+          "a": "Tres o més. S'assoleixen amb el primer criteri (5 punts) o amb el segon (3 punts). L'elevació discordant aïllada en suma només 2."
+        },
+        {
+          "q": "Faig servir la regla original o la de Smith?",
+          "a": "L'original és més específica i la de Smith, més sensible. Si l'original és negativa i la sospita es manté, té sentit aplicar la de Smith."
+        },
+        {
+          "q": "Quines derivacions es miren?",
+          "a": "L'elevació concordant i la discordant, en qualsevol derivació. El descens de l'ST només compta a V1, V2 o V3."
+        },
+        {
+          "q": "Per què el bloqueig de branca esquerra dificulta el diagnòstic?",
+          "a": "Perquè altera la repolarització: l'ST i l'ona T ja es desvien en sentit contrari al QRS sense que hi hagi isquèmia, i això pot amagar o imitar un infart."
+        }
       ]
     }
   },
@@ -4980,6 +5578,29 @@
         "Es pot ajustar el meu tractament perquè pugui fer més coses?",
         "Necessito més proves del cor?",
         "Quan he d'anar a urgències?"
+      ]
+    },
+    "content": {
+      "overview": "La classificació de la Canadian Cardiovascular Society (CCS) gradua l'angina d'esforç segons l'activitat que la desencadena. La va proposar Lucien Campeau el 1976 i continua sent el llenguatge comú per descriure la limitació d'un pacient amb angina. Té quatre classes: I, només amb esforços intensos, ràpids o prolongats; II, amb més de dues illes de cases en pla o més d'un pis, o en caminar de pressa o amb fred; III, amb una o dues illes de cases o un pis a pas normal, i IV, amb qualsevol activitat, i pot aparèixer en repòs.",
+      "interpretation": "Les classes I i II indiquen una limitació nul·la o lleugera; la III, marcada, i la IV, incapacitat per a qualsevol activitat sense molèsties. Una classe alta malgrat el tractament convida a revisar la medicació i a valorar la revascularització. El més important és el canvi: una angina d'inici recent ja en classe III, o que empitjora de pressa, s'ha de tractar com una possible síndrome coronària aguda, igual que l'angina en repòs. La CCS 4 és a més una de les variables de l'EuroSCORE II.",
+      "cautions": "És una valoració subjectiva: depèn de com ho expliqui el pacient i de quant es mogui. Qui camina poc per artrosi o per malaltia pulmonar pot semblar menys simptomàtic del que és. No mesura l'extensió de la malaltia coronària ni prediu per si sola el pronòstic. No serveix per a la dispnea, que es gradua amb la NYHA, ni per al dolor toràcic que no és una angina. Si el dolor dura, apareix en repòs o és diferent de l'habitual, cal buscar atenció urgent.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre la CCS i la NYHA?",
+          "a": "La CCS gradua l'angina i la NYHA, els símptomes d'insuficiència cardíaca, com la dispnea i el cansament. Un mateix pacient pot tenir una classe diferent a cadascuna."
+        },
+        {
+          "q": "L'angina CCS III és inestable?",
+          "a": "No necessàriament. Si és estable des de fa temps, és una angina d'esforç limitant. Si acaba de començar o ha empitjorat de pressa fins a la classe III, es considera inestable."
+        },
+        {
+          "q": "Què és una illa de cases en metres?",
+          "a": "Depèn de la ciutat; la definició original fa servir illes urbanes (blocks). Per al seguiment, el que és útil és preguntar sempre pel mateix recorregut."
+        },
+        {
+          "q": "Pot baixar la classe amb tractament?",
+          "a": "Sí. Per això es registra a cada visita: permet veure si els fàrmacs o la revascularització han millorat els símptomes."
+        }
       ]
     }
   },
@@ -5021,6 +5642,29 @@
         "Tinc una infecció crònica?",
         "Cada quant m'han de revisar?"
       ]
+    },
+    "content": {
+      "overview": "L'índex de gravetat de les bronquièctasis (BSI) estima el risc de mort, ingrés i aguditzacions en adults amb bronquièctasis. Es va publicar el 2014: es va derivar en 608 pacients d'Edimburg seguits fins a quatre anys i es va validar en cohorts de Dundee, Lovaina, Monza i Newcastle. Combina l'edat, l'IMC < 18,5 kg/m², el FEV₁, els ingressos en els dos anys previs, tenir tres o més aguditzacions l'any previ, la dispnea, la colonització bacteriana i l'extensió a la TC. La dada que més pesa, després de l'edat avançada, és l'ingrés previ (5 punts).",
+      "interpretation": "El total va de 0 a 25. De 0 a 4 punts la malaltia és lleu; de 5 a 8, moderada, i amb 9 o més, greu. A la cohort de derivació l'àrea sota la corba va ser de 0,80 per a la mortalitat i de 0,88 per a l'hospitalització; a les de validació, de 0,81 a 0,84 i de 0,80 a 0,88. També va separar els pacients segons les aguditzacions i la qualitat de vida. En la malaltia lleu n'hi ha prou amb el drenatge de secrecions i el control habitual; en la greu es recomana el seguiment especialitzat.",
+      "cautions": "La dispnea es puntua amb l'escala MRC original, de l'1 al 5, no amb la mMRC, del 0 al 4: confondre-les canvia el resultat. L'edat pesa molt, així que una persona de 80 anys o més parteix de 6 punts. Necessita una TC, una espirometria i cultius d'esput amb el pacient estable. No s'aplica a la fibrosi quística. La puntuació reflecteix el risc, però el tractament es decideix pels símptomes, les aguditzacions i la microbiologia.",
+      "faq": [
+        {
+          "q": "Quina puntuació del BSI és greu?",
+          "a": "Nou punts o més."
+        },
+        {
+          "q": "Com passo de la mMRC a la MRC?",
+          "a": "Sumant-hi un. Un grau 3 a la mMRC correspon a un 4 a la MRC."
+        },
+        {
+          "q": "Si hi ha Pseudomonas i un altre bacteri se sumen els punts?",
+          "a": "No. Es tria una sola opció i Pseudomonas aeruginosa, amb 3 punts, preval sobre els altres microorganismes, amb 1."
+        },
+        {
+          "q": "En què es diferencia de la FACED?",
+          "a": "El BSI inclou les aguditzacions i els ingressos, i per això prediu també les hospitalitzacions. La FACED és més curta i se centra en la mortalitat."
+        }
+      ]
     }
   },
   "mipi": {
@@ -5042,6 +5686,29 @@
         "Què significa el meu grup de risc per al meu tractament?",
         "Quines altres proves, com el Ki-67, completen el pronòstic?",
         "Hi ha assajos clínics adequats per a mi?"
+      ]
+    },
+    "content": {
+      "overview": "El MIPI és l'índex pronòstic internacional del limfoma de cèl·lules del mantell. Es va publicar el 2008 amb 455 pacients en estadi avançat tractats en tres assajos clínics, perquè els índexs d'altres limfomes (IPI i FLIPI) separaven malament aquests malalts. Combina quatre dades: l'edat, l'estat general (ECOG), la LDH respecte del límit normal del laboratori i la xifra de leucòcits. La fórmula fa servir logaritmes, i per això necessita una calculadora. S'aplica al diagnòstic.",
+      "interpretation": "Amb un valor inferior a 5,7 el risc és baix (44% dels pacients): la mediana de supervivència no s'havia assolit. De 5,7 a menys de 6,2 és intermedi (35%), amb una mediana de 51 mesos, i amb 6,2 o més és alt (21%), amb 29 mesos. L'índex orienta la conversa sobre la intensitat del tractament, però la decisió depèn també de l'edat, les malalties associades i els símptomes. Alguns pacients amb malaltia indolent es poden vigilar sense tractar.",
+      "cautions": "Les supervivències són anteriors als inhibidors de BTK i a altres tractaments actuals. Es va desenvolupar en estadis avançats, així que aporta menys en la malaltia localitzada. No inclou la proliferació (Ki-67), que en el mateix estudi va mostrar un valor pronòstic addicional important, ni les alteracions de TP53 o la variant blastoide, que empitjoren l'evolució. Hi ha una versió simplificada per punts (s-MIPI) i una altra amb el Ki-67 (MIPI-c); els seus talls no són els mateixos.",
+      "faq": [
+        {
+          "q": "Quin valor del MIPI és d'alt risc?",
+          "a": "6,2 o més."
+        },
+        {
+          "q": "En quines unitats s'introdueixen els leucòcits?",
+          "a": "En 10⁹/L (equival a milers per microlitre). La calculadora fa la conversió que exigeix la fórmula."
+        },
+        {
+          "q": "Com s'introdueix la LDH?",
+          "a": "Com a quocient entre el valor del pacient i el límit superior normal del seu laboratori. Una LDH de 300 amb un límit de 250 és 1,2."
+        },
+        {
+          "q": "El MIPI inclou el Ki-67?",
+          "a": "No. El MIPI-c el combina amb el Ki-67, però aquesta pàgina calcula el MIPI original."
+        }
       ]
     }
   },
@@ -5071,6 +5738,29 @@
         "Convé plantejar un trasplantament en el meu cas?",
         "Què signifiquen les meves mutacions?",
         "Quins tractaments poden alleujar els meus símptomes?"
+      ]
+    },
+    "content": {
+      "overview": "El MIPSS70 estima la supervivència en la mielofibrosi primària en pacients de fins a 70 anys, l'edat en què es planteja un trasplantament. Es va publicar el 2018 amb 805 pacients de centres italians i de la Clínica Mayo. Suma dades clíniques i genètiques. Valen 2 punts els leucòcits > 25 × 10⁹/L, les plaquetes < 100 × 10⁹/L i tenir dues o més mutacions d'alt risc. Val 1 punt l'hemoglobina < 10 g/dL, els blastos en sang ≥ 2%, la fibrosi de grau ≥ 2, els símptomes constitucionals, l'absència de CALR tipus 1 i una sola mutació d'alt risc.",
+      "interpretation": "Amb 0 o 1 punt el risc és baix: supervivència del 95% als cinc anys i mediana de 27,7 anys. De 2 a 4, intermedi: 70% i 7,1 anys. Amb 5 o més, alt: 29% i 2,3 anys. El resultat ajuda a decidir si els riscos del trasplantament de progenitors, l'únic tractament amb intenció curativa, compensen. En el risc alt convé derivar aviat a un centre de trasplantament. En el baix solen ser suficients la vigilància o el tractament dels símptomes.",
+      "cautions": "Aquesta és la versió sense citogenètica. Si es coneix el cariotip, el MIPSS70-plus l'incorpora i distingeix també un grup de risc molt alt. Els gens d'alt risc són ASXL1, EZH2, SRSF2 i IDH1/2, i es compten els gens mutats, no el nombre de mutacions en cadascun. Per a la mielofibrosi secundària a policitèmia vera o trombocitèmia essencial hi ha un model propi, el MYSEC-PM. Sense estudi molecular es fan servir el DIPSS o el DIPSS-plus.",
+      "faq": [
+        {
+          "q": "Per què l'absència de CALR tipus 1 suma un punt?",
+          "a": "Perquè la mutació de CALR tipus 1 s'associa a millor supervivència. Qui no la té, sigui per JAK2, MPL, CALR tipus 2 o cap, té més risc."
+        },
+        {
+          "q": "MIPSS70 o DIPSS?",
+          "a": "El DIPSS només fa servir dades clíniques i es pot aplicar en qualsevol moment. El MIPSS70 hi afegeix les mutacions i es va dissenyar per a candidats a trasplantament."
+        },
+        {
+          "q": "Es pot fer servir per sobre dels 70 anys?",
+          "a": "Es va construir amb pacients de fins a 70 anys. A l'estudi, els models van continuar sent eficaços en incloure-hi pacients més grans."
+        },
+        {
+          "q": "Una puntuació alta vol dir trasplantament?",
+          "a": "Vol dir que s'ha de valorar. La decisió depèn de l'edat, les malalties associades, el donant i les preferències del pacient."
+        }
       ]
     }
   },
@@ -5111,6 +5801,29 @@
         "Quins signes d'alarma ha de vigilar la meva família?",
         "Durant quant temps em faran aquestes proves?"
       ]
+    },
+    "content": {
+      "overview": "L'escala ICE explora en un parell de minuts la funció cognitiva dels pacients que han rebut cèl·lules CAR-T o altres teràpies amb cèl·lules immunitàries. La va proposar el consens de l'ASTCT publicat el 2019 per detectar i graduar la neurotoxicitat, anomenada ICANS. Suma 10 punts: orientació en any, mes, ciutat i hospital (4), anomenar tres objectes (3), obeir una ordre (1), escriure una frase (1) i comptar enrere de 10 en 10 des de 100 (1). Es repeteix de manera programada durant els dies de risc.",
+      "interpretation": "Deu punts és el normal. De 7 a 9 correspon a una ICANS de grau 1; de 3 a 6, de grau 2, i de 0 a 2, de grau 3. Si el pacient no es pot despertar, el grau és 4. El grau definitiu no depèn només d'aquesta escala: també compten el nivell de consciència, les crisis epilèptiques, els signes motors i l'edema cerebral, i mana el domini més greu. Una caiguda de la puntuació obliga a avisar l'equip de teràpia cel·lular immediatament.",
+      "cautions": "Cal una puntuació basal abans de la infusió, perquè l'idioma, la baixa escolarització, un dèficit previ o la sordesa poden abaixar-la sense que hi hagi neurotoxicitat. La ICANS pot empitjorar en hores. Altres causes de confusió, com la infecció, els fàrmacs, les alteracions metabòliques o una hemorràgia, s'han de descartar alhora. L'escala es va dissenyar per a adults; en infants menors de 12 anys el consens recomana una altra prova, la CAPD. No gradua la síndrome d'alliberament de citocines.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre ICE i ICANS?",
+          "a": "La ICE és la prova cognitiva. La ICANS és la síndrome de neurotoxicitat, i el seu grau combina la ICE amb quatre dominis més."
+        },
+        {
+          "q": "Cada quant es repeteix?",
+          "a": "Ho fixa el protocol de cada centre; l'habitual és almenys un cop per torn en els dies de més risc, i sempre que canviï l'estat del pacient."
+        },
+        {
+          "q": "Per què es demana escriure una frase?",
+          "a": "Perquè l'alteració de l'escriptura pot ser un signe primerenc de neurotoxicitat. Convé que la frase sigui sempre la mateixa i comparar-la amb la basal."
+        },
+        {
+          "q": "Quina puntuació es dona si el pacient està intubat?",
+          "a": "Si no es pot avaluar per la sedació, la ICE no és vàlida; cal graduar amb els altres dominis i anotar-ho."
+        }
+      ]
     }
   },
   "chrs": {
@@ -5140,6 +5853,29 @@
         "Afecta això el meu risc cardiovascular?",
         "De quins símptomes he d'avisar?"
       ]
+    },
+    "content": {
+      "overview": "El CHRS estima el risc que una hematopoesi clonal progressi a una neoplàsia mieloide. S'aplica a l'hematopoesi clonal de potencial indeterminat (CHIP) i a la citopènia clonal de significat incert (CCUS), definides per mutacions amb una fracció al·lèlica (VAF) del 2% o més. Es va publicar el 2023 amb dades de 438.890 participants sans de l'UK Biobank i es va comprovar en cohorts de pacients. Combina el perfil de mutacions, la VAF ≥ 20%, el RDW, el VCM, la presència de citopènia i l'edat ≥ 65 anys.",
+      "interpretation": "Fins a 9,5 punts el risc és baix, amb una incidència de neoplàsia mieloide als 10 anys del 0,67%. De 10 a 12 és intermedi, del 7,8%, i amb 12,5 o més és alt, del 52,2%. El 88,4% de les persones de l'estudi tenia risc baix i només l'1,1%, alt. Per això el CHRS serveix sobretot per tranquil·litzar la majoria i concentrar el seguiment en una minoria. En el risc alt es recomana control a hematologia, amb hemogrames periòdics.",
+      "cautions": "L'UK Biobank reuneix voluntaris relativament sans, i per això el risc pot ser diferent en qui s'estudia per una citopènia o després d'una quimioteràpia. A la cohort de derivació no es van poder valorar les mutacions d'U2AF1. El CHRS no estima el risc cardiovascular, que també augmenta en l'hematopoesi clonal i que convé tractar a part. No hi ha un tractament preventiu establert: la puntuació orienta la vigilància, no la medicació.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre CHIP i CCUS?",
+          "a": "En totes dues hi ha una mutació clonal. En la CHIP l'hemograma no mostra citopènies; en la CCUS sí, sense criteris d'una altra malaltia hematològica, i el risc és més gran."
+        },
+        {
+          "q": "Per què una mutació aïllada de DNMT3A resta risc?",
+          "a": "Perquè a l'estudi la mutació única de DNMT3A es va associar a menys progressió que les altres, i rep menys punts."
+        },
+        {
+          "q": "Què és la VAF?",
+          "a": "La proporció de lectures d'ADN que porten la mutació. Una VAF del 20% o més indica un clon més gran i suma més punts."
+        },
+        {
+          "q": "Pot sortir una puntuació de zero?",
+          "a": "No. Cada dada parteix d'un valor mínim, així que la puntuació més baixa possible és 7,5."
+        }
+      ]
     }
   },
   "aplasticAnemiaSeverity": {
@@ -5163,6 +5899,29 @@
         "Necessito un trasplantament o medicació?",
         "Què he de fer si tinc febre?",
         "S'han d'estudiar els meus germans com a donants?"
+      ]
+    },
+    "content": {
+      "overview": "Els criteris de Camitta classifiquen la gravetat de l'aplàsia medul·lar, una insuficiència de la medul·la òssia que redueix totes les cèl·lules de la sang. S'utilitzen des dels anys setanta i es van completar el 1988 amb el grup molt greu. Requereixen una medul·la òssia hipocel·lular i almenys dos de tres criteris en sang: neutròfils < 0,5 × 10⁹/L, plaquetes < 20 × 10⁹/L i reticulòcits baixos. La forma molt greu compleix el mateix amb neutròfils < 0,2 × 10⁹/L. Si no es compleixen, l'aplàsia medul·lar es considera no greu.",
+      "interpretation": "La gravetat marca la urgència i el tractament. La forma greu i la molt greu necessiten un centre especialitzat sense demora: les opcions són el trasplantament d'un donant compatible, sobretot en joves, i la immunosupressió. En una sèrie europea de 509 pacients, la xifra de neutròfils i l'edat van ser les úniques dades prèvies al tractament amb valor pronòstic; per això es va separar el grup molt greu. En la forma no greu es controlen els hemogrames, perquè pot progressar.",
+      "cautions": "Els criteris graduen la gravetat, no fan el diagnòstic. Abans cal descartar altres causes de pancitopènia amb medul·la pobra, com una síndrome mielodisplàstica hipocel·lular, una hemoglobinúria paroxística nocturna, una anèmia de Fanconi o una altra insuficiència medul·lar hereditària, o un fàrmac. El recompte de reticulòcits depèn del mètode: l'automàtic dona valors més alts que el manual. La febre amb neutròfils baixos és una urgència, sigui quin sigui el grup.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre greu i molt greu?",
+          "a": "La xifra de neutròfils: per sota de 0,2 × 10⁹/L és molt greu. El risc d'infecció és aleshores molt més gran."
+        },
+        {
+          "q": "Cal una biòpsia de medul·la òssia?",
+          "a": "Sí. Sense una medul·la hipocel·lular demostrada no es pot classificar com a greu, encara que els recomptes en sang siguin molt baixos."
+        },
+        {
+          "q": "Una aplàsia medul·lar no greu necessita tractament?",
+          "a": "Depèn de la necessitat de transfusions, els símptomes i l'evolució. Ho decideix hematologia, amb controls periòdics."
+        },
+        {
+          "q": "Compten els valors després d'una transfusió?",
+          "a": "Les plaquetes i l'hemoglobina s'han de valorar sense l'efecte d'una transfusió recent, perquè pot amagar la gravetat."
+        }
       ]
     }
   },
@@ -5188,6 +5947,29 @@
         "Cal repetir les anàlisis?",
         "Què he de saber si vull quedar-me embarassada?"
       ]
+    },
+    "content": {
+      "overview": "Els criteris de Sydney, o criteris de Sapporo revisats, classifiquen la síndrome antifosfolipídica. Es van publicar el 2006 i exigeixen almenys un criteri clínic i un de laboratori. Els clínics són la trombosi vascular i les complicacions de l'embaràs: una mort fetal inexplicada a partir de la setmana 10, un part prematur abans de la 34 per eclàmpsia, preeclàmpsia greu o insuficiència placentària, o tres o més avortaments seguits inexplicats abans de la 10. Els de laboratori són l'anticoagulant lúpic, els anticossos anticardiolipina i els anti-beta-2-glicoproteïna I.",
+      "interpretation": "Els criteris es compleixen amb una dada de cada grup, sempre que els anticossos siguin positius en dues ocasions separades almenys 12 setmanes i que no passin més de cinc anys entre l'analítica i l'episodi clínic. Que es compleixin dona suport al diagnòstic i obliga a decidir el tractament antitrombòtic amb un especialista. Que no es compleixin no el descarta. El risc no és igual en tots els casos: l'anticoagulant lúpic i la positivitat per als tres anticossos són els perfils més preocupants.",
+      "cautions": "Són criteris de classificació, pensats per a la recerca. A la consulta hi pot haver una síndrome antifosfolipídica sense complir-los, per exemple amb trombocitopènia, livedo o afectació valvular. Els anticossos poden aparèixer de manera passatgera amb infeccions, i els anticoagulants alteren la prova de l'anticoagulant lúpic. El 2023 es van publicar els criteris ACR/EULAR, més específics (99% davant del 86%) però menys sensibles (84% davant del 99%) que els de Sydney.",
+      "faq": [
+        {
+          "q": "Per què cal repetir els anticossos al cap de 12 setmanes?",
+          "a": "Perquè poden ser transitoris, per exemple després d'una infecció. Només compten si persisteixen."
+        },
+        {
+          "q": "Criteris de Sydney o ACR/EULAR 2023?",
+          "a": "Els del 2023 són més específics i es prefereixen en recerca. Els de Sydney són més sensibles i continuen sent útils com a guia."
+        },
+        {
+          "q": "Un anticòs positiu sense trombosi és una síndrome antifosfolipídica?",
+          "a": "No. Cal un criteri clínic. Tot i així, convé valorar el risc i controlar els altres factors de trombosi."
+        },
+        {
+          "q": "Quin valor d'anticardiolipina compta?",
+          "a": "Un títol mitjà o alt d'IgG o IgM: més de 40 unitats GPL o MPL, o per sobre del percentil 99."
+        }
+      ]
     }
   },
   "cage": {
@@ -5208,6 +5990,29 @@
         "El meu consum d'alcohol està afectant la meva salut?",
         "És segur que deixi de beure de cop?",
         "Quina ajuda hi ha per beure menys?"
+      ]
+    },
+    "content": {
+      "overview": "El CAGE és un qüestionari de quatre preguntes per detectar problemes amb l'alcohol. El va descriure Ewing el 1984 i el nom resumeix les preguntes en anglès: si s'ha pensat a beure menys (Cut down), si molesten les crítiques dels altres (Annoyed), si s'ha sentit culpa (Guilty) i si es beu només de llevar-se per calmar els nervis o la ressaca (Eye-opener). Cada resposta afirmativa val un punt. És fàcil de recordar i s'integra en una entrevista clínica sense paper.",
+      "interpretation": "Amb 2 o més respostes afirmatives el cribratge és positiu i indica un possible problema amb l'alcohol, que cal valorar a fons. Amb 0 o 1 és negatiu, però no el descarta. Una sola resposta afirmativa mereix continuar preguntant, sobretot si és l'última: beure en llevar-se suggereix símptomes d'abstinència. El pas següent és conèixer la quantitat i la freqüència, amb l'AUDIT o l'AUDIT-C, i explorar les conseqüències en la salut, la família i la feina.",
+      "cautions": "Pregunta per tota la vida, no pel moment actual, així que pot ser positiu en algú que va deixar de beure fa anys. Detecta millor la dependència que el consum de risc: qui beu molt sense sentir-se'n malament pot puntuar 0. No recull la quantitat ni les afartades d'alcohol. Sol funcionar pitjor en dones i en joves. Les preguntes s'han de fer amb un to neutre i abans de preguntar quant es beu, perquè l'ordre influeix en les respostes.",
+      "faq": [
+        {
+          "q": "Quina puntuació del CAGE és positiva?",
+          "a": "Dues o més respostes afirmatives."
+        },
+        {
+          "q": "És millor el CAGE o l'AUDIT?",
+          "a": "Per detectar un consum de risc, l'AUDIT o l'AUDIT-C. El CAGE és més curt i se centra en problemes ja establerts."
+        },
+        {
+          "q": "Un CAGE de 0 vol dir que no hi ha cap problema?",
+          "a": "No. Convé preguntar quant i amb quina freqüència es beu, perquè el qüestionari no ho recull."
+        },
+        {
+          "q": "Serveix per a altres drogues?",
+          "a": "Hi ha una versió adaptada, el CAGE-AID, que inclou altres substàncies. Aquesta pàgina aplica l'original, només per a alcohol."
+        }
       ]
     }
   },
@@ -5312,6 +6117,29 @@
         "Quin tractament em convé més?",
         "Quan hauria de notar millora?",
         "A qui puc trucar si empitjoro o penso a fer-me mal?"
+      ]
+    },
+    "content": {
+      "overview": "L'escala de Hamilton per a la depressió (HAM-D o HDRS) mesura la intensitat dels símptomes en una persona amb depressió ja diagnosticada. La va publicar Max Hamilton el 1960 i continua sent una de les més utilitzades en els assajos clínics. Aquesta versió té 17 ítems: estat d'ànim, culpa, suïcidi, tres d'insomni, feina, inhibició, agitació, ansietat psíquica i somàtica, símptomes digestius i generals, símptomes genitals, hipocondria, pèrdua de pes i consciència de malaltia. La puntua un professional després d'una entrevista.",
+      "interpretation": "El total va de 0 a 52. Les franges que fa servir la calculadora són les habituals: 0-7, sense depressió o en remissió; 8-13, lleu; 14-18, moderada; 19-22, greu, i 23 o més, molt greu. Hamilton no va fixar punts de tall, i les publicacions fan servir franges una mica diferents. El més útil és comparar puntuacions del mateix pacient: als estudis se sol anomenar resposta una reducció del 50% o més i remissió un total de 7 o menys.",
+      "cautions": "No serveix per diagnosticar la depressió ni com a cribratge. L'ítem de suïcidi s'ha de llegir a part: una puntuació total baixa no exclou el risc, i qualsevol resposta positiva obliga a explorar-lo. Dona molt pes al son, l'ansietat i els símptomes físics, així que una malaltia mèdica o els efectes d'un fàrmac poden elevar-la. Recull malament els símptomes atípics, com dormir o menjar en excés. El resultat depèn de la formació de qui entrevista.",
+      "faq": [
+        {
+          "q": "Quina diferència hi ha entre la HAM-D i el PHQ-9?",
+          "a": "La HAM-D la puntua un professional i mesura la gravetat. El PHQ-9 l'omple el pacient i serveix també com a cribratge."
+        },
+        {
+          "q": "La puc contestar jo mateix?",
+          "a": "No està pensada per a això. Necessita una entrevista clínica. Si et preocupa el teu estat d'ànim, el PHQ-9 és més adequat per començar, i convé parlar-ne amb un professional."
+        },
+        {
+          "q": "Per què hi ha versions de 17, 21 i 24 ítems?",
+          "a": "Perquè s'hi van afegir ítems amb el temps. La de 17 és la més utilitzada per a la gravetat. Els totals de versions diferents no són comparables."
+        },
+        {
+          "q": "Què faig si l'ítem de suïcidi és positiu?",
+          "a": "Valorar el risc en aquell moment, sigui quin sigui el total. Si hi ha perill immediat, cal trucar a emergències; a Espanya, el 024 atén la conducta suïcida les 24 hores."
+        }
       ]
     }
   }
