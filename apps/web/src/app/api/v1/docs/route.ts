@@ -91,17 +91,17 @@ const HTML = `<!doctype html>
     </div>
 
     <pre class="qs-pane active" id="qs-curl"><span class="c"># Single calculation, response in Spanish</span>
-curl -X POST <span class="s">"https://medikquantis.vercel.app/api/v1/cha2ds2vasc?lang=es"</span> \
+curl -X POST <span class="s">"https://medikquantis.me/api/v1/cha2ds2vasc?lang=es"</span> \
   -H <span class="s">"Content-Type: application/json"</span> \
   -d <span class="s">'{"age":72,"sex":"female","chf":false,"hypertension":true,"diabetes":false,"strokeOrTia":true,"vascularDisease":false}'</span>
 
 <span class="c"># Two calcs in one request via /batch</span>
-curl -X POST <span class="s">"https://medikquantis.vercel.app/api/v1/batch"</span> \
+curl -X POST <span class="s">"https://medikquantis.me/api/v1/batch"</span> \
   -H <span class="s">"Content-Type: application/json"</span> \
   -d <span class="s">'{"calcs":[{"id":"cha2ds2vasc","inputs":{"age":72,"sex":"female","chf":false,"hypertension":true,"diabetes":false,"strokeOrTia":true,"vascularDisease":false}},{"id":"hasbled","inputs":{"age":72,"uncontrolledHypertension":false,"abnormalRenalFunction":false,"abnormalLiverFunction":false,"strokeHistory":true,"bleedingHistoryOrPredisposition":false,"labileInr":false,"drugsPredisposingToBleeding":false,"alcoholExcess":false}}]}'</span></pre>
 
     <pre class="qs-pane" id="qs-js"><span class="k">const</span> res = <span class="k">await</span> fetch(
-  <span class="s">"https://medikquantis.vercel.app/api/v1/cha2ds2vasc?lang=ca"</span>,
+  <span class="s">"https://medikquantis.me/api/v1/cha2ds2vasc?lang=ca"</span>,
   {
     method: <span class="s">"POST"</span>,
     headers: { <span class="s">"Content-Type"</span>: <span class="s">"application/json"</span> },
@@ -118,7 +118,7 @@ console.log(data.score, data.tier, data.recommendation);</pre>
     <pre class="qs-pane" id="qs-py"><span class="k">import</span> httpx
 
 resp = httpx.post(
-    <span class="s">"https://medikquantis.vercel.app/api/v1/cha2ds2vasc"</span>,
+    <span class="s">"https://medikquantis.me/api/v1/cha2ds2vasc"</span>,
     params={<span class="s">"lang"</span>: <span class="s">"es"</span>},
     json={
         <span class="s">"age"</span>: 72, <span class="s">"sex"</span>: <span class="s">"female"</span>,
