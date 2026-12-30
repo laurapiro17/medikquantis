@@ -1,17 +1,9 @@
 /**
- * Analytics fan-out.
+ * Custom events, sent to Umami: cookie-free, so no consent banner is needed.
  *
- * Two providers run side by side, on purpose:
- *   - Vercel Web Analytics  — page views, visitors, referrers. On the Hobby
- *     plan it SILENTLY DROPS custom events, so the `track()` calls below were
- *     effectively going nowhere until Umami was added.
- *   - Umami Cloud — custom events + visit duration, cookie-free (no consent
- *     banner needed under GDPR, which matters for EU clinical traffic).
- *
- * Call sites import `track` from here, never from `@vercel/analytics`
- * directly, so a provider can be swapped in one place.
+ * Call sites import `track` from here, never from the provider directly, so it
+ * can be swapped in one place.
  */
-import { track as vercelTrack } from "@vercel/analytics";
 
 /**
  * Self-hosted Umami, on a subdomain of this site rather than a third-party
@@ -74,15 +66,14 @@ export function flushUmamiQueue(): void {
 }
 
 /**
- * Send one custom event to every configured provider.
+ * Send one custom event.
  *
  * Never throws: analytics must not be able to take down a calculator. Until
- * the Umami script has loaded, its leg is queued (see `umamiQueue`); if the
+ * the Umami script has loaded, events are queued (see `umamiQueue`); if the
  * script is blocked (ad blockers catch some of them) it never loads and the
  * queued events are simply never sent.
  */
 export function track(name: string, data?: EventData): void {
-  vercelTrack(name, data);
   if (typeof window === "undefined") return;
   if (window.umami) sendToUmami(name, data);
   else if (umamiQueue.length < UMAMI_QUEUE_LIMIT) umamiQueue.push([name, data]);
