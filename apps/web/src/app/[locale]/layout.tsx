@@ -3,7 +3,6 @@ import { Inter } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale, getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { Analytics } from "@vercel/analytics/next";
 import { listCalcs, POPULAR_CALC_IDS } from "@medcalc/calculators";
 import { routing, type Locale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
@@ -204,8 +203,6 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className={inter.variable}>
       <head>
-        <link rel="preconnect" href="https://va.vercel-scripts.com" crossOrigin="" />
-        <link rel="dns-prefetch" href="https://va.vercel-scripts.com" />
         <link rel="preconnect" href={UMAMI_ORIGIN} crossOrigin="" />
         <script dangerouslySetInnerHTML={{ __html: themeBootstrapScript }} />
       </head>
@@ -221,7 +218,6 @@ export default async function LocaleLayout({
             {children}
           </LayoutShell>
         </NextIntlClientProvider>
-        <Analytics />
         <UmamiScript />
         <EngagementTracker />
         <ServiceWorkerRegister />

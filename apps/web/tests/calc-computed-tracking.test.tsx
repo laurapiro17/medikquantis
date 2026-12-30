@@ -7,8 +7,6 @@ import { DynamicCalcForm } from "@/components/DynamicCalcForm";
 import { EhraForm } from "@/components/EhraForm";
 import en from "../messages/en.json";
 
-vi.mock("@vercel/analytics", () => ({ track: vi.fn() }));
-
 (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
 const umamiTrack = vi.fn();
