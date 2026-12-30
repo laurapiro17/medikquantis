@@ -14,6 +14,7 @@ import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { EngagementTracker } from "@/components/EngagementTracker";
 import { UmamiScript } from "@/components/UmamiScript";
 import { Logo, LogoMark } from "@/components/Logo";
+import { sharedMessages } from "@/lib/page-messages";
 import { BASE_URL } from "@/lib/site";
 import { UMAMI_ORIGIN } from "@/lib/analytics";
 
@@ -111,7 +112,7 @@ export default async function LocaleLayout({
   if (!isSupportedLocale(locale)) notFound();
   setRequestLocale(locale);
 
-  const messages = await getMessages();
+  const messages = sharedMessages(await getMessages());
   const t = await getTranslations({ locale, namespace: "site" });
 
   const sidebarCalcs = listCalcs().map((c) => ({

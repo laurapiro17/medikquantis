@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { rIss } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function RIssPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="r-iss" />
+      <CalcMessages ids={["r-iss"]}>
+        <DynamicCalcForm calcId="r-iss" />
+      </CalcMessages>
 
       <CalcContent id="r-iss" locale={locale} />
 

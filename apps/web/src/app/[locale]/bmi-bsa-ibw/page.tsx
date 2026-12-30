@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { bmiBsaIbw } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,10 +35,12 @@ export default async function BmiBsaIbwPage({
         </h1>
       </div>
 
-      <DynamicCalcForm
-        calcId="bmi-bsa-ibw"
-        customDefaults={{ heightCm: 170, weightKg: 70, sex: "male" }}
-      />
+      <CalcMessages ids={["bmi-bsa-ibw"]}>
+        <DynamicCalcForm
+          calcId="bmi-bsa-ibw"
+          customDefaults={{ heightCm: 170, weightKg: 70, sex: "male" }}
+        />
+      </CalcMessages>
 
       <CalcContent id="bmi-bsa-ibw" locale={locale} />
 

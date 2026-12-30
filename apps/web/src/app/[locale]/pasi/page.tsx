@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { pasi } from "@medcalc/calculators";
 import { PasiForm } from "@/components/PasiForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function PasiPage({
         </h1>
       </div>
 
-      <PasiForm />
+      <CalcMessages ids={["pasi"]}>
+        <PasiForm />
+      </CalcMessages>
 
       <CalcContent id="pasi" locale={locale} />
 

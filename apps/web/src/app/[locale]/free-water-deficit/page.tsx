@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { freeWaterDeficit } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,16 +34,18 @@ export default async function FreeWaterDeficitPage({
         </h1>
       </div>
 
-      <DynamicCalcForm
-        calcId="free-water-deficit"
-        customDefaults={{
-          weightKg: 70,
-          currentSodiumMEqL: 155,
-          targetSodiumMEqL: 140,
-          sex: "male",
-          ageCategory: "adult",
-        }}
-      />
+      <CalcMessages ids={["free-water-deficit"]}>
+        <DynamicCalcForm
+          calcId="free-water-deficit"
+          customDefaults={{
+            weightKg: 70,
+            currentSodiumMEqL: 155,
+            targetSodiumMEqL: 140,
+            sex: "male",
+            ageCategory: "adult",
+          }}
+        />
+      </CalcMessages>
 
       <CalcContent id="free-water-deficit" locale={locale} />
 

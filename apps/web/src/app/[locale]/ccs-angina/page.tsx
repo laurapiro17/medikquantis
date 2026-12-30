@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ccsAngina } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function CcsAnginaPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="ccs-angina" />
+      <CalcMessages ids={["ccs-angina"]}>
+        <DynamicCalcForm calcId="ccs-angina" />
+      </CalcMessages>
 
       <CalcContent id="ccs-angina" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { sgarbossaSmith } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function SgarbossaSmithPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="sgarbossa-smith" />
+      <CalcMessages ids={["sgarbossa-smith"]}>
+        <DynamicCalcForm calcId="sgarbossa-smith" />
+      </CalcMessages>
 
       <CalcContent id="sgarbossa-smith" locale={locale} />
 

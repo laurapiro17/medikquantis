@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { bsaMosteller } from "@medcalc/calculators";
 import { BsaMostellerForm } from "@/components/BsaMostellerForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function BsaMostellerPage({
         </h1>
       </div>
 
-      <BsaMostellerForm />
+      <CalcMessages ids={["bsa-mosteller"]}>
+        <BsaMostellerForm />
+      </CalcMessages>
 
       <CalcContent id="bsa-mosteller" locale={locale} />
 

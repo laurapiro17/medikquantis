@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { bmi } from "@medcalc/calculators";
 import { BmiForm } from "@/components/BmiForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function BmiPage({
         </h1>
       </div>
 
-      <BmiForm />
+      <CalcMessages ids={["bmi"]}>
+        <BmiForm />
+      </CalcMessages>
 
       <CalcContent id="bmi" locale={locale} />
 

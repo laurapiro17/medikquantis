@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { score2 } from "@medcalc/calculators";
 import { Score2Form } from "@/components/Score2Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Score2Page({
         </h1>
       </div>
 
-      <Score2Form />
+      <CalcMessages ids={["score2"]}>
+        <Score2Form />
+      </CalcMessages>
 
       <CalcContent id="score2" locale={locale} />
 

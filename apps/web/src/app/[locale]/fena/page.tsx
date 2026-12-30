@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { fena } from "@medcalc/calculators";
 import { FenaForm } from "@/components/FenaForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function FenaPage({
         </h1>
       </div>
 
-      <FenaForm />
+      <CalcMessages ids={["fena"]}>
+        <FenaForm />
+      </CalcMessages>
 
       <CalcContent id="fena" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { meld3 } from "@medcalc/calculators";
 import { Meld3Form } from "@/components/Meld3Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Meld3Page({
         </h1>
       </div>
 
-      <Meld3Form />
+      <CalcMessages ids={["meld-3"]}>
+        <Meld3Form />
+      </CalcMessages>
 
       <CalcContent id="meld-3" locale={locale} />
 

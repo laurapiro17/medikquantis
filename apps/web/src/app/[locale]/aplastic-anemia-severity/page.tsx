@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { aplasticAnemiaSeverity } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function AplasticAnemiaSeverityPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="aplastic-anemia-severity" />
+      <CalcMessages ids={["aplastic-anemia-severity"]}>
+        <DynamicCalcForm calcId="aplastic-anemia-severity" />
+      </CalcMessages>
 
       <CalcContent id="aplastic-anemia-severity" locale={locale} />
 

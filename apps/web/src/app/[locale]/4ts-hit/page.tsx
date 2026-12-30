@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { fourTsHit } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function FourTsHitPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="4ts-hit" />
+      <CalcMessages ids={["4ts-hit"]}>
+        <DynamicCalcForm calcId="4ts-hit" />
+      </CalcMessages>
 
       <CalcContent id="4ts-hit" locale={locale} />
 

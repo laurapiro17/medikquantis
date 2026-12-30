@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { rcri } from "@medcalc/calculators";
 import { RcriForm } from "@/components/RcriForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function RcriPage({
         </h1>
       </div>
 
-      <RcriForm />
+      <CalcMessages ids={["rcri"]}>
+        <RcriForm />
+      </CalcMessages>
 
       <CalcContent id="rcri" locale={locale} />
 

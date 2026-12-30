@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { mipss70 } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function Mipss70Page({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="mipss70" />
+      <CalcMessages ids={["mipss70"]}>
+        <DynamicCalcForm calcId="mipss70" />
+      </CalcMessages>
 
       <CalcContent id="mipss70" locale={locale} />
 

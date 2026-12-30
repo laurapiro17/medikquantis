@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { glasgowBlatchford } from "@medcalc/calculators";
 import { GlasgowBlatchfordForm } from "@/components/GlasgowBlatchfordForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function GlasgowBlatchfordPage({
         </h1>
       </div>
 
-      <GlasgowBlatchfordForm />
+      <CalcMessages ids={["glasgow-blatchford"]}>
+        <GlasgowBlatchfordForm />
+      </CalcMessages>
 
       <CalcContent id="glasgow-blatchford" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { auditC } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function AuditCPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="audit-c" />
+      <CalcMessages ids={["audit-c"]}>
+        <DynamicCalcForm calcId="audit-c" />
+      </CalcMessages>
 
       <CalcContent id="audit-c" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { charlson } from "@medcalc/calculators";
 import { CharlsonForm } from "@/components/CharlsonForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CharlsonPage({
         </h1>
       </div>
 
-      <CharlsonForm />
+      <CalcMessages ids={["charlson"]}>
+        <CharlsonForm />
+      </CalcMessages>
 
       <CalcContent id="charlson" locale={locale} />
 

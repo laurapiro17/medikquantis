@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { gcs } from "@medcalc/calculators";
 import { GcsForm } from "@/components/GcsForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function GcsPage({
         </h1>
       </div>
 
-      <GcsForm />
+      <CalcMessages ids={["gcs"]}>
+        <GcsForm />
+      </CalcMessages>
 
       <CalcContent id="gcs" locale={locale} />
 

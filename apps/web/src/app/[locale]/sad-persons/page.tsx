@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { sadPersons } from "@medcalc/calculators";
 import { SadPersonsForm } from "@/components/SadPersonsForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function SadPersonsPage({
         </h1>
       </div>
 
-      <SadPersonsForm />
+      <CalcMessages ids={["sad-persons"]}>
+        <SadPersonsForm />
+      </CalcMessages>
 
       <CalcContent id="sad-persons" locale={locale} />
 

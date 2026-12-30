@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { cha2ds2va } from "@medcalc/calculators";
 import { Cha2ds2vaForm } from "@/components/Cha2ds2vaForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Cha2ds2vaPage({
         </h1>
       </div>
 
-      <Cha2ds2vaForm />
+      <CalcMessages ids={["cha2ds2va"]}>
+        <Cha2ds2vaForm />
+      </CalcMessages>
 
       <CalcContent id="cha2ds2va" locale={locale} />
 

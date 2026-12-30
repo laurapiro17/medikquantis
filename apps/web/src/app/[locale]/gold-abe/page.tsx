@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { goldAbe } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function GoldAbePage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="gold-abe" />
+      <CalcMessages ids={["gold-abe"]}>
+        <DynamicCalcForm calcId="gold-abe" />
+      </CalcMessages>
 
       <CalcContent id="gold-abe" locale={locale} />
 

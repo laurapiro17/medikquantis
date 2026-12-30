@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ybocs } from "@medcalc/calculators";
 import { YbocsForm } from "@/components/YbocsForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -38,7 +39,9 @@ export default async function YbocsPage({
           </a>
         </p>
       </div>
-      <YbocsForm />
+      <CalcMessages ids={["y-bocs"]}>
+        <YbocsForm />
+      </CalcMessages>
       <CalcContent id="y-bocs" locale={locale} />
       <CalcByline locale={locale} />
       <CalcReferences references={ybocs.calculator.references} label={t("common.references")} />

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { stopBang } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function StopBangPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="stop-bang" />
+      <CalcMessages ids={["stop-bang"]}>
+        <DynamicCalcForm calcId="stop-bang" />
+      </CalcMessages>
 
       <CalcContent id="stop-bang" locale={locale} />
 

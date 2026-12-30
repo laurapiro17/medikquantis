@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { dukeEndocarditis } from "@medcalc/calculators";
 import { DukeEndocarditisForm } from "@/components/DukeEndocarditisForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function DukeEndocarditisPage({
         </h1>
       </div>
 
-      <DukeEndocarditisForm />
+      <CalcMessages ids={["duke-endocarditis"]}>
+        <DukeEndocarditisForm />
+      </CalcMessages>
 
       <CalcContent id="duke-endocarditis" locale={locale} />
 

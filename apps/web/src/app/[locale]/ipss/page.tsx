@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ipss } from "@medcalc/calculators";
 import { IpssForm } from "@/components/IpssForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function IpssPage({
         </h1>
       </div>
 
-      <IpssForm />
+      <CalcMessages ids={["ipss"]}>
+        <IpssForm />
+      </CalcMessages>
 
       <CalcContent id="ipss" locale={locale} />
 

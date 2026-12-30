@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { iss } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function IssPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="iss" />
+      <CalcMessages ids={["iss"]}>
+        <DynamicCalcForm calcId="iss" />
+      </CalcMessages>
 
       <CalcContent id="iss" locale={locale} />
 

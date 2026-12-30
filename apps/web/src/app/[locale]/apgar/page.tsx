@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { apgar } from "@medcalc/calculators";
 import { ApgarForm } from "@/components/ApgarForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function ApgarPage({
         </h1>
       </div>
 
-      <ApgarForm />
+      <CalcMessages ids={["apgar"]}>
+        <ApgarForm />
+      </CalcMessages>
 
       <CalcContent id="apgar" locale={locale} />
 

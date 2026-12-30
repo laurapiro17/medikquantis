@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { sofa } from "@medcalc/calculators";
 import { SofaForm } from "@/components/SofaForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function SofaPage({
         </h1>
       </div>
 
-      <SofaForm />
+      <CalcMessages ids={["sofa"]}>
+        <SofaForm />
+      </CalcMessages>
 
       <CalcContent id="sofa" locale={locale} />
 

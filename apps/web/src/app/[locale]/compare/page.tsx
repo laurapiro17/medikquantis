@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Cha2ds2vascForm } from "@/components/Cha2ds2vascForm";
 import { HasBledForm } from "@/components/HasBledForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import { BASE_URL } from "@/lib/site";
 import { REVIEWER } from "@/lib/reviewer";
@@ -79,14 +80,18 @@ export default async function ComparePage({
           <h2 className="text-xs font-medium text-slate-500 dark:text-slate-400">
             {t("compare.stroke_heading")}
           </h2>
-          <Cha2ds2vascForm />
+          <CalcMessages ids={["cha2ds2vasc"]}>
+            <Cha2ds2vascForm />
+          </CalcMessages>
         </section>
 
         <section className="space-y-4">
           <h2 className="text-xs font-medium text-slate-500 dark:text-slate-400">
             {t("compare.bleeding_heading")}
           </h2>
-          <HasBledForm />
+          <CalcMessages ids={["hasbled"]}>
+            <HasBledForm />
+          </CalcMessages>
         </section>
       </div>
 

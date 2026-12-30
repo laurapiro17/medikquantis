@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { cockcroftGault } from "@medcalc/calculators";
 import { CockcroftGaultForm } from "@/components/CockcroftGaultForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CockcroftGaultPage({
         </h1>
       </div>
 
-      <CockcroftGaultForm />
+      <CalcMessages ids={["cockcroft-gault"]}>
+        <CockcroftGaultForm />
+      </CalcMessages>
 
       <CalcContent id="cockcroft-gault" locale={locale} />
 

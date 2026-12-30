@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { asaPs } from "@medcalc/calculators";
 import { AsaPsForm } from "@/components/AsaPsForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function AsaPsPage({
         </h1>
       </div>
 
-      <AsaPsForm />
+      <CalcMessages ids={["asa-ps"]}>
+        <AsaPsForm />
+      </CalcMessages>
 
       <CalcContent id="asa-ps" locale={locale} />
 

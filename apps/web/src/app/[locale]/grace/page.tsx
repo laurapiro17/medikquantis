@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { grace } from "@medcalc/calculators";
 import { GraceForm } from "@/components/GraceForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function GracePage({
         </h1>
       </div>
 
-      <GraceForm />
+      <CalcMessages ids={["grace"]}>
+        <GraceForm />
+      </CalcMessages>
 
       <CalcContent id="grace" locale={locale} />
 

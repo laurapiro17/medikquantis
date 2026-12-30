@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { SmartLaunch } from "@/components/SmartLaunch";
+import { CalcMessages } from "@/components/CalcMessages";
 
 export async function generateMetadata({
   params,
@@ -36,7 +37,9 @@ export default async function SmartPage({
         </p>
       </header>
 
-      <SmartLaunch locale={locale} />
+      <CalcMessages ids={["cha2ds2vasc"]} extra={["smart"]}>
+        <SmartLaunch locale={locale} />
+      </CalcMessages>
     </div>
   );
 }

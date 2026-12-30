@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ckdEpi2021 } from "@medcalc/calculators";
 import { CkdEpi2021Form } from "@/components/CkdEpi2021Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CkdEpi2021Page({
         </h1>
       </div>
 
-      <CkdEpi2021Form />
+      <CalcMessages ids={["ckd-epi-2021"]}>
+        <CkdEpi2021Form />
+      </CalcMessages>
 
       <CalcContent id="ckd-epi-2021" locale={locale} />
 

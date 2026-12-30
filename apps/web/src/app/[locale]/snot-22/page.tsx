@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { snot22 } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function Snot22Page({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="snot-22" />
+      <CalcMessages ids={["snot-22"]}>
+        <DynamicCalcForm calcId="snot-22" />
+      </CalcMessages>
 
       <CalcContent id="snot-22" locale={locale} />
 

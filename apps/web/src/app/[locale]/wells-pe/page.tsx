@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { wellsPe } from "@medcalc/calculators";
 import { WellsPeForm } from "@/components/WellsPeForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function WellsPePage({
         </h1>
       </div>
 
-      <WellsPeForm />
+      <CalcMessages ids={["wells-pe"]}>
+        <WellsPeForm />
+      </CalcMessages>
 
       <CalcContent id="wells-pe" locale={locale} />
 

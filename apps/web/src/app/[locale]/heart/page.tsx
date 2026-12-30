@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { heart } from "@medcalc/calculators";
 import { HeartForm } from "@/components/HeartForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function HeartPage({
         </h1>
       </div>
 
-      <HeartForm />
+      <CalcMessages ids={["heart"]}>
+        <HeartForm />
+      </CalcMessages>
 
       <CalcContent id="heart" locale={locale} />
 

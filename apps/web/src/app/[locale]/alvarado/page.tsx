@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { alvarado } from "@medcalc/calculators";
 import { AlvaradoForm } from "@/components/AlvaradoForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function AlvaradoPage({
         </h1>
       </div>
 
-      <AlvaradoForm />
+      <CalcMessages ids={["alvarado"]}>
+        <AlvaradoForm />
+      </CalcMessages>
 
       <CalcContent id="alvarado" locale={locale} />
 

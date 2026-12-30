@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { curb65 } from "@medcalc/calculators";
 import { Curb65Form } from "@/components/Curb65Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Curb65Page({
         </h1>
       </div>
 
-      <Curb65Form />
+      <CalcMessages ids={["curb-65"]}>
+        <Curb65Form />
+      </CalcMessages>
 
       <CalcContent id="curb-65" locale={locale} />
 

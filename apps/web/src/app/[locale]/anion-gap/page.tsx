@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { anionGap } from "@medcalc/calculators";
 import { AnionGapForm } from "@/components/AnionGapForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function AnionGapPage({
         </h1>
       </div>
 
-      <AnionGapForm />
+      <CalcMessages ids={["anion-gap"]}>
+        <AnionGapForm />
+      </CalcMessages>
 
       <CalcContent id="anion-gap" locale={locale} />
 

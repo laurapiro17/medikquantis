@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ankleBrachialIndex } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function AnkleBrachialIndexPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="ankle-brachial-index" />
+      <CalcMessages ids={["ankle-brachial-index"]}>
+        <DynamicCalcForm calcId="ankle-brachial-index" />
+      </CalcMessages>
 
       <CalcContent id="ankle-brachial-index" locale={locale} />
 
