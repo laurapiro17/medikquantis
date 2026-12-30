@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { track } from "@/lib/analytics";
 import { reportCalcUse } from "@/lib/calc-usage";
+import { sharedParam } from "@/lib/share-link";
 import { ClipboardCheck } from "lucide-react";
 
 interface ShareActionsProps {
@@ -26,17 +27,15 @@ function detectLang(): string {
   return "unknown";
 }
 
-// `permalink` = user landed here via a shared `?p=` link (= someone else
+// `permalink` = user landed here via a shared `#p=` link (= someone else
 // computed this case and shared it). `manual` = user filled the form on
 // their own. The distinction tells us how much value Copy-link generates.
 function detectSource(): "manual" | "permalink" {
   if (typeof window === "undefined") return "manual";
-  return new URLSearchParams(window.location.search).has("p")
-    ? "permalink"
-    : "manual";
+  return sharedParam() !== null ? "permalink" : "manual";
 }
 
-// Encodes the form inputs into a single compact URL query param.
+// Encodes the form inputs into a single compact URL param.
 // Base64url is shorter than url-encoded JSON for nested objects and
 // avoids parameter-name collisions across calculators (every calc just
 // gets one `p=` blob to round-trip).
@@ -92,7 +91,9 @@ export function ShareActions({
     if (typeof window === "undefined") return;
     const url = new URL(window.location.href);
     if (shareableInputs && Object.keys(shareableInputs).length > 0) {
-      url.searchParams.set("p", encodeInputs(shareableInputs));
+      // After the `#`, so the inputs never reach the server (lib/share-link).
+      url.searchParams.delete("p");
+      url.hash = `p=${encodeInputs(shareableInputs)}`;
     }
     if (await copyText(url.toString())) {
       setCopied(true);

@@ -188,7 +188,7 @@ export function mapToCha2ds2vasc(
 }
 
 // Same base64url encoding the share permalink uses, so we can hand the mapped
-// inputs to the calculator via its existing ?p= round-trip.
+// inputs to the calculator via its existing #p= round-trip.
 export function encodeInputsParam(inputs: Cha2ds2vascInputs): string {
   const json = JSON.stringify(inputs);
   const b64 =

@@ -56,7 +56,7 @@
       "NO es una herramienta de diagnóstico ni un sustituto de la valoración médica.",
       "NO emite recomendaciones terapéuticas personalizadas.",
       "NO ha sido validado aún en población local; las puntuaciones son las originales de los autores.",
-      "NO recoge datos de los usuarios; todo se calcula en tu navegador."
+      "NO recoge los datos que introduces en las calculadoras; todo se calcula en tu navegador."
     ],
     "roadmap_heading": "Plan de investigación",
     "roadmap_body": "Hay en desarrollo una serie de papers de validación externa de cada puntuación en poblaciones ibéricas, usando datasets públicos (MIMIC-IV, UK Biobank). Cuando estén publicados, cada calculadora exhibirá un sello de validación local enlazado al paper correspondiente.",
@@ -65,24 +65,36 @@
   },
   "privacy": {
     "heading": "Privacidad",
-    "updated": "Actualizado: junio 2026",
-    "summary": "MedikQuantis no recoge, almacena ni comparte ningún dato personal tuyo. Todos los cálculos se hacen en tu navegador y nunca se envían al servidor.",
+    "updated": "Actualizado: diciembre de 2026",
+    "summary": "Los datos clínicos que introduces en las calculadoras se quedan en tu navegador. Contamos las visitas de forma anónima y solo guardamos lo que nos escribes en el formulario de sugerencias.",
     "sections": [
       {
         "heading": "Datos clínicos",
-        "body": "Cuando rellenas una calculadora, los datos (edad, sexo, factores de riesgo, etc.) se procesan exclusivamente en tu dispositivo. No son enviados a ningún sitio, no son guardados, no son registrados."
+        "body": "Cuando rellenas una calculadora, los datos (edad, sexo, factores de riesgo, etc.) se procesan solo en tu dispositivo: no se envían ni se guardan. La excepción es la API pública para desarrolladores, que recibe los datos en el servidor para calcular el resultado y no los guarda."
       },
       {
-        "heading": "Cookies y analíticas",
-        "body": "Usamos Vercel Web Analytics para contar visitas y eventos de uso de forma anónima (qué calculadora se utilizó y en qué idioma). No se establecen cookies, no se recopilan datos personales y no se carga ningún rastreador de terceros. Los datos introducidos en las calculadoras nunca se envían — solo se registran la ruta de la página y cuatro dimensiones anónimas (riesgo, modo, idioma, origen). Los navegadores que envían Do-Not-Track o bloquean scripts de analítica se respetan automáticamente. El único dato persistido localmente es tu preferencia de tema (claro/oscuro) en localStorage; puedes borrarlo cuando quieras."
+        "heading": "Enlaces compartidos",
+        "body": "«Copiar enlace» incluye en el propio enlace los datos que has introducido, codificados pero no cifrados: quien tenga el enlace puede verlos. Van detrás del signo #, una parte de la dirección que el navegador no envía al servidor. En los enlaces copiados antes de este cambio los datos sí forman parte de la dirección que recibe el servidor; si los copias de nuevo, pasan al formato actual. No incluyas en ningún mensaje datos que identifiquen al paciente."
       },
       {
-        "heading": "Logs del servidor",
-        "body": "El sitio está alojado en Vercel, que puede mantener logs técnicos anónimos (dirección IP, user-agent) durante un periodo corto para operación y seguridad. Estos logs no se usan con fines analíticos. Consulta la política de privacidad de Vercel para más detalle."
+        "heading": "Analítica",
+        "body": "Usamos Umami, una herramienta de analítica que gestionamos nosotros, alojada en Vercel y con la base de datos en Neon (Alemania). Registra la página visitada, la web de procedencia, el idioma, el tipo de dispositivo y navegador, la ubicación aproximada, la duración de la visita y algunas acciones (calcular, copiar o imprimir un resultado) con su nivel de riesgo (bajo, moderado o alto). No usa cookies, no guarda tu dirección IP y no recibe los datos que introduces. Si tu navegador envía la señal «No rastrear» (Do Not Track), no se registra nada."
+      },
+      {
+        "heading": "Cookies y almacenamiento local",
+        "body": "Usamos una sola cookie propia, NEXT_LOCALE, que recuerda el idioma durante un año. En tu navegador también se guardan el tema (claro u oscuro), si tienes la barra lateral plegada y una copia de las páginas visitadas para que funcionen sin conexión. Puedes borrarlo todo desde el navegador."
+      },
+      {
+        "heading": "Formulario de sugerencias",
+        "body": "Si nos envías una sugerencia, guardamos lo que escribes, tu email si lo indicas, el idioma, el tipo de navegador y un código derivado de tu dirección IP que sirve para evitar abusos. Se guarda en Upstash. El email solo se usa para contestarte. La página del formulario carga Cloudflare Turnstile para distinguir a las personas de los bots."
+      },
+      {
+        "heading": "Servidor",
+        "body": "La web está alojada en Cloudflare, que trata datos técnicos de cada petición (dirección IP, navegador, dirección solicitada) para servir la página y protegerla. Consulta su política de privacidad para más detalle."
       },
       {
         "heading": "Tus derechos (RGPD)",
-        "body": "Como no recogemos datos personales, no hay nada a lo que acceder, modificar o eliminar. Si tienes preocupaciones, contáctanos vía GitHub."
+        "body": "Puedes pedirnos acceder a los datos que nos hayas enviado con el formulario de sugerencias, corregirlos o eliminarlos. Contáctanos vía GitHub, sin escribir allí datos personales, porque es público."
       }
     ]
   },
