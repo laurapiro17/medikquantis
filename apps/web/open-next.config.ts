@@ -6,4 +6,7 @@ import staticAssetsIncrementalCache from "@opennextjs/cloudflare/overrides/incre
 // (that re-render blew the Worker CPU limit on the free plan).
 export default defineCloudflareConfig({
   incrementalCache: staticAssetsIncrementalCache,
+  // Answer those pages before the Next.js server is loaded: cold starts were the
+  // most expensive requests.
+  enableCacheInterception: true,
 });
