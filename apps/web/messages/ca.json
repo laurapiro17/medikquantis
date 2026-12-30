@@ -56,7 +56,7 @@
       "NO és una eina de diagnòstic ni un substitut de la valoració mèdica.",
       "NO emet recomanacions terapèutiques personalitzades.",
       "NO ha estat validat encara en població local; les puntuacions són les originals dels autors.",
-      "NO recull dades dels usuaris; tot es calcula al teu navegador."
+      "NO recull les dades que introdueixes a les calculadores; tot es calcula al teu navegador."
     ],
     "roadmap_heading": "Pla d'investigació",
     "roadmap_body": "Hi ha en desenvolupament una sèrie de papers de validació externa de cada puntuació en poblacions ibèriques, usant datasets públics (MIMIC-IV, UK Biobank). Quan estiguin publicats, cada calculadora exhibirà un segell de validació local enllaçat al paper corresponent.",
@@ -65,24 +65,36 @@
   },
   "privacy": {
     "heading": "Privacitat",
-    "updated": "Actualitzat: juny 2026",
-    "summary": "MedikQuantis no recull, emmagatzema ni comparteix cap dada personal teva. Tots els càlculs es fan al teu navegador i mai s'envien al servidor.",
+    "updated": "Actualitzat: desembre de 2026",
+    "summary": "Les dades clíniques que introdueixes a les calculadores es queden al teu navegador. Comptem les visites de manera anònima i només desem el que ens escrius al formulari de suggeriments.",
     "sections": [
       {
         "heading": "Dades clíniques",
-        "body": "Quan omples una calculadora, les dades (edat, sexe, factors de risc, etc.) es processen exclusivament al teu dispositiu. No són enviades enlloc, no són guardades, no són logades."
+        "body": "Quan omples una calculadora, les dades (edat, sexe, factors de risc, etc.) es processen només al teu dispositiu: no s'envien ni es desen. L'excepció és l'API pública per a desenvolupadors, que rep les dades al servidor per calcular el resultat i no les desa."
       },
       {
-        "heading": "Cookies i analítiques",
-        "body": "Fem servir Vercel Web Analytics per comptar visites i esdeveniments d'ús de manera anònima (quina calculadora s'ha fet servir i en quin idioma). No s'estableixen cookies, no es recullen dades personals i no es carrega cap rastrejador de tercers. Les dades que introdueixes a les calculadores no s'envien mai — només la ruta de la pàgina i quatre dimensions anònimes (risc, mode, idioma, origen). Els navegadors que envien Do-Not-Track o bloquegen scripts d'analítica es respecten automàticament. L'única dada que es guarda localment és la teva preferència de tema (clar/fosc) a localStorage; pots esborrar-la quan vulguis."
+        "heading": "Enllaços compartits",
+        "body": "«Copiar enllaç» inclou al mateix enllaç les dades que has introduït, codificades però no xifrades: qui tingui l'enllaç les pot veure. Van darrere del signe #, una part de l'adreça que el navegador no envia al servidor. En els enllaços copiats abans d'aquest canvi les dades sí que formen part de l'adreça que rep el servidor; si els tornes a copiar, passen al format actual. No incloguis en cap missatge dades que identifiquin el pacient."
       },
       {
-        "heading": "Logs del servidor",
-        "body": "El lloc està allotjat a Vercel, que pot mantenir logs tècnics anònims (adreça IP, user-agent) durant un període curt per a operació i seguretat. Aquests logs no s'utilitzen amb finalitats analítiques. Consulta la política de privacitat de Vercel per a més detall."
+        "heading": "Analítica",
+        "body": "Fem servir Umami, una eina d'analítica que gestionem nosaltres, allotjada a Vercel i amb la base de dades a Neon (Alemanya). Registra la pàgina visitada, el web de procedència, l'idioma, el tipus de dispositiu i navegador, la ubicació aproximada, la durada de la visita i algunes accions (calcular, copiar o imprimir un resultat) amb el seu nivell de risc (baix, moderat o alt). No fa servir cookies, no desa la teva adreça IP i no rep les dades que introdueixes. Si el teu navegador envia el senyal «No rastregis» (Do Not Track), no es registra res."
       },
       {
-        "heading": "Els teus drets (GDPR)",
-        "body": "Com que no recollim dades personals, no n'hi ha res per a accedir, modificar o eliminar. Si tens preocupacions, contacta'ns via GitHub."
+        "heading": "Cookies i emmagatzematge local",
+        "body": "Fem servir una sola cookie pròpia, NEXT_LOCALE, que recorda l'idioma durant un any. Al teu navegador també es desen el tema (clar o fosc), si tens la barra lateral plegada i una còpia de les pàgines visitades perquè funcionin sense connexió. Ho pots esborrar tot des del navegador."
+      },
+      {
+        "heading": "Formulari de suggeriments",
+        "body": "Si ens envies un suggeriment, desem el que escrius, el teu email si l'indiques, l'idioma, el tipus de navegador i un codi derivat de la teva adreça IP que serveix per evitar abusos. Es desa a Upstash. L'email només es fa servir per contestar-te. La pàgina del formulari carrega Cloudflare Turnstile per distingir les persones dels bots."
+      },
+      {
+        "heading": "Servidor",
+        "body": "El web està allotjat a Cloudflare, que tracta dades tècniques de cada petició (adreça IP, navegador, adreça sol·licitada) per servir la pàgina i protegir-la. Consulta la seva política de privacitat per a més detall."
+      },
+      {
+        "heading": "Els teus drets (RGPD)",
+        "body": "Pots demanar-nos accedir a les dades que ens hagis enviat amb el formulari de suggeriments, corregir-les o eliminar-les. Contacta'ns via GitHub, sense escriure-hi dades personals, perquè és públic."
       }
     ]
   },

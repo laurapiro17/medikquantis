@@ -104,7 +104,7 @@ export function SmartLaunch({ locale }: { locale: string }) {
   const openCalc = useCallback(() => {
     if (!result) return;
     const p = encodeInputsParam(result.inputs);
-    window.location.assign(`/${locale}/cha2ds2vasc?p=${p}`);
+    window.location.assign(`/${locale}/cha2ds2vasc#p=${p}`);
   }, [result, locale]);
 
   if (status === "ready" && result) {
