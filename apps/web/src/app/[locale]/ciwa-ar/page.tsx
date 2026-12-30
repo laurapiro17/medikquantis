@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ciwaAr } from "@medcalc/calculators";
 import { CiwaArForm } from "@/components/CiwaArForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CiwaArPage({
         </h1>
       </div>
 
-      <CiwaArForm />
+      <CalcMessages ids={["ciwa-ar"]}>
+        <CiwaArForm />
+      </CalcMessages>
 
       <CalcContent id="ciwa-ar" locale={locale} />
 

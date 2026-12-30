@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { nihss } from "@medcalc/calculators";
 import { NihssForm } from "@/components/NihssForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function NihssPage({
         </h1>
       </div>
 
-      <NihssForm />
+      <CalcMessages ids={["nihss"]}>
+        <NihssForm />
+      </CalcMessages>
 
       <CalcContent id="nihss" locale={locale} />
 

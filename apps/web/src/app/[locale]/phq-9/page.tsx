@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { phq9 } from "@medcalc/calculators";
 import { Phq9Form } from "@/components/Phq9Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Phq9Page({
         </h1>
       </div>
 
-      <Phq9Form />
+      <CalcMessages ids={["phq-9"]}>
+        <Phq9Form />
+      </CalcMessages>
 
       <CalcContent id="phq-9" locale={locale} />
 

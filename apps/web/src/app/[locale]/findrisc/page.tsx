@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { findrisc } from "@medcalc/calculators";
 import { FindriscForm } from "@/components/FindriscForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function FindriscPage({
         </h1>
       </div>
 
-      <FindriscForm />
+      <CalcMessages ids={["findrisc"]}>
+        <FindriscForm />
+      </CalcMessages>
 
       <CalcContent id="findrisc" locale={locale} />
 

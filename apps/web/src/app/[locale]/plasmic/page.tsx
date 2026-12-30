@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { plasmic } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function PlasmicPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="plasmic" />
+      <CalcMessages ids={["plasmic"]}>
+        <DynamicCalcForm calcId="plasmic" />
+      </CalcMessages>
 
       <CalcContent id="plasmic" locale={locale} />
 

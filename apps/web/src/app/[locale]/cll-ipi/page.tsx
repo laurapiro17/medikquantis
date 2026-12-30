@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { cllIpi } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function CllIpiPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="cll-ipi" />
+      <CalcMessages ids={["cll-ipi"]}>
+        <DynamicCalcForm calcId="cll-ipi" />
+      </CalcMessages>
 
       <CalcContent id="cll-ipi" locale={locale} />
 

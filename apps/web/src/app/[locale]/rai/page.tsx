@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { rai } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function RaiPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="rai" />
+      <CalcMessages ids={["rai"]}>
+        <DynamicCalcForm calcId="rai" />
+      </CalcMessages>
 
       <CalcContent id="rai" locale={locale} />
 

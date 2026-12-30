@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { scorad } from "@medcalc/calculators";
 import { ScoradForm } from "@/components/ScoradForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function ScoradPage({
         </h1>
       </div>
 
-      <ScoradForm />
+      <CalcMessages ids={["scorad"]}>
+        <ScoradForm />
+      </CalcMessages>
 
       <CalcContent id="scorad" locale={locale} />
 

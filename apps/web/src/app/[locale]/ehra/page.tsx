@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ehra } from "@medcalc/calculators";
 import { EhraForm } from "@/components/EhraForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function EhraPage({
         </h1>
       </div>
 
-      <EhraForm />
+      <CalcMessages ids={["ehra"]}>
+        <EhraForm />
+      </CalcMessages>
 
       <CalcContent id="ehra" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { cows } from "@medcalc/calculators";
 import { CowsForm } from "@/components/CowsForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CowsPage({
         </h1>
       </div>
 
-      <CowsForm />
+      <CalcMessages ids={["cows"]}>
+        <CowsForm />
+      </CalcMessages>
 
       <CalcContent id="cows" locale={locale} />
 

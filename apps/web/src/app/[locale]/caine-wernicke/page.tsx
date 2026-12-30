@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { caineWernicke } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function CaineWernickePage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="caine-wernicke" />
+      <CalcMessages ids={["caine-wernicke"]}>
+        <DynamicCalcForm calcId="caine-wernicke" />
+      </CalcMessages>
 
       <CalcContent id="caine-wernicke" locale={locale} />
 

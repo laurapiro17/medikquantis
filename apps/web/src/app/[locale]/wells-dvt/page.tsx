@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { wellsDvt } from "@medcalc/calculators";
 import { WellsDvtForm } from "@/components/WellsDvtForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function WellsDvtPage({
         </h1>
       </div>
 
-      <WellsDvtForm />
+      <CalcMessages ids={["wells-dvt"]}>
+        <WellsDvtForm />
+      </CalcMessages>
 
       <CalcContent id="wells-dvt" locale={locale} />
 

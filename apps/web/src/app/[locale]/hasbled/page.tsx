@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { hasbled } from "@medcalc/calculators";
 import { HasBledForm } from "@/components/HasBledForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function HasBledPage({
         </h1>
       </div>
 
-      <HasBledForm />
+      <CalcMessages ids={["hasbled"]}>
+        <HasBledForm />
+      </CalcMessages>
 
       <CalcContent id="hasbled" locale={locale} />
 

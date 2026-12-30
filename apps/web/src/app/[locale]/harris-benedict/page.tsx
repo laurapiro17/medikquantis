@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { harrisBenedict } from "@medcalc/calculators";
 import { HarrisBenedictForm } from "@/components/HarrisBenedictForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function HarrisBenedictPage({
         </h1>
       </div>
 
-      <HarrisBenedictForm />
+      <CalcMessages ids={["harris-benedict"]}>
+        <HarrisBenedictForm />
+      </CalcMessages>
 
       <CalcContent id="harris-benedict" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { qsofa } from "@medcalc/calculators";
 import { QsofaForm } from "@/components/QsofaForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function QsofaPage({
         </h1>
       </div>
 
-      <QsofaForm />
+      <CalcMessages ids={["qsofa"]}>
+        <QsofaForm />
+      </CalcMessages>
 
       <CalcContent id="qsofa" locale={locale} />
 

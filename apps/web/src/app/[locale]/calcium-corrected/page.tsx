@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { calciumCorrected } from "@medcalc/calculators";
 import { CalciumCorrectedForm } from "@/components/CalciumCorrectedForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CalciumCorrectedPage({
         </h1>
       </div>
 
-      <CalciumCorrectedForm />
+      <CalcMessages ids={["calcium-corrected"]}>
+        <CalciumCorrectedForm />
+      </CalcMessages>
 
       <CalcContent id="calcium-corrected" locale={locale} />
 

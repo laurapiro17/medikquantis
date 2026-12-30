@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { braden } from "@medcalc/calculators";
 import { BradenForm } from "@/components/BradenForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function BradenPage({
         </h1>
       </div>
 
-      <BradenForm />
+      <CalcMessages ids={["braden"]}>
+        <BradenForm />
+      </CalcMessages>
 
       <CalcContent id="braden" locale={locale} />
 

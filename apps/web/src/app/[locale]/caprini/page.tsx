@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { caprini } from "@medcalc/calculators";
 import { CapriniForm } from "@/components/CapriniForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CapriniPage({
         </h1>
       </div>
 
-      <CapriniForm />
+      <CalcMessages ids={["caprini"]}>
+        <CapriniForm />
+      </CalcMessages>
 
       <CalcContent id="caprini" locale={locale} />
 

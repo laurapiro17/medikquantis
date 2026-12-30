@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { childPugh } from "@medcalc/calculators";
 import { ChildPughForm } from "@/components/ChildPughForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function ChildPughPage({
         </h1>
       </div>
 
-      <ChildPughForm />
+      <CalcMessages ids={["child-pugh"]}>
+        <ChildPughForm />
+      </CalcMessages>
 
       <CalcContent id="child-pugh" locale={locale} />
 

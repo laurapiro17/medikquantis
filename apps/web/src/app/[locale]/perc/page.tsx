@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { perc } from "@medcalc/calculators";
 import { PercForm } from "@/components/PercForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function PercPage({
         </h1>
       </div>
 
-      <PercForm />
+      <CalcMessages ids={["perc"]}>
+        <PercForm />
+      </CalcMessages>
 
       <CalcContent id="perc" locale={locale} />
 

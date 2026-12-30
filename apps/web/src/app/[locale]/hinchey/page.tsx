@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { hinchey } from "@medcalc/calculators";
 import { HincheyForm } from "@/components/HincheyForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function HincheyPage({
         </h1>
       </div>
 
-      <HincheyForm />
+      <CalcMessages ids={["hinchey"]}>
+        <HincheyForm />
+      </CalcMessages>
 
       <CalcContent id="hinchey" locale={locale} />
 

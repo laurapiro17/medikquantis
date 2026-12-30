@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { nyha } from "@medcalc/calculators";
 import { NyhaForm } from "@/components/NyhaForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function NyhaPage({
         </h1>
       </div>
 
-      <NyhaForm />
+      <CalcMessages ids={["nyha"]}>
+        <NyhaForm />
+      </CalcMessages>
 
       <CalcContent id="nyha" locale={locale} />
 

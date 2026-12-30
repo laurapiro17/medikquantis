@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { das28 } from "@medcalc/calculators";
 import { Das28Form } from "@/components/Das28Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Das28Page({
         </h1>
       </div>
 
-      <Das28Form />
+      <CalcMessages ids={["das28"]}>
+        <Das28Form />
+      </CalcMessages>
 
       <CalcContent id="das28" locale={locale} />
 

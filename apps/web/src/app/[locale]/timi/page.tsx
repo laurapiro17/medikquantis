@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { timi } from "@medcalc/calculators";
 import { TimiForm } from "@/components/TimiForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function TimiPage({
         </h1>
       </div>
 
-      <TimiForm />
+      <CalcMessages ids={["timi"]}>
+        <TimiForm />
+      </CalcMessages>
 
       <CalcContent id="timi" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { hcmRiskScd } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function HcmRiskScdPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="hcm-risk-scd" />
+      <CalcMessages ids={["hcm-risk-scd"]}>
+        <DynamicCalcForm calcId="hcm-risk-scd" />
+      </CalcMessages>
 
       <CalcContent id="hcm-risk-scd" locale={locale} />
 

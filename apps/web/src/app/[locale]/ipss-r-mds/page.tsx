@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ipssRMds } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function IpssRMdsPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="ipss-r-mds" />
+      <CalcMessages ids={["ipss-r-mds"]}>
+        <DynamicCalcForm calcId="ipss-r-mds" />
+      </CalcMessages>
 
       <CalcContent id="ipss-r-mds" locale={locale} />
 

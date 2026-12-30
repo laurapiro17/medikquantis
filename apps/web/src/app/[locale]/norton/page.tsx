@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { norton } from "@medcalc/calculators";
 import { NortonForm } from "@/components/NortonForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function NortonPage({
         </h1>
       </div>
 
-      <NortonForm />
+      <CalcMessages ids={["norton"]}>
+        <NortonForm />
+      </CalcMessages>
 
       <CalcContent id="norton" locale={locale} />
 

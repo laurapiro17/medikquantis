@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { orbit } from "@medcalc/calculators";
 import { OrbitForm } from "@/components/OrbitForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function OrbitPage({
         </h1>
       </div>
 
-      <OrbitForm />
+      <CalcMessages ids={["orbit"]}>
+        <OrbitForm />
+      </CalcMessages>
 
       <CalcContent id="orbit" locale={locale} />
 

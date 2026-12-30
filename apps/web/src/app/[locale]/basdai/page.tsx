@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { basdai } from "@medcalc/calculators";
 import { BasdaiForm } from "@/components/BasdaiForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function BasdaiPage({
         </h1>
       </div>
 
-      <BasdaiForm />
+      <CalcMessages ids={["basdai"]}>
+        <BasdaiForm />
+      </CalcMessages>
 
       <CalcContent id="basdai" locale={locale} />
 

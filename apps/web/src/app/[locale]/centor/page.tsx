@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { centor } from "@medcalc/calculators";
 import { CentorForm } from "@/components/CentorForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function CentorPage({
         </h1>
       </div>
 
-      <CentorForm />
+      <CalcMessages ids={["centor"]}>
+        <CentorForm />
+      </CalcMessages>
 
       <CalcContent id="centor" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ascvd } from "@medcalc/calculators";
 import { AscvdForm } from "@/components/AscvdForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function AscvdPage({
         </h1>
       </div>
 
-      <AscvdForm />
+      <CalcMessages ids={["ascvd"]}>
+        <AscvdForm />
+      </CalcMessages>
 
       <CalcContent id="ascvd" locale={locale} />
 

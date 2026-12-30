@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { severeCap } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function SevereCapPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="severe-cap" />
+      <CalcMessages ids={["severe-cap"]}>
+        <DynamicCalcForm calcId="severe-cap" />
+      </CalcMessages>
 
       <CalcContent id="severe-cap" locale={locale} />
 

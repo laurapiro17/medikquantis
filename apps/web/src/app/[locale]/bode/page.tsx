@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { bode } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function BodePage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="bode" />
+      <CalcMessages ids={["bode"]}>
+        <DynamicCalcForm calcId="bode" />
+      </CalcMessages>
 
       <CalcContent id="bode" locale={locale} />
 

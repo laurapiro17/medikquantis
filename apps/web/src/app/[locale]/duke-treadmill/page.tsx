@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { dukeTreadmill } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function DukeTreadmillPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="duke-treadmill" />
+      <CalcMessages ids={["duke-treadmill"]}>
+        <DynamicCalcForm calcId="duke-treadmill" />
+      </CalcMessages>
 
       <CalcContent id="duke-treadmill" locale={locale} />
 

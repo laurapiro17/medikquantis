@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { gad7 } from "@medcalc/calculators";
 import { Gad7Form } from "@/components/Gad7Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Gad7Page({
         </h1>
       </div>
 
-      <Gad7Form />
+      <CalcMessages ids={["gad-7"]}>
+        <Gad7Form />
+      </CalcMessages>
 
       <CalcContent id="gad-7" locale={locale} />
 

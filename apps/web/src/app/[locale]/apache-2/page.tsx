@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { apache2 } from "@medcalc/calculators";
 import { Apache2Form } from "@/components/Apache2Form";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -33,7 +34,9 @@ export default async function Apache2Page({
         </h1>
       </div>
 
-      <Apache2Form />
+      <CalcMessages ids={["apache-2"]}>
+        <Apache2Form />
+      </CalcMessages>
 
       <CalcContent id="apache-2" locale={locale} />
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { mipi } from "@medcalc/calculators";
 import { DynamicCalcForm } from "@/components/DynamicCalcForm";
+import { CalcMessages } from "@/components/CalcMessages";
 import { buildCalcMetadata } from "@/lib/calc-metadata";
 import { CalcJsonLd } from "@/components/CalcJsonLd";
 import { CalcContent } from "@/components/CalcContent";
@@ -34,7 +35,9 @@ export default async function MipiPage({
         </h1>
       </div>
 
-      <DynamicCalcForm calcId="mipi" />
+      <CalcMessages ids={["mipi"]}>
+        <DynamicCalcForm calcId="mipi" />
+      </CalcMessages>
 
       <CalcContent id="mipi" locale={locale} />
 
